@@ -434,11 +434,16 @@ class TVStudioOneTests(unittest.TestCase):
         self.site.add("2026-11-05-app.md", tv_post(languages=[c for c in TV_LANGUAGES if c != "lv"]))
         self.assertRejected("missing 1 of 28 languages: lv")
 
-    def test_it_is_android_only(self):
-        for plat in ("macos", "android, ios"):
+    def test_it_is_android_and_ios_only(self):
+        for plat in ("android", "ios", "android, ios"):
             self.setUp()
             self.site.add("2026-11-05-app.md", tv_post(platforms=plat))
-            self.assertRejected("is Android only")
+            self.assertEqual(self.site.run()[0], [], plat)
+            self.tearDown()
+        for plat in ("macos", "android, windows"):
+            self.setUp()
+            self.site.add("2026-11-05-app.md", tv_post(platforms=plat))
+            self.assertRejected("is Android and iPhone and iPad only")
             self.tearDown()
         self.setUp()
         self.site.add("2026-11-05-app.md", tv_post(platforms=""))

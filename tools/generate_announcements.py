@@ -59,8 +59,9 @@ Three apps
                            (they are TV Studio One's own string catalogue, SKIP-TVSO/Sources/TVStudioOne/Resources/
                            Localizable.xcstrings), feed at docs/TVStudioOne/resources/announcements/announcements.json
                            (https://graphe.one/TVStudioOne/resources/announcements/announcements.json) and nothing else.
-                           The format is the same (schema 1). TV Studio One is Android only: platforms must be
-                           android. Audiences: all, trial, full (owns the Lifetime unlock), expired; never basic.
+                           The format is the same (schema 1). TV Studio One is on Android, iPhone and iPad
+                           (both apps read this feed; iPhone and iPad since 11 December 2026): platforms are android
+                           and ios. Audiences: all, trial, full (owns the Lifetime unlock), expired; never basic.
                            Buttons: none, openUrl and openSettings; openCatalogue and openModule show no button there,
                            so they are refused.
     --app scrib            posts in announcements/scrib/, languages in tools/app_languages_scrib.json (Scrib's own
@@ -121,7 +122,7 @@ APPS = {
         "posts": "announcements/tvstudioone",
         "feed": "docs/TVStudioOne/resources/announcements",
         "languages": "tools/app_languages_tvstudioone.json",
-        "platforms": ["android"],
+        "platforms": ["android", "ios"],
         "audiences": ["all", "trial", "full", "expired"],
         "actions": ["none", "openSettings", "openUrl"],
         "extras": False,
