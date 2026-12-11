@@ -1,7 +1,33 @@
 {
   "schema": 1,
-  "generated": "2026-11-25T11:38:22Z",
+  "generated": "2026-12-11T17:45:53Z",
   "items": [
+    {
+      "id": "2026-12-11-app",
+      "kind": "app",
+      "published": "2026-12-11",
+      "expires": "2027-01-10",
+      "platforms": [
+        "android"
+      ],
+      "minVersion": "1.0",
+      "maxVersion": null,
+      "audience": "all",
+      "theme": "update",
+      "languages": [
+        "en"
+      ],
+      "title": {
+        "en": "test"
+      },
+      "body": {
+        "en": "test"
+      },
+      "action": {
+        "type": "none",
+        "target": null
+      }
+    },
     {
       "id": "2026-11-24-app",
       "kind": "app",
