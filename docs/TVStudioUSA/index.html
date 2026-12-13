@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TVStudioOneUSA — TV and Radio Filter</title>
+<meta name="description" content="Find what you actually want to watch on US TV — hundreds of national and cable channels sorted into Sports, Movies, Faith, Talk and more, with live scorecards. In English and Spanish.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #C9D7E4;
+    --bg-soft: #D5DFEA;
+    --bg-alt: #BFD0DF;
+    --bg-card: #ffffff;
+    --text: #1d1d1f;
+    --text-soft: #4a5863;
+    --text-faint: #6e7d8a;
+    --gold: #B8944E;
+    --gold-deep: #9E7D3F;
+    --border: rgba(29, 41, 57, 0.14);
+    --border-soft: rgba(29, 41, 57, 0.08);
+    --max-w: 1080px;
+    --radius: 14px;
+    --serif: "Playfair Display", ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+  body { font-family: var(--sans); color: var(--text); background: var(--bg); line-height: 1.5; font-size: 17px; letter-spacing: -0.003em; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+  em { font-style: italic; }
+  .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+  .site-header { position: sticky; top: 0; z-index: 100; background: rgba(201, 215, 228, 0.78); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--border-soft); }
+  .site-header nav { display: flex; align-items: center; justify-content: space-between; height: 52px; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+  .brand { font-size: 18px; font-weight: 500; letter-spacing: -0.02em; }
+  .brand em { font-weight: 500; }
+  .nav-links { display: flex; gap: 28px; font-size: 13px; color: var(--text-soft); }
+  .nav-links a { transition: color 0.2s ease; }
+  .nav-links a:hover { color: var(--text); }
+
+  .hero { padding: 100px 0 100px; text-align: center; background: radial-gradient(ellipse at 50% 30%, rgba(220, 232, 244, 0.4) 0%, transparent 65%), linear-gradient(160deg, #BDCBD9 0%, #B0BFCD 55%, #C5D2DE 100%); }
+  .hero-logo { display: block; width: 180px; max-width: 50%; height: auto; margin: 0 auto 32px; filter: drop-shadow(0 18px 36px rgba(29, 41, 57, 0.28)); }
+  .display { font-family: var(--serif); font-size: clamp(40px, 6vw, 68px); font-weight: 500; letter-spacing: -0.01em; line-height: 1.05; margin-bottom: 18px; color: var(--text); }
+  .display em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .hero-sub { font-family: var(--serif); font-size: clamp(19px, 2.6vw, 28px); font-weight: 500; letter-spacing: 0.01em; color: var(--text); margin: -8px 0 22px; }
+  .hero-note { margin: 18px auto 0; font-size: 13px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-soft); }
+  .lede { max-width: 620px; margin: 0 auto; font-family: var(--serif); font-style: italic; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.55; color: var(--text-soft); }
+
+  .section { padding: 90px 0; }
+  .section-head { text-align: center; max-width: 760px; margin: 0 auto 56px; }
+  .section-eyebrow { font-size: 13px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 18px; }
+  .headline { font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); font-weight: 500; letter-spacing: -0.015em; line-height: 1.1; margin-bottom: 18px; color: var(--text); }
+  .headline em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .section-lede { font-size: 18px; color: var(--text-soft); line-height: 1.5; max-width: 620px; margin: 0 auto; }
+
+  .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; max-width: 960px; margin: 0 auto; }
+  .feature-card { background: var(--bg-card); border-radius: var(--radius); padding: 32px 28px; box-shadow: 0 8px 24px rgba(29, 41, 57, 0.08); }
+  .feature-card h3 { font-family: var(--serif); font-size: 22px; font-weight: 500; margin-bottom: 10px; color: var(--text); }
+  .feature-card h3 em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .feature-card p { font-size: 15px; line-height: 1.6; color: var(--text-soft); }
+
+  .feature-card-wide { max-width: 960px; margin: 0 auto 24px; padding: 40px 40px 36px; border-top: 3px solid var(--gold); }
+  .feature-card-wide h3 { font-size: clamp(26px, 3.4vw, 34px); margin-bottom: 14px; }
+  .feature-card-wide .wide-lede { font-size: 17px; line-height: 1.6; max-width: 72ch; }
+  .sport-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 20px; }
+  .sport-chips li { font-size: 13.5px; font-weight: 500; letter-spacing: -0.005em; color: var(--text); background: var(--bg-soft); border: 1px solid var(--border-soft); border-radius: 999px; padding: 6px 14px; }
+  .sport-chips .chip-more { background: transparent; border-style: dashed; border-color: var(--border); color: var(--text-faint); font-style: italic; }
+  .feature-card-wide .wide-foot { font-size: 14.5px; color: var(--text-faint); padding-top: 18px; border-top: 1px solid var(--border-soft); }
+
+  @media (max-width: 640px) {
+    .feature-card-wide { padding: 30px 24px 26px; }
+    .sport-chips { gap: 6px; }
+    .sport-chips li { font-size: 12.5px; padding: 5px 11px; }
+  }
+
+  .promise { padding: 100px 0; background: radial-gradient(ellipse at 50% 30%, rgba(220, 232, 244, 0.35) 0%, transparent 65%), linear-gradient(180deg, #BFD0DF 0%, #B5C5D4 100%); text-align: center; }
+  .promise-headline { font-family: var(--serif); font-size: clamp(28px, 4.5vw, 40px); font-weight: 500; line-height: 1.15; letter-spacing: -0.015em; color: var(--text); margin-bottom: 24px; max-width: 720px; margin-left: auto; margin-right: auto; }
+  .promise-headline em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .promise-body { font-size: 16px; line-height: 1.7; color: var(--text-soft); max-width: 560px; margin: 0 auto; }
+
+  .site-footer { padding: 60px 0 40px; background: var(--bg-alt); color: var(--text-soft); text-align: center; font-size: 13px; border-top: 1px solid var(--border-soft); }
+  .studio-logo { width: 64px; height: 64px; margin: 0 auto 16px; display: block; opacity: 0.85; }
+  .made-by { margin-bottom: 24px; line-height: 1.6; }
+  .made-by strong { color: var(--text); font-weight: 500; }
+  .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin-bottom: 24px; }
+  .footer-links a:hover { color: var(--text); }
+  .copyright { font-size: 12px; color: var(--text-faint); }
+
+  .appstore-btn { display: inline-flex; align-items: center; gap: 10px; margin-top: 36px; padding: 14px 28px; background: var(--text); color: #fff; border-radius: 12px; font-size: 15px; font-weight: 500; letter-spacing: -0.01em; transition: opacity 0.2s ease; }
+  .appstore-btn:hover { opacity: 0.82; }
+.store-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+.store-buttons .appstore-btn { margin-top: 36px; }
+.appstore-btn.soon { opacity: 0.5; pointer-events: none; cursor: default; }
+.android-note { max-width: 640px; margin: 28px auto 0; font-size: 14px; line-height: 1.6; color: var(--text-soft); }
+.android-list { list-style: none; max-width: 640px; margin: 22px auto 0; padding: 0; text-align: left; }
+.android-list li { padding: 10px 0; border-top: 1px solid rgba(0,0,0,0.08); font-size: 15px; line-height: 1.55; }
+.android-list li:first-child { border-top: 0; }
+  .appstore-btn svg { width: 22px; height: 22px; fill: #fff; flex-shrink: 0; }
+  .appstore-badge-text { display: flex; flex-direction: column; line-height: 1.1; text-align: left; }
+  .appstore-badge-text small { font-size: 10px; font-weight: 400; letter-spacing: 0.02em; opacity: 0.75; text-transform: uppercase; }
+  .appstore-badge-text strong { font-size: 17px; font-weight: 600; }
+
+  @media (max-width: 640px) {
+    .hero { padding: 60px 0 60px; }
+    .section { padding: 60px 0; }
+    .nav-links { gap: 18px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav>
+    <span class="brand"><em>TVStudio</em>OneUSA</span>
+    <ul class="nav-links">
+      <li><a href="/TVStudioUSA/">Overview</a></li>
+      <li><a href="/TVStudioUSA/support.html">Support</a></li>
+      <li><a href="/TVStudioUSA/privacy.html">Privacy</a></li>
+      <li><a href="mailto:support@graphe.one">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <img src="/assets/images/tvstudioone-usa-logo.png" alt="TVStudioOneUSA — TV and Radio Filter" class="hero-logo" onerror="this.style.display='none'">
+    <h1 class="display"><em>TVStudio</em>OneUSA</h1>
+    <p class="hero-sub">TV and Radio Filter</p>
+    <p class="lede">Find what you actually want to watch on US TV — in a few taps.</p>
+    <p class="hero-note">iPhone, iPad and Android · English and Español</p>
+    <p class="hero-note">Coming soon to the App Store and Google Play.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">What it does</p>
+      <h2 class="headline">A schedule, <em>distilled</em>.</h2>
+      <p class="section-lede">Hundreds of US national and cable channels, sorted into six focused tabs. No more scrolling through every channel to find tonight's movie.</p>
+    </div>
+
+    <article class="feature-card feature-card-wide">
+      <h3>Live <em>scorecards</em></h3>
+      <p class="wide-lede">Open <strong>any</strong> live sporting event for an on-demand scorecard — a running head-to-head score for team and one-on-one sports, a ranked leaderboard for golf and racing. Nothing to set up, and it works on whatever the guide is showing.</p>
+      <ul class="sport-chips">
+        <li>Football</li>
+        <li>Basketball</li>
+        <li>Baseball</li>
+        <li>Hockey</li>
+        <li>Soccer</li>
+        <li>College sports</li>
+        <li>Golf</li>
+        <li>Tennis</li>
+        <li>Auto racing</li>
+        <li>Boxing</li>
+        <li class="chip-more">and any other sport on air</li>
+      </ul>
+      <p class="wide-foot">Bring your own sports-data API key and the same card switches to a faster live feed.</p>
+    </article>
+
+    <div class="features-grid">
+      <article class="feature-card">
+        <h3>Coast to <em>coast</em></h3>
+        <p>Hundreds of national and cable channels — sports, movies, news, faith and entertainment — from a free guide, about five days ahead. No account, nothing to set up.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Your <em>local</em> stations</h3>
+        <p>Add your own <a href="https://epg.best">EPG Best</a> subscription and your local ABC, CBS, NBC, FOX and PBS stations join the guide, sorted into the same tabs.</p>
+      </article>
+      <article class="feature-card">
+        <h3>English <em>y Español</em></h3>
+        <p>The whole app is available in English and Latin American Spanish, and follows your device’s language.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Six <em>tabs</em></h3>
+        <p>Sports, Movies, Faith, Talk, More and Favorites. Each pill shows only what fits, with its own color, its own header, and its own logic.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Smart <em>classification</em></h3>
+        <p>Fast built-in detection on every program, with an optional AI enhancement — Anthropic (Claude), OpenAI (GPT) or Google (Gemini) — when you add an API key. Turn it on and the tricky cases get found: movies hiding on general channels, animated features the guide only labels "animation".</p>
+      </article>
+      <article class="feature-card">
+        <h3>Reminders, <em>on time</em></h3>
+        <p>Tap the bell to be notified ten minutes before a program begins, or heart a title and every airing reminds you. Native notifications on iPhone, iPad and Android — no account, no servers, no sign-in.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Genre <em>filters</em></h3>
+        <p>The More tab respects thirteen content genres — Documentary, Drama, Comedy, Game Shows, Reality, News, Lifestyle, Animation, Music, Sci-Fi, Horror, True Crime and Western. Toggle the ones you want, hide the ones you don't.</p>
+      </article>
+      <article class="feature-card">
+        <h3><em>Private</em> by design</h3>
+        <p>No accounts, no analytics, no tracking. The schedule loads anonymously. Your favorites, reminders and preferences stay on your device, syncing across your own Apple devices via iCloud if you choose (iPhone and iPad).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="android">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">Pricing</p>
+      <h2 class="headline">Free for <em>28 days</em>.</h2>
+      <p class="section-lede">The full app, nothing held back. After that, a single one-time purchase through the App Store or Google Play unlocks it for good &mdash; no subscription.</p>
+    </div>
+    <ul class="android-list">
+      <li><strong>iPhone and iPad</strong> with iOS 17 or later, and <strong>Android</strong> 9 or later.</li>
+      <li><strong>Your key, your choice.</strong> Add your own AI or sports-data key for program overviews, live-sport briefings and faster scorecards. It stays in your device&rsquo;s secure storage and is never backed up.</li>
+      <li><strong>Private.</strong> No account, no analytics, no tracking.</li>
+    </ul>
+    <p class="android-note">On Android, reminders can arrive a little late when your phone has been idle or Battery Saver is on. See <a href="/TVStudioUSA/support.html">Support</a> and the <a href="/TVStudioUSA/privacy.html">Privacy Policy</a> for the details.</p>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="container">
+    <h2 class="promise-headline">Built for the <em>way you watch</em>.</h2>
+    <p class="promise-body">TVStudioOneUSA was designed for households tired of fighting their TV guide. Open the app, tap the genre you're in the mood for, see what's on now and what's coming. That's it.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <img src="/assets/images/StudioGrapheOne_logo.png" alt="Studio Graphē One" class="studio-logo" onerror="this.style.display='none'">
+    <p class="made-by">Made by<br><strong>Studio Graphē One</strong></p>
+    <ul class="footer-links">
+      <li><a href="/TVStudioUSA/">TVStudioOneUSA</a></li>
+      <li><a href="/TVStudioUSA/support.html">Support</a></li>
+      <li><a href="/TVStudioUSA/privacy.html">Privacy Policy</a></li>
+      <li><a href="mailto:support@graphe.one">Contact</a></li>
+    </ul>
+    <p class="copyright">© 2026 Studio Graphē One Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

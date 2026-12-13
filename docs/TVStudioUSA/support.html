@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — TVStudioOneUSA TV and Radio Filter</title>
+<meta name="description" content="Support for TVStudioOneUSA — TV and Radio Filter: US TV and radio schedules, local stations with EPG Best, reminders, live scores and purchases. In English and Spanish.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #C9D7E4;
+    --bg-soft: #D5DFEA;
+    --bg-alt: #BFD0DF;
+    --bg-card: #ffffff;
+    --text: #1d1d1f;
+    --text-soft: #4a5863;
+    --text-faint: #6e7d8a;
+    --gold: #B8944E;
+    --gold-deep: #9E7D3F;
+    --border: rgba(29, 41, 57, 0.14);
+    --border-soft: rgba(29, 41, 57, 0.08);
+    --max-w: 1080px;
+    --radius: 14px;
+    --serif: "Playfair Display", ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+  body { font-family: var(--sans); color: var(--text); background: var(--bg); line-height: 1.5; font-size: 17px; letter-spacing: -0.003em; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+  em { font-style: italic; }
+  .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+  .site-header { position: sticky; top: 0; z-index: 100; background: rgba(201, 215, 228, 0.78); backdrop-filter: saturate(180%) blur(20px); -webkit-backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--border-soft); }
+  .site-header nav { display: flex; align-items: center; justify-content: space-between; height: 52px; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+  .brand { font-size: 18px; font-weight: 500; letter-spacing: -0.02em; }
+  .brand em { font-weight: 500; }
+  .nav-links { display: flex; gap: 28px; font-size: 13px; color: var(--text-soft); }
+  .nav-links a { transition: color 0.2s ease; }
+  .nav-links a:hover { color: var(--text); }
+
+  .page-hero { padding: 80px 0 60px; text-align: center; background: radial-gradient(ellipse at 50% 30%, rgba(220, 232, 244, 0.4) 0%, transparent 65%), linear-gradient(160deg, #BDCBD9 0%, #B0BFCD 55%, #C5D2DE 100%); }
+  .breadcrumb { font-size: 13px; color: rgba(255, 255, 255, 0.7); margin-bottom: 18px; }
+  .breadcrumb a { transition: color 0.2s ease; }
+  .breadcrumb a:hover { color: #fff; }
+  .page-title { font-family: var(--serif); font-size: clamp(44px, 6.5vw, 72px); font-weight: 500; color: #ffffff; letter-spacing: -0.01em; line-height: 1.05; margin-bottom: 18px; }
+  .page-title em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .page-subtitle { font-family: var(--serif); font-style: italic; font-size: clamp(18px, 1.8vw, 22px); color: rgba(255, 255, 255, 0.85); max-width: 540px; margin: 0 auto; }
+
+  .content-section { padding: 70px 0 100px; }
+  .content-card { max-width: 820px; margin: 0 auto; background: var(--bg-card); border-radius: var(--radius); padding: 60px 56px; box-shadow: 0 8px 30px rgba(29, 41, 57, 0.1); }
+  .content-card h2 { font-family: var(--serif); font-size: clamp(26px, 3vw, 32px); font-weight: 500; color: var(--text); margin-bottom: 22px; margin-top: 48px; letter-spacing: -0.01em; }
+  .content-card h2:first-child { margin-top: 0; }
+  .content-card h2 em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .faq-item { margin-bottom: 28px; padding-bottom: 28px; border-bottom: 1px solid var(--border-soft); }
+  .faq-item:last-child { border-bottom: none; }
+  .faq-item h3 { font-family: var(--sans); font-size: 17px; font-weight: 600; color: var(--text); margin-bottom: 10px; letter-spacing: -0.005em; }
+  .content-card p { font-size: 16px; line-height: 1.6; color: var(--text-soft); margin-bottom: 14px; }
+  .content-card p:last-child { margin-bottom: 0; }
+  .content-card a { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; transition: color 0.2s ease; }
+  .content-card a:hover { color: var(--gold-deep); }
+  .content-card strong { color: var(--text); font-weight: 600; }
+
+  .help-cta { text-align: center; margin-top: 56px; padding: 48px 32px; background: var(--bg-soft); border-radius: var(--radius); max-width: 820px; margin-left: auto; margin-right: auto; }
+  .help-cta h3 { font-family: var(--serif); font-size: clamp(26px, 3vw, 32px); font-weight: 500; color: var(--text); margin-bottom: 12px; letter-spacing: -0.01em; }
+  .help-cta h3 em { font-style: italic; color: var(--gold); font-weight: 500; }
+  .help-cta p { font-size: 16px; color: var(--text-soft); margin-bottom: 24px; }
+  .email-btn { display: inline-block; padding: 12px 28px; background: var(--gold); color: #ffffff !important; border-radius: 980px; font-family: var(--serif); font-size: 15px; font-weight: 500; text-decoration: none !important; transition: all 0.2s ease; }
+  .email-btn:hover { background: var(--gold-deep) !important; transform: translateY(-1px); box-shadow: 0 8px 20px rgba(184, 148, 78, 0.3); }
+
+  .site-footer { padding: 60px 0 40px; background: var(--bg-alt); color: var(--text-soft); text-align: center; font-size: 13px; border-top: 1px solid var(--border-soft); }
+  .studio-logo { width: 64px; height: 64px; margin: 0 auto 16px; display: block; opacity: 0.85; }
+  .made-by { margin-bottom: 24px; line-height: 1.6; }
+  .made-by strong { color: var(--text); font-weight: 500; }
+  .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 24px; margin-bottom: 24px; }
+  .footer-links a:hover { color: var(--text); }
+  .copyright { font-size: 12px; color: var(--text-faint); }
+
+  @media (max-width: 640px) {
+    .page-hero { padding: 60px 0 40px; }
+    .content-section { padding: 50px 0 70px; }
+    .content-card { padding: 40px 28px; }
+    .nav-links { gap: 18px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav>
+    <a href="/TVStudioUSA/" class="brand"><em>TVStudio</em>OneUSA</a>
+    <ul class="nav-links">
+      <li><a href="/TVStudioUSA/">Overview</a></li>
+      <li><a href="/TVStudioUSA/support.html">Support</a></li>
+      <li><a href="/TVStudioUSA/privacy.html">Privacy</a></li>
+      <li><a href="mailto:support@graphe.one">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="breadcrumb"><a href="/TVStudioUSA/">← TVStudioOneUSA Overview</a></p>
+    <h1 class="page-title"><em>Support</em></h1>
+    <p class="page-subtitle">Straight answers about how TVStudioOneUSA works.</p>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="container">
+    <div class="content-card">
+
+      <h2>Getting <em>Started</em></h2>
+
+      <div class="faq-item">
+        <h3>Which devices does TVStudioOneUSA run on?</h3>
+        <p>iPhone and iPad with <strong>iOS 17 or later</strong>, and Android phones and tablets running <strong>Android 9 or later</strong>. See <a href="#android">On Android</a> below for the Android details.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Do I need to sign up or create an account?</h3>
+        <p>No. There is no account, no sign-in, and no email registration. Open the app and the US schedule loads automatically.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is TVStudioOneUSA free?</h3>
+        <p>TVStudioOneUSA comes with a <strong>free 28-day trial</strong> — the full app, nothing held back. After the trial, a single one-time purchase unlocks it forever. No subscription, no recurring charges.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why are some programs missing?</h3>
+        <p>TVStudioOneUSA only shows what broadcasters publish in their program guides. If a program isn’t listed, it’s almost always because it hasn’t been published yet. Pull down on the schedule to refresh. Local stations (your local ABC, CBS, NBC, FOX and PBS) need the optional EPG Best feed; see <a href="#local">Local Stations</a> below.</p>
+      </div>
+
+
+      <h2>Channels <em>&amp; Language</em></h2>
+
+      <div class="faq-item">
+        <h3>Which channels are included?</h3>
+        <p>Out of the box, hundreds of US national and cable channels — sports, movies, news, faith and entertainment — from a free community guide, about five days ahead. No account is needed.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I use the app in Spanish?</h3>
+        <p>Yes. TVStudioOneUSA is available in English and Spanish (Latin American). It follows your device’s language: set your iPhone, iPad or Android phone to Spanish and the app follows.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Why do some programs have less detail than others?</h3>
+        <p>Detail varies by broadcaster. Some channels publish rich category and synopsis data; others provide only titles and times. TVStudioOneUSA classifies with whatever the broadcaster supplies.</p>
+      </div>
+
+
+      <h2 id="local">Local <em>Stations</em></h2>
+
+      <div class="faq-item">
+        <h3>How do I get my local stations?</h3>
+        <p>Local stations come from <a href="https://epg.best">EPG Best</a>, a paid guide service you subscribe to yourself. On their website, create your channel list (including your local ABC, CBS, NBC, FOX and PBS stations), copy your personal XML feed link, then in the app open <strong>Settings → Local channels</strong>, paste the link and turn on <strong>Use EPG Best</strong>.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is my EPG Best link safe in the app?</h3>
+        <p>Yes. The link contains your EPG Best account access, so the app keeps it in your device’s encrypted secure storage, on that device only, never backed up, and sends it only to EPG Best. Treat it like a password: don’t share it.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Can I use EPG Best through a VPN?</h3>
+        <p>No. EPG Best’s terms don’t allow its feed to be used through a VPN, proxy or server, and it may suspend your link if it is. Use it from your phone or tablet on your normal connection.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What happens if my EPG Best feed stops working?</h3>
+        <p>The app falls back to the free built-in US guide automatically, so you still see the national and cable channels. Check your subscription on epg.best, or remove and re-add the link in Settings.</p>
+      </div>
+
+
+      <h2>Using the <em>Tabs</em></h2>
+
+      <div class="faq-item">
+        <h3>What's the difference between the six tabs?</h3>
+        <p><strong>Sports:</strong> live sporting events and sports-radio output. <strong>Movies:</strong> feature films and made-for-TV movies. <strong>Faith:</strong> religious channels, worship, and faith-themed programming. <strong>Talk:</strong> talk shows, panel shows, sports-talk and news. <strong>More:</strong> everything else — dramas, documentaries, comedy, reality, and radio — filterable by content genre in Settings. <strong>Favorites:</strong> heart a title and every future airing appears here — across days, channels and reruns.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>A program is in the wrong tab. What can I do?</h3>
+        <p>Classification is automatic — the app sorts each program from its channel, the guide’s category tags, and title keywords. Pull down to fetch the latest guide data, and consider turning on the optional AI enhancement (see below), which corrects many cases the raw guide data gets wrong. If something is consistently misplaced, <a href="mailto:support@graphe.one">email us</a> and we’ll fix it at the source.</p>
+      </div>
+
+
+      <h2><em>Reminders</em></h2>
+
+      <div class="faq-item">
+        <h3>How do reminders work?</h3>
+        <p>Tap the bell icon on any program that hasn’t started yet. TVStudioOneUSA schedules a notification on your device ten minutes before the program begins. Tap the bell again to cancel.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Do my favorites remind me automatically?</h3>
+        <p>Yes. When you heart a title, TVStudioOneUSA sets a reminder for every upcoming airing of it, and keeps doing so as new listings arrive. Notifications need your permission, and because devices limit how many can be scheduled at once, the soonest airings come first.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>I missed a notification. What happened?</h3>
+        <p>The first time you set a reminder, your device asks for permission; if you decline, no notifications can be delivered until you turn permission back on in your device’s Settings for TVStudioOneUSA.</p>
+      </div>
+
+
+      <h2>AI <em>Classification</em></h2>
+
+      <div class="faq-item">
+        <h3>Do I need an AI API key to use the app?</h3>
+        <p>No. TVStudioOneUSA works fully without one, using fast built-in rules that handle the large majority of the schedule. The AI is an optional enhancement that sharpens the tricky cases.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Which AI providers are supported?</h3>
+        <p>You can add your own key for Anthropic (Claude), OpenAI (GPT), or Google (Gemini). All three offer pay-as-you-go pricing. Get keys at <a href="https://console.anthropic.com">console.anthropic.com</a>, <a href="https://platform.openai.com">platform.openai.com</a>, or <a href="https://aistudio.google.com">aistudio.google.com</a>. Open <strong>Settings → AI Classification</strong> to add one.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How much does AI classification cost in practice?</h3>
+        <p>Typically a few cents a day. Each program title is sent only once and cached permanently on your device, so the cost shrinks over time as the cache fills.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I remove my API key?</h3>
+        <p>Clear it in Settings; it is removed from your device immediately. You can also revoke it in your provider’s console.</p>
+      </div>
+
+
+      <h2>Live Sports <em>Scores</em></h2>
+
+      <div class="faq-item">
+        <h3>How do I see a live scorecard?</h3>
+        <p>Open a live sporting event and tap <strong>Live scorecard</strong>. Team sports show the current score; ranked sports like golf and auto racing show a leaderboard. The free version reads scores via your AI provider’s web search, accurate to when you open or refresh it.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What is Premium Live Data?</h3>
+        <p>Optional. Add your own key for a sports-data provider (<strong>Settings → Premium Live Data</strong>) for a faster live feed. Use “Test connection” to confirm your key works. Any sport a premium provider doesn’t cover falls back to the free AI scorecard automatically.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does the app show betting odds?</h3>
+        <p>No. TVStudioOneUSA only ever shows scores, results and leaderboards — never betting odds or gambling information, by design.</p>
+      </div>
+
+
+      <h2>Purchases <em>&amp; Restore</em></h2>
+
+      <div class="faq-item">
+        <h3>What does the one-time purchase include?</h3>
+        <p>Everything, forever. The Lifetime Unlock is a single purchase — not a subscription — and covers all current features and future updates. The price is shown in the app and in the store.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>How do I restore my purchase on a new device?</h3>
+        <p>On iPhone and iPad, sign in with the same Apple Account and tap <strong>Restore Purchases</strong> in Settings. On Android, install the app from Google Play with the Google account you bought it with, then tap <strong>Restore Purchase</strong>. If that doesn’t sort it, <a href="mailto:support@graphe.one">email us</a>.</p>
+      </div>
+
+
+      <h2 id="android">On <em>Android</em></h2>
+
+      <div class="faq-item">
+        <h3>Why did my reminder arrive late?</h3>
+        <p>Android decides when background work runs. A reminder can be a minute or two late, and later if your phone has been idle for a while or Battery Saver is on. If you Force stop the app, reminders wait until you next open it. On Android 13 and later you must also allow notifications for TVStudioOneUSA when asked.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What does Android’s backup do with my data?</h3>
+        <p>If Android backup is on for your Google account, Android may restore your favorites, reminders list, settings and trial start date when you set up a new phone. That backup is run by Google under its own terms. Your API keys and your EPG Best link are never backed up, so enter them again on a new phone.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Do my favorites sync between devices on Android?</h3>
+        <p>No. On Android, favorites, reminders and settings stay on the phone you set them on.</p>
+      </div>
+
+
+      <h2>Privacy <em>&amp; Data</em></h2>
+
+      <div class="faq-item">
+        <h3>What data do you collect?</h3>
+        <p>None. We have no servers, accounts, analytics or tracking. See our <a href="/TVStudioUSA/privacy.html">Privacy Policy</a> for exactly what leaves your device when you use the optional local-stations, AI and live-score features.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Where does the schedule come from?</h3>
+        <p>The free guide comes from the community-maintained epgshare01 United States feed, downloaded anonymously with no identifier or location data. Local stations come from your own EPG Best subscription, if you add one.</p>
+      </div>
+
+    </div>
+
+    <div class="help-cta">
+      <h3>Still need <em>help</em>?</h3>
+      <p>Send us an email and we'll get back to you as quickly as we can.</p>
+      <a href="mailto:support@graphe.one" class="email-btn">support@graphe.one</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <img src="/assets/images/StudioGrapheOne_logo.png" alt="Studio Graphē One" class="studio-logo" onerror="this.style.display='none'">
+    <p class="made-by">Made by<br><strong>Studio Graphē One</strong></p>
+    <ul class="footer-links">
+      <li><a href="/TVStudioUSA/">TVStudioOneUSA</a></li>
+      <li><a href="/TVStudioUSA/support.html">Support</a></li>
+      <li><a href="/TVStudioUSA/privacy.html">Privacy Policy</a></li>
+      <li><a href="mailto:support@graphe.one">Contact</a></li>
+    </ul>
+    <p class="copyright">© 2026 Studio Graphē One Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
