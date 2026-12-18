@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generate an app's announcements feed from the post files: ScriptureStudy Pro's (the default), TV Studio One's
-(--app tvstudioone), Scrib's (--app scrib) or Graphē Dictionary's (--app graphedictionary).
+(--app tvstudioone), TVStudioOneUSA's (--app tvstudiousa), Scrib's (--app scrib) or Graphē Dictionary's (--app graphedictionary).
 
 What it does
 ------------
@@ -51,8 +51,8 @@ Post file format (see announcements/_TEMPLATE.md)
     [de]
     ...
 
-Three apps
-----------
+The apps
+--------
     --app scripturestudy   (default) posts in announcements/, languages in tools/app_languages.json, feed under
                            docs/ScriptureStudy/, plus the RSS feed and the public news page.
     --app tvstudioone      posts in announcements/tvstudioone/, languages in tools/app_languages_tvstudioone.json
@@ -64,6 +64,12 @@ Three apps
                            and ios. Audiences: all, trial, full (owns the Lifetime unlock), expired; never basic.
                            Buttons: none, openUrl and openSettings; openCatalogue and openModule show no button there,
                            so they are refused.
+    --app tvstudiousa      posts in announcements/tvstudiousa/, languages in tools/app_languages_tvstudiousa.json
+                           (TVStudioOneUSA's own string catalogue, TVStudioOneUSA/Sources/TVStudioOne/Resources/
+                           Localizable.xcstrings: English and Spanish), feed at
+                           docs/TVStudioUSA/resources/announcements/announcements.json
+                           (https://graphe.one/TVStudioUSA/resources/announcements/announcements.json) and nothing else.
+                           Everything else as TV Studio One: Android, iPhone and iPad; the same audiences and buttons.
     --app scrib            posts in announcements/scrib/, languages in tools/app_languages_scrib.json (Scrib's own
                            string catalogue, Scrib/Scrib/Localizable.xcstrings; en-GB is served from en and needs no
                            text of its own), feed at docs/Scrib/resources/announcements/announcements.json
@@ -122,6 +128,18 @@ APPS = {
         "posts": "announcements/tvstudioone",
         "feed": "docs/TVStudioOne/resources/announcements",
         "languages": "tools/app_languages_tvstudioone.json",
+        "platforms": ["android", "ios"],
+        "audiences": ["all", "trial", "full", "expired"],
+        "actions": ["none", "openSettings", "openUrl"],
+        "extras": False,
+    },
+    # TVStudioOneUSA (Richard, 18 December 2026): the same rules as TV Studio One, its own posts, languages and feed,
+    # so a post reaches one app and not the other.
+    "tvstudiousa": {
+        "name": "TVStudioOneUSA",
+        "posts": "announcements/tvstudiousa",
+        "feed": "docs/TVStudioUSA/resources/announcements",
+        "languages": "tools/app_languages_tvstudiousa.json",
         "platforms": ["android", "ios"],
         "audiences": ["all", "trial", "full", "expired"],
         "actions": ["none", "openSettings", "openUrl"],
@@ -594,7 +612,7 @@ def run(root, today, now, check_only=False, app_strings=None, app="scripturestud
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Generate an app's announcements feed (ScriptureStudy Pro, TV Studio One, Scrib or Graphē Dictionary).")
+    ap = argparse.ArgumentParser(description="Generate an app's announcements feed (ScriptureStudy Pro, TV Studio One, TVStudioOneUSA, Scrib or Graphē Dictionary).")
     ap.add_argument("--app", choices=sorted(APPS), default="scripturestudy",
                     help="which app's feed (default scripturestudy)")
     ap.add_argument("--check", action="store_true", help="validate only; write nothing")

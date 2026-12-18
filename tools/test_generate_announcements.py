@@ -492,6 +492,69 @@ class TVStudioOneTests(unittest.TestCase):
         self.assertTrue(any("app_languages_tvstudioone.json lists languages the app does not have: lv" in e for e in errors), errors)
 
 
+# ---------------------------------------------------------------------------------------- TVStudioOneUSA
+
+USA_LANGUAGES = json.loads((Path(__file__).resolve().parent / "app_languages_tvstudiousa.json").read_text(encoding="utf-8"))["languages"]
+USA_FEED = "docs/TVStudioUSA/resources/announcements/announcements.json"
+
+
+class USASite(TVSite):
+    """TV Studio One's layout plus TVStudioOneUSA's own posts folder and language list, side by side."""
+    def __init__(self):
+        super().__init__()
+        (self.root / "announcements" / "tvstudiousa").mkdir()
+        (self.root / "tools" / "app_languages_tvstudiousa.json").write_text(
+            json.dumps({"languages": USA_LANGUAGES, "languageFilterMinVersion": "1.0.1"}), encoding="utf-8")
+
+    def add_usa(self, name, text):
+        (self.root / "announcements" / "tvstudiousa" / name).write_text(text, encoding="utf-8")
+
+    def run_usa(self, **kw):
+        return g.run(self.root, kw.pop("today", TODAY), NOW, app="tvstudiousa", **kw)
+
+    def usa_feed(self):
+        return json.loads((self.root / USA_FEED).read_text(encoding="utf-8"))
+
+
+class TVStudioOneUSATests(unittest.TestCase):
+    def setUp(self):
+        self.site = USASite()
+
+    def tearDown(self):
+        self.site.dir.cleanup()
+
+    def test_the_languages_are_english_and_spanish(self):
+        self.assertEqual(USA_LANGUAGES, ["en", "es"])
+
+    def test_a_usa_post_reaches_only_the_usa_feed(self):
+        self.site.add_usa("2026-12-18-app.md", tv_post(languages=USA_LANGUAGES, pid="2026-12-18-app"))
+        errors, written = self.site.run_usa()
+        self.assertEqual(errors, [])
+        self.assertEqual([Path(w).relative_to(self.site.root).as_posix() for w in written], [USA_FEED])
+        self.assertEqual([i["id"] for i in self.site.usa_feed()["items"]], ["2026-12-18-app"])
+        # The UK app's feed is neither written nor fed this post.
+        self.assertFalse((self.site.root / TV_FEED).exists())
+        self.assertEqual(self.site.run()[0], [])
+        self.assertEqual(self.site.feed()["items"], [])
+
+    def test_a_tv_studio_one_post_never_reaches_the_usa_feed(self):
+        self.site.add("2026-11-05-app.md", tv_post())
+        self.assertEqual(self.site.run_usa()[0], [])
+        self.assertEqual(self.site.usa_feed()["items"], [])
+
+    def test_spanish_is_required(self):
+        self.site.add_usa("2026-12-18-app.md", tv_post(languages=["en"], pid="2026-12-18-app"))
+        errors, written = self.site.run_usa()
+        self.assertTrue(any("missing 1 of 2 languages: es" in e for e in errors), errors)
+        self.assertEqual(written, [])
+
+    def test_the_same_rules_as_tv_studio_one(self):
+        for key in ("platforms", "audiences", "actions", "extras"):
+            self.assertEqual(g.APPS["tvstudiousa"][key], g.APPS["tvstudioone"][key], key)
+        self.site.add_usa("2026-12-18-app.md", tv_post(languages=USA_LANGUAGES, pid="2026-12-18-app", audience="basic"))
+        self.assertTrue(any("basic" in e for e in self.site.run_usa()[0]))
+
+
 # ---------------------------------------------------------------------------------------- Scrib
 
 SCRIB_LANGUAGES = json.loads((Path(__file__).resolve().parent / "app_languages_scrib.json").read_text(encoding="utf-8"))["languages"]

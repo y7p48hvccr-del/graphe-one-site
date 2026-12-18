@@ -1,0 +1,8 @@
+{
+  "_note": "The interface languages of TVStudioOneUSA: its own string catalogue, TVStudioOneUSA/Sources/TVStudioOne/Resources/Localizable.xcstrings. Every announcement for TVStudioOneUSA must exist in every one. Keep in step with that file: run tools/generate_announcements.py --check --app tvstudiousa --app-strings <that file>.",
+  "languages": [
+    "en",
+    "es"
+  ],
+  "languageFilterMinVersion": "1.0.1"
+}
