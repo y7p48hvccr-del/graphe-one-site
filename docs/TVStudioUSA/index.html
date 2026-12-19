@@ -53,6 +53,9 @@
   .lede { max-width: 620px; margin: 0 auto; font-family: var(--serif); font-style: italic; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.55; color: var(--text-soft); }
 
   .section { padding: 90px 0; }
+  .video-section { padding-bottom: 0; }
+  .video-frame { max-width: 960px; margin: 0 auto; border-radius: var(--radius); overflow: hidden; background: #0b1426; box-shadow: 0 18px 50px rgba(29, 41, 57, 0.22); }
+  .video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
   .section-head { text-align: center; max-width: 760px; margin: 0 auto 56px; }
   .section-eyebrow { font-size: 13px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--text-soft); margin-bottom: 18px; }
   .headline { font-family: var(--serif); font-size: clamp(28px, 4vw, 40px); font-weight: 500; letter-spacing: -0.015em; line-height: 1.1; margin-bottom: 18px; color: var(--text); }
@@ -135,6 +138,21 @@
     <p class="lede">Find what you actually want to watch on US TV — in a few taps.</p>
     <p class="hero-note">iPhone, iPad and Android · English and Español</p>
     <p class="hero-note">Coming soon to the App Store and Google Play.</p>
+  </div>
+</section>
+
+<section class="section video-section" id="video">
+  <div class="container">
+    <div class="section-head">
+      <p class="section-eyebrow">See it in action</p>
+      <h2 class="headline">Set up in <em>seconds</em>.</h2>
+      <p class="section-lede">Choose your state once and the guide is ready, in your time zone, with your local news channels.</p>
+    </div>
+    <div class="video-frame">
+      <video controls playsinline muted preload="none" poster="/assets/images/tvstudiooneusa-preview-poster.jpg" width="1920" height="1080" aria-label="TVStudioOneUSA in action: setting up your state, then the News and Sports tabs">
+        <source src="/assets/videos/tvstudiooneusa-preview.mp4" type="video/mp4">
+      </video>
+    </div>
   </div>
 </section>
 
