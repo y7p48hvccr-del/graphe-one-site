@@ -1,0 +1,387 @@
+{
+  "feeds": [
+    {
+      "id": "dp247-freeview-epg",
+      "label": "DP247 Freeview-EPG (UK)",
+      "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 5,
+      "min_bytes": 10000
+    },
+    {
+      "id": "epgshare01-uk",
+      "label": "epgshare01 UK1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 100000,
+      "epgshare_country_prefix": "UK"
+    },
+    {
+      "id": "epgshare01-at",
+      "label": "epgshare01 AT1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "AT"
+    },
+    {
+      "id": "epgshare01-hr",
+      "label": "epgshare01 HR1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "HR"
+    },
+    {
+      "id": "epgshare01-cy",
+      "label": "epgshare01 CY1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "CY"
+    },
+    {
+      "id": "epgshare01-cz",
+      "label": "epgshare01 CZ1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "CZ"
+    },
+    {
+      "id": "epgshare01-dk",
+      "label": "epgshare01 DK1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "DK"
+    },
+    {
+      "id": "epgshare01-fi",
+      "label": "epgshare01 FI1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "FI"
+    },
+    {
+      "id": "epgshare01-fr",
+      "label": "epgshare01 FR1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "FR"
+    },
+    {
+      "id": "epgshare01-de",
+      "label": "epgshare01 DE1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "DE"
+    },
+    {
+      "id": "epgshare01-gr",
+      "label": "epgshare01 GR1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "GR"
+    },
+    {
+      "id": "epgshare01-hu",
+      "label": "epgshare01 HU1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "HU"
+    },
+    {
+      "id": "epgshare01-ie",
+      "label": "epgshare01 IE1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "IE"
+    },
+    {
+      "id": "epgshare01-it",
+      "label": "epgshare01 IT1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "IT"
+    },
+    {
+      "id": "epgshare01-lv",
+      "label": "epgshare01 LV1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "LV"
+    },
+    {
+      "id": "epgshare01-lt",
+      "label": "epgshare01 LT1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "LT"
+    },
+    {
+      "id": "epgshare01-lu",
+      "label": "epgshare01 LU1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "LU"
+    },
+    {
+      "id": "epgshare01-mt",
+      "label": "epgshare01 MT1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "MT"
+    },
+    {
+      "id": "epgshare01-nl",
+      "label": "epgshare01 NL1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "NL"
+    },
+    {
+      "id": "epgshare01-no",
+      "label": "epgshare01 NO1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "NO"
+    },
+    {
+      "id": "epgshare01-pl",
+      "label": "epgshare01 PL1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "PL"
+    },
+    {
+      "id": "epgshare01-pt",
+      "label": "epgshare01 PT1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "PT"
+    },
+    {
+      "id": "epgshare01-ro",
+      "label": "epgshare01 RO1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "RO"
+    },
+    {
+      "id": "epgshare01-sk",
+      "label": "epgshare01 SK1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "SK"
+    },
+    {
+      "id": "epgshare01-es",
+      "label": "epgshare01 ES1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "ES"
+    },
+    {
+      "id": "epgshare01-se",
+      "label": "epgshare01 SE1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "SE"
+    },
+    {
+      "id": "epgshare01-ch",
+      "label": "epgshare01 CH1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "CH"
+    },
+    {
+      "id": "epgshare01-tr",
+      "label": "epgshare01 TR1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "TR"
+    },
+    {
+      "id": "epgshare01-in",
+      "label": "epgshare01 IN1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "IN"
+    },
+    {
+      "id": "epgshare01-id",
+      "label": "epgshare01 ID1",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "ID"
+    },
+    {
+      "id": "epgshare01-be",
+      "label": "epgshare01 BE2",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "BE"
+    },
+    {
+      "id": "epgshare01-ca",
+      "label": "epgshare01 CA2",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "CA"
+    },
+    {
+      "id": "epg.pw-ru",
+      "label": "epg.pw Russia",
+      "url": "https://epg.pw/xmltv/epg_RU.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000
+    },
+    {
+      "id": "open-epg-ua",
+      "label": "open-epg Ukraine",
+      "url": "https://www.open-epg.com/files/ukraine.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000
+    },
+    {
+      "id": "epgshare01-us",
+      "label": "epgshare01 US2",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+      "apps": [
+        "TV Studio USA"
+      ],
+      "min_days_ahead": 1,
+      "min_bytes": 10000,
+      "epgshare_country_prefix": "US"
+    }
+  ]
+}
+
