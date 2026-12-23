@@ -1,13 +1,12 @@
 {
-  "_about": "Guide files used by TV Studio One and TV Studio USA. The daily EPG feed watch (.github/workflows/epg-feed-watch.yml) checks each one. When an app's feed address changes, change it here too.",
+  "_about": "Guide files used by TV Studio One and TV Studio USA. The daily EPG feed watch (.github/workflows/epg-feed-watch.yml) checks each one. TV Studio USA offers only the United States, so its one shared file is US2; a user's own EPG Best link is private to them and isn't checked. When an app's feed address changes, change it here too.",
   "defaultMinDays": 1,
   "feeds": [
     {
       "name": "UK (DP247 spine)",
       "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
       "apps": [
-        "TV Studio One",
-        "TV Studio USA"
+        "TV Studio One"
       ],
       "minDays": 5
     },
@@ -15,8 +14,7 @@
       "name": "UK (epgshare01 UK1)",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
       "apps": [
-        "TV Studio One",
-        "TV Studio USA"
+        "TV Studio One"
       ],
       "epgshare": "UK",
       "stem": "UK1"
@@ -277,8 +275,7 @@
       "name": "BE",
       "url": "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz",
       "apps": [
-        "TV Studio One",
-        "TV Studio USA"
+        "TV Studio One"
       ],
       "epgshare": "BE",
       "stem": "BE2"
@@ -305,16 +302,14 @@
       "name": "RU (epg.pw)",
       "url": "https://epg.pw/xmltv/epg_RU.xml.gz",
       "apps": [
-        "TV Studio One",
-        "TV Studio USA"
+        "TV Studio One"
       ]
     },
     {
       "name": "UA (open-epg)",
       "url": "https://www.open-epg.com/files/ukraine.xml.gz",
       "apps": [
-        "TV Studio One",
-        "TV Studio USA"
+        "TV Studio One"
       ],
       "minDays": 1
     }
