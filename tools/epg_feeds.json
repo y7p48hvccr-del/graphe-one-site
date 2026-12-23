@@ -1,0 +1,322 @@
+{
+  "_about": "Guide files used by TV Studio One and TV Studio USA. The daily EPG feed watch (.github/workflows/epg-feed-watch.yml) checks each one. When an app's feed address changes, change it here too.",
+  "defaultMinDays": 1,
+  "feeds": [
+    {
+      "name": "UK (DP247 spine)",
+      "url": "https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml",
+      "apps": [
+        "TV Studio One",
+        "TV Studio USA"
+      ],
+      "minDays": 5
+    },
+    {
+      "name": "UK (epgshare01 UK1)",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz",
+      "apps": [
+        "TV Studio One",
+        "TV Studio USA"
+      ],
+      "epgshare": "UK",
+      "stem": "UK1"
+    },
+    {
+      "name": "AT",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_AT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "AT",
+      "stem": "AT1"
+    },
+    {
+      "name": "HR",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "HR",
+      "stem": "HR1"
+    },
+    {
+      "name": "CY",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CY1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "CY",
+      "stem": "CY1"
+    },
+    {
+      "name": "CZ",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CZ1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "CZ",
+      "stem": "CZ1"
+    },
+    {
+      "name": "DK",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "DK",
+      "stem": "DK1"
+    },
+    {
+      "name": "FI",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_FI1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "FI",
+      "stem": "FI1"
+    },
+    {
+      "name": "FR",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "FR",
+      "stem": "FR1"
+    },
+    {
+      "name": "DE",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "DE",
+      "stem": "DE1"
+    },
+    {
+      "name": "GR",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "GR",
+      "stem": "GR1"
+    },
+    {
+      "name": "HU",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "HU",
+      "stem": "HU1"
+    },
+    {
+      "name": "IE",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "IE",
+      "stem": "IE1"
+    },
+    {
+      "name": "IT",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "IT",
+      "stem": "IT1"
+    },
+    {
+      "name": "LV",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LV1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "LV",
+      "stem": "LV1"
+    },
+    {
+      "name": "LT",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "LT",
+      "stem": "LT1"
+    },
+    {
+      "name": "LU",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_LU1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "LU",
+      "stem": "LU1"
+    },
+    {
+      "name": "MT",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_MT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "MT",
+      "stem": "MT1"
+    },
+    {
+      "name": "NL",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "NL",
+      "stem": "NL1"
+    },
+    {
+      "name": "NO",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_NO1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "NO",
+      "stem": "NO1"
+    },
+    {
+      "name": "PL",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_PL1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "PL",
+      "stem": "PL1"
+    },
+    {
+      "name": "PT",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "PT",
+      "stem": "PT1"
+    },
+    {
+      "name": "RO",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "RO",
+      "stem": "RO1"
+    },
+    {
+      "name": "SK",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "SK",
+      "stem": "SK1"
+    },
+    {
+      "name": "ES",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "ES",
+      "stem": "ES1"
+    },
+    {
+      "name": "SE",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "SE",
+      "stem": "SE1"
+    },
+    {
+      "name": "CH",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CH1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "CH",
+      "stem": "CH1"
+    },
+    {
+      "name": "TR",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "TR",
+      "stem": "TR1"
+    },
+    {
+      "name": "IN",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "IN",
+      "stem": "IN1"
+    },
+    {
+      "name": "ID",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_ID1.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "ID",
+      "stem": "ID1"
+    },
+    {
+      "name": "BE",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_BE2.xml.gz",
+      "apps": [
+        "TV Studio One",
+        "TV Studio USA"
+      ],
+      "epgshare": "BE",
+      "stem": "BE2"
+    },
+    {
+      "name": "CA",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_CA2.xml.gz",
+      "apps": [
+        "TV Studio One"
+      ],
+      "epgshare": "CA",
+      "stem": "CA2"
+    },
+    {
+      "name": "US",
+      "url": "https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz",
+      "apps": [
+        "TV Studio USA"
+      ],
+      "epgshare": "US",
+      "stem": "US2"
+    },
+    {
+      "name": "RU (epg.pw)",
+      "url": "https://epg.pw/xmltv/epg_RU.xml.gz",
+      "apps": [
+        "TV Studio One",
+        "TV Studio USA"
+      ]
+    },
+    {
+      "name": "UA (open-epg)",
+      "url": "https://www.open-epg.com/files/ukraine.xml.gz",
+      "apps": [
+        "TV Studio One",
+        "TV Studio USA"
+      ],
+      "minDays": 1
+    }
+  ]
+}
