@@ -2474,12 +2474,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Bulu/Bibles/Kalate Zambe Nnomo a Mfefe Mfefé Nkôñelan [B].graphe"
-          },
-          {
-            "title": "Ŋwàklù Fùyèn Kàn Mù Fê (Cameron)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Bulu/Bibles/Ŋwàklù Fùyèn Kàn Mù Fê (Cameron) [B].graphe"
           }
         ],
         "Commentaries": [
@@ -2488,7 +2482,22 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Bulu/Commentaries/Kalate Zambe Nnomo a Mfefe Mfefé Nkôñelan [C].graphe"
-          },
+          }
+        ]
+      }
+    },
+    {
+      "language": "Bum",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Ŋwàklù Fùyèn Kàn Mù Fê (Cameron)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Bulu/Bibles/Ŋwàklù Fùyèn Kàn Mù Fê (Cameron) [B].graphe"
+          }
+        ],
+        "Commentaries": [
           {
             "title": "Ŋwàklù Fùyèn Kàn Mù Fê (Cameron)",
             "type": "Commentary",
@@ -4481,6 +4490,14 @@
             "extension": ".graphe",
             "path": "Crimean Tatar/Dictionaries/Мукъаддес Китап къырымтатар тилинде, 2008 [D].graphe"
           }
+        ],
+        "Other": [
+          {
+            "title": "Мукъаддес Китап къырымтатар тилинде, 2008",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Мукъаддес Китап къырымтатар тилинде, 2008.graphe"
+          }
         ]
       }
     },
@@ -4932,6 +4949,14 @@
             "extension": ".graphe",
             "path": "Dargwa/Dictionaries/Инжил- Матфейла ГIяхI хабар; Лукала гІяхІ хабар, 2013 [D].graphe"
           }
+        ],
+        "Other": [
+          {
+            "title": "Инжил- Матфейла ГIяхI хабар; Лукала гІяхІ хабар, 2013",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Инжил- Матфейла ГIяхI хабар; Лукала гІяхІ хабар, 2013.graphe"
+          }
         ]
       }
     },
@@ -5201,6 +5226,12 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "English/Bibles/Ge'ez Bible.graphe"
+          },
+          {
+            "title": "The Holy Bible, King James Version - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Lithuanian/Bibles/The Holy Bible, King James Version - StudioGraphēEditions.graphe"
           },
           {
             "title": "World Messianic Bible British Edition - StudioOneEditions",
@@ -7503,12 +7534,6 @@
             "path": "English/Other/English word-forms.graphe"
           },
           {
-            "title": "Karaqalpaq tilindegi Muxaddes Kitap, 2016",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Karaqalpaq tilindegi Muxaddes Kitap, 2016.graphe"
-          },
-          {
             "title": "Magyar Bibliatársulat új fordítású Bibliája",
             "type": "Module",
             "extension": ".graphe",
@@ -7537,36 +7562,6 @@
             "type": "Module",
             "extension": ".graphe",
             "path": "English/Other/Sväté písmo - Jeruzalemská Biblia.graphe"
-          },
-          {
-            "title": "Инжил- Матфейла ГIяхI хабар; Лукала гІяхІ хабар, 2013",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Инжил- Матфейла ГIяхI хабар; Лукала гІяхІ хабар, 2013.graphe"
-          },
-          {
-            "title": "Карақалпақ тилиндеги Мухаддес Китап, 2016",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Карақалпақ тилиндеги Мухаддес Китап, 2016.graphe"
-          },
-          {
-            "title": "Мукъаддес Китап къырымтатар тилинде, 2008",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Мукъаддес Китап къырымтатар тилинде, 2008.graphe"
-          },
-          {
-            "title": "Святой Библия - StudioOneEditions",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Святой Библия - StudioOneEditions.graphe"
-          },
-          {
-            "title": "Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013.graphe"
           }
         ],
         "Reading Plans": [
@@ -9903,6 +9898,27 @@
       }
     },
     {
+      "language": "Gun",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "BIBLU WIWE LỌ 1923",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Mbya Guaraní/Bibles/BIBLU WIWE LỌ 1923 [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "BIBLU WIWE LỌ 1923",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Mbya Guaraní/Commentaries/BIBLU WIWE LỌ 1923 [C].graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Gusii",
       "categories": {
         "Bibles": [
@@ -10206,12 +10222,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Hiligaynon/Bibles/Ang Pulong Sang Dios.graphe"
-          },
-          {
-            "title": "Biibilya Nyēē Tiliil",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Hiligaynon/Bibles/Biibilya Nyēē Tiliil.graphe"
           }
         ]
       }
@@ -10733,6 +10743,33 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Icelandic/Dictionaries/Icelandic-Cesky slovník.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Idakho-Isukha-Tiriki",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tsotso/Bibles/IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA [B].graphe"
+          },
+          {
+            "title": "Ibibilia Indakatifu- (Lutirichi, Lwitakho nende Lwisukha)- StudioGraph",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tsotso/Bibles/Ibibilia Indakatifu- (Lutirichi, Lwitakho nende Lwisukha)- StudioGraph.graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Tsotso/Commentaries/IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA [C].graphe"
           }
         ]
       }
@@ -11603,6 +11640,14 @@
             "extension": ".graphe",
             "path": "Kalmyk/Dictionaries/Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013 [D].graphe"
           }
+        ],
+        "Other": [
+          {
+            "title": "Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013.graphe"
+          }
         ]
       }
     },
@@ -11777,6 +11822,20 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Kara-Kalpak/Commentaries/Карақалпақ тилиндеги Мухаддес Китап, 2016 [C].graphe"
+          }
+        ],
+        "Other": [
+          {
+            "title": "Karaqalpaq tilindegi Muxaddes Kitap, 2016",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Karaqalpaq tilindegi Muxaddes Kitap, 2016.graphe"
+          },
+          {
+            "title": "Карақалпақ тилиндеги Мухаддес Китап, 2016",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Карақалпақ тилиндеги Мухаддес Китап, 2016.graphe"
           }
         ]
       }
@@ -11957,6 +12016,27 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Kikuyu/Commentaries/IBUKU RĨA ŨHORO ŨRĨA MWEGA, 2014 [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Kim",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Bible kim",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tofa/Bibles/Bible kim [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Bible kim",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Tofa/Commentaries/Bible kim [C].graphe"
           }
         ]
       }
@@ -12899,12 +12979,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Lithuanian/Bibles/Šventasis Raštas- Senasis ir Naujasis Testament - StudioGraphēEditions.graphe"
-          },
-          {
-            "title": "The Holy Bible, King James Version - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Lithuanian/Bibles/The Holy Bible, King James Version - StudioGraphēEditions.graphe"
           }
         ],
         "Commentaries": [
@@ -13804,24 +13878,10 @@
       "categories": {
         "Bibles": [
           {
-            "title": "BIBLU WIWE LỌ 1923",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Mbya Guaraní/Bibles/BIBLU WIWE LỌ 1923 [B].graphe"
-          },
-          {
             "title": "Nhanderuete ayvu iky'a e'ỹ va'e",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Mbya Guaraní/Bibles/Nhanderuete ayvu iky'a e'ỹ va'e [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "BIBLU WIWE LỌ 1923",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Mbya Guaraní/Commentaries/BIBLU WIWE LỌ 1923 [C].graphe"
           }
         ]
       }
@@ -14881,6 +14941,12 @@
       "categories": {
         "Bibles": [
           {
+            "title": "KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Somali/Bibles/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [B].graphe"
+          },
+          {
             "title": "KITAABA WOYYICHA",
             "type": "Bible",
             "extension": ".graphe",
@@ -14912,6 +14978,12 @@
           }
         ],
         "Commentaries": [
+          {
+            "title": "KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Somali/Commentaries/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [C].graphe"
+          },
           {
             "title": "KITAABA WOYYICHA",
             "type": "Commentary",
@@ -16702,12 +16774,6 @@
             "path": "Romanian/Bibles/Biblia sau Sfânta Scriptură cu Trimiteri 1924, Dumitru Cornilescu [B].graphe"
           },
           {
-            "title": "Findel i DeeƁwe Ti Alis i Ron",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Romanian/Bibles/Findel i DeeƁwe Ti Alis i Ron [B].graphe"
-          },
-          {
             "title": "Noul Testament CLV, 1993",
             "type": "Bible",
             "extension": ".graphe",
@@ -16810,12 +16876,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Romanian/Commentaries/Cuvântul viu [C].graphe"
-          },
-          {
-            "title": "Findel i DeeƁwe Ti Alis i Ron",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Romanian/Commentaries/Findel i DeeƁwe Ti Alis i Ron [C].graphe"
           },
           {
             "title": "Noul Testament CLV, 1993",
@@ -17091,6 +17151,27 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Romany/Commentaries/Библия - Пэ Балтитко Романи чиб (Романэс) 2019 [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Ron",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Findel i DeeƁwe Ti Alis i Ron",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Romanian/Bibles/Findel i DeeƁwe Ti Alis i Ron [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Findel i DeeƁwe Ti Alis i Ron",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Romanian/Commentaries/Findel i DeeƁwe Ti Alis i Ron [C].graphe"
           }
         ]
       }
@@ -18235,12 +18316,6 @@
             "path": "Russian/Dictionaries/Словарь редких и заимствованных слов к Синодальному переводу Библии.graphe"
           },
           {
-            "title": "Татар теленең аңлатмалы сүзлеге",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Татар теленең аңлатмалы сүзлеге.graphe"
-          },
-          {
             "title": "Татарско-русский большой словарь",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -18475,6 +18550,19 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Saamia/Commentaries/Ekitabo kya Yeremia.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Sabaot",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Biibilya Nyēē Tiliil",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Hiligaynon/Bibles/Biibilya Nyēē Tiliil.graphe"
           }
         ]
       }
@@ -19289,24 +19377,10 @@
       "categories": {
         "Bibles": [
           {
-            "title": "KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Somali/Bibles/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [B].graphe"
-          },
-          {
             "title": "Somali Bible, 2008",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Somali/Bibles/Somali Bible, 2008.graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Somali/Commentaries/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [C].graphe"
           }
         ]
       }
@@ -20932,6 +21006,19 @@
       }
     },
     {
+      "language": "Tatar",
+      "categories": {
+        "Dictionaries": [
+          {
+            "title": "Татар теленең аңлатмалы сүзлеге",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Russian/Dictionaries/Татар теленең аңлатмалы сүзлеге.graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Telugu తెలుగు",
       "categories": {
         "Bibles": [
@@ -21243,27 +21330,6 @@
       }
     },
     {
-      "language": "Tofa",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Bible kim",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tofa/Bibles/Bible kim [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Bible kim",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Tofa/Commentaries/Bible kim [C].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Tojolabal",
       "categories": {
         "Bibles": [
@@ -21367,33 +21433,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Tsonga/Bibles/Xitsonga.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Tsotso",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tsotso/Bibles/IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA [B].graphe"
-          },
-          {
-            "title": "Ibibilia Indakatifu- (Lutirichi, Lwitakho nende Lwisukha)- StudioGraph",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tsotso/Bibles/Ibibilia Indakatifu- (Lutirichi, Lwitakho nende Lwisukha)- StudioGraph.graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Tsotso/Commentaries/IBIBILIA INDAKATIFU MU LUTIRICHI, LWITAKHO NENDE LWISUKHA [C].graphe"
           }
         ]
       }
@@ -21617,6 +21656,12 @@
           }
         ],
         "Other": [
+          {
+            "title": "Святой Библия - StudioOneEditions",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Святой Библия - StudioOneEditions.graphe"
+          },
           {
             "title": "Тувинские словоформы",
             "type": "Module",
