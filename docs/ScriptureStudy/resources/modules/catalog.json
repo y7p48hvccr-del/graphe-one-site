@@ -2971,7 +2971,7 @@
       }
     },
     {
-      "language": "Chinese 中文 (Cantonese 粵語)",
+      "language": "Chinese 中文 (Cantonese 粵語 粤语)",
       "categories": {
         "Bibles": [
           {
@@ -3023,7 +3023,7 @@
       }
     },
     {
-      "language": "Chinese 中文 (Hakka 客家話)",
+      "language": "Chinese 中文 (Hakka 客家話 客家话)",
       "categories": {
         "Bibles": [
           {
@@ -12213,7 +12213,7 @@
       }
     },
     {
-      "language": "Kurdish Kurdî",
+      "language": "Kurdish Kurdî Kurmancî",
       "categories": {
         "Bibles": [
           {
@@ -18748,7 +18748,7 @@
       }
     },
     {
-      "language": "Serbian Српски",
+      "language": "Serbian Српски Srpski",
       "categories": {
         "Bibles": [
           {
@@ -22046,7 +22046,7 @@
       }
     },
     {
-      "language": "Uzbek Oʻzbekcha",
+      "language": "Uzbek O'zbekcha Ўзбекча",
       "categories": {
         "Bibles": [
           {
