@@ -1049,6 +1049,19 @@
       }
     },
     {
+      "language": "Apalaí",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "O Novo Testamento na Apalaí",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na Apalaí.graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Arabela",
       "categories": {
         "Bibles": [
@@ -2784,10 +2797,22 @@
             "path": "Cebuano/Bibles/Ang Bag-ong Maayong Balita Biblia.graphe"
           },
           {
+            "title": "Ang Biblia- Bugna Version - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe"
+          },
+          {
             "title": "Ang Pulong Sa Dios",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Cebuano/Bibles/Ang Pulong Sa Dios.graphe"
+          },
+          {
+            "title": "Cebuano Ang Biblia, Bugna Version, 1917",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Cebuano Ang Biblia, Bugna Version, 1917.graphe"
           }
         ],
         "Dictionaries": [
@@ -4263,6 +4288,12 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Aramaic New Testament, 1905",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Aramaic New Testament, 1905.graphe"
+          },
+          {
             "title": "Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known",
             "type": "Bible",
             "extension": ".graphe",
@@ -4368,6 +4399,45 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Copainalá Zoque/Bibles/Zoque Copainalá New Testament.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Coptic",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Coptic New Testament",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Coptic New Testament.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Coptic (Bohairic)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Bohairic New Testament, 2011",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Bohairic New Testament, 2011.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Coptic (Sahidic)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006.graphe"
           }
         ]
       }
@@ -10219,6 +10289,19 @@
       }
     },
     {
+      "language": "Hixkaryána",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Novo Testamento na língua Hixkaryána",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Къумукъ Novo Testamento na língua Hixkaryána.graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Hmar",
       "categories": {
         "Bibles": [
@@ -11041,6 +11124,19 @@
       }
     },
     {
+      "language": "Jamaican Patois",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Di Jamiekan Nyuu Testiment",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Di Jamiekan Nyuu Testiment.graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Japanese 日本語",
       "categories": {
         "Bibles": [
@@ -11367,6 +11463,19 @@
       }
     },
     {
+      "language": "Kabyle Taqbaylit",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Kabyle New Testament",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Kabyle New Testament.graphe"
+          }
+        ]
+      }
+    },
+    {
       "language": "Kadazan Dusun",
       "categories": {
         "Bibles": [
@@ -11375,6 +11484,19 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Kadazan Dusun/Bibles/Buuk Do Kinorohingan [B].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Kadiwéu",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Novo Testamento na língua Kadiwéu do Brasil, 2014",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Novo Testamento na língua Kadiwéu do Brasil, 2014.graphe"
           }
         ]
       }
@@ -12226,6 +12348,19 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Kpelle/Commentaries/Yálá laawoo hɛɓɛ (dc) [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Kumyk Къумукъ",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Къумукъ тил",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Къумукъ тил.graphe"
           }
         ]
       }
@@ -13092,6 +13227,19 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Macedonian/Commentaries/Свето Писмо- Стандардна Библија 2006 - StudioGraphēEditions.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Macushi",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "O Novo Testamento na língua Macushi",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Macushi.graphe"
           }
         ]
       }
@@ -14168,6 +14316,19 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "NUGUNU/Commentaries/Nogálɔ ná mammana ya Gɛɔyɔ [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Nadëb",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "O Novo Testamento na língua Nadëb",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Nadëb.graphe"
           }
         ]
       }
@@ -18285,109 +18446,6 @@
       }
     },
     {
-      "language": "SMALL LANGUAGES",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Ang Biblia- Bugna Version - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe"
-          },
-          {
-            "title": "Aramaic New Testament, 1905",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Aramaic New Testament, 1905.graphe"
-          },
-          {
-            "title": "Bohairic New Testament, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Bohairic New Testament, 2011.graphe"
-          },
-          {
-            "title": "Cebuano Ang Biblia, Bugna Version, 1917",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Cebuano Ang Biblia, Bugna Version, 1917.graphe"
-          },
-          {
-            "title": "Coptic New Testament",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Coptic New Testament.graphe"
-          },
-          {
-            "title": "Di Jamiekan Nyuu Testiment",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Di Jamiekan Nyuu Testiment.graphe"
-          },
-          {
-            "title": "Kabyle New Testament",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Kabyle New Testament.graphe"
-          },
-          {
-            "title": "Novo Testamento na língua Kadiwéu do Brasil, 2014",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Novo Testamento na língua Kadiwéu do Brasil, 2014.graphe"
-          },
-          {
-            "title": "O Novo Testamento na Apalaí",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na Apalaí.graphe"
-          },
-          {
-            "title": "O Novo Testamento na língua Macushi",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Macushi.graphe"
-          },
-          {
-            "title": "O Novo Testamento na língua Nadëb",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Nadëb.graphe"
-          },
-          {
-            "title": "O Novo Testamento na língua Sateré-Mawé",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Sateré-Mawé.graphe"
-          },
-          {
-            "title": "Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006.graphe"
-          },
-          {
-            "title": "Uma New Testament, Wycliffe, 1996",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Uma New Testament, Wycliffe, 1996.graphe"
-          },
-          {
-            "title": "Къумукъ Novo Testamento na língua Hixkaryána",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Къумукъ Novo Testamento na língua Hixkaryána.graphe"
-          },
-          {
-            "title": "Къумукъ тил",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Къумукъ тил.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "SOSOXI",
       "categories": {
         "Bibles": [
@@ -18673,6 +18731,19 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Sasak/Commentaries/KITAB SUCI ZABUR INJIL [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Sateré-Mawé",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "O Novo Testamento na língua Sateré-Mawé",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/O Novo Testamento na língua Sateré-Mawé.graphe"
           }
         ]
       }
@@ -21857,6 +21928,12 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Uma/Bibles/Buku Tomoroli' Pojanci to Bo'u [B].graphe"
+          },
+          {
+            "title": "Uma New Testament, Wycliffe, 1996",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Uma New Testament, Wycliffe, 1996.graphe"
           }
         ],
         "Commentaries": [
