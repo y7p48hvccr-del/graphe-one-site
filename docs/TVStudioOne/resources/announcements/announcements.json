@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-12T23:01:46Z",
+  "generated": "2026-12-28T10:35:29Z",
   "items": [
     {
       "id": "2026-12-12-app-2",
@@ -152,32 +152,6 @@
         "te": "ఉచిత ట్రయల్ ఇప్పుడు 28 రోజులు — నాలుగు వారాలు. ప్రతి ట్యాబ్, లైవ్ స్కోర్‌కార్డులు మరియు రిమైండర్లను పూర్తిగా పరీక్షించి, ఆ తర్వాత మీరు నిర్ణయం తీసుకోవడానికి అవకాశం. ఇప్పటికే ప్రారంభమైన ట్రయల్స్ స్వయంచాలకంగా పొడిగించబడ్డాయి.\n\nప్రకటనలు:\nకొత్త దేశాలు మరియు కొత్త ఫీచర్ల గురించిన వార్తలు ఇప్పుడు మెయిన్ స్క్రీన్‌పై చిన్న ప్రకటనగా కనిపిస్తాయి. చదివిన తర్వాత దాన్ని తీసివేయవచ్చు.\n\nసమయ మండలాలు:\nకార్యక్రమాల సమయాలు మరియు రోజులు ఇప్పుడు మీ స్వంత సమయ మండలంలో చూపించబడతాయి!\n\nఈ నవీకరణలో ఇంకా:\nచిన్న సరిదిద్దులు మరియు మెరుగుదలలు, నవీకరించబడిన సహాయ పేజీలతో సహా.",
         "tr": "Ücretsiz deneme süresi artık 28 gün — dört hafta boyunca her sekmeyi, canlı skor tablolarını ve hatırlatmaları deneyip karar vermeniz için. Devam eden denemeler otomatik olarak uzatıldı.\n\nDuyurular:\nYeni ülkeler ve özelliklerle ilgili haberler artık ana ekranda kısa bir duyuru olarak görünüyor. Okuduktan sonra kapatabilirsiniz.\n\nSaat dilimleri:\nProgram saatleri ve günleri artık KENDİ saat diliminizde gösteriliyor!\n\nBu güncellemede ayrıca:\nYardım sayfalarının güncellenmesi de dahil olmak üzere küçük düzeltmeler ve iyileştirmeler.",
         "uk": "Безкоштовна пробна версія тепер становить 28 днів — чотири тижні, щоб ви могли спробувати кожну вкладку, живі картки рахунку та нагадування, перш ніж прийняти рішення. Пробні версії, які вже розпочалися, було автоматично продовжено.\n\nОголошення:\nНовини про нові країни та функції тепер з’являються у вигляді короткого оголошення на головному екрані. Закрийте його, коли прочитаєте.\n\nЧасові пояси:\nЧас і дні програм тепер відображаються у ВАШОМУ часовому поясі!\n\nТакож в цьому оновленні:\nНевеликі виправлення та покращення, зокрема оновлені сторінки довідки."
-      },
-      "action": {
-        "type": "none",
-        "target": null
-      }
-    },
-    {
-      "id": "2026-12-11-app",
-      "kind": "app",
-      "published": "2026-12-11",
-      "expires": "2027-01-10",
-      "platforms": [
-        "ios"
-      ],
-      "minVersion": "1.0",
-      "maxVersion": null,
-      "audience": "all",
-      "theme": null,
-      "languages": [
-        "en"
-      ],
-      "title": {
-        "en": "Test"
-      },
-      "body": {
-        "en": "Testxxxx"
       },
       "action": {
         "type": "none",
