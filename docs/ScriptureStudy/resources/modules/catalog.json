@@ -962,12 +962,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Ancient Greek/Dictionaries/Симфония греческих словарных форм.graphe"
-          },
-          {
-            "title": "希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG)",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG).graphe"
           }
         ],
         "Lexicons": [
@@ -2979,6 +2973,12 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Cantonese/Bibles/Shìng-King 1915 (Kwóng-Tung Wâ) [B].graphe"
+          },
+          {
+            "title": "新廣東話聖經, 1997",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新廣東話聖經, 1997.graphe"
           }
         ],
         "Commentaries": [
@@ -3031,6 +3031,19 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "CHINESE, HAKKA/Bibles/HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Pinyin 拼音)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Sheng Jing - Pinyin (Romanized Chinese)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/Sheng Jing - Pinyin (Romanized Chinese).graphe"
           }
         ]
       }
@@ -3521,11 +3534,31 @@
             "extension": ".graphe",
             "path": "ZH SIMPLIFIED/Lexicons/圣经原文编号逐字中译 - Literal Chinese Translation Simplified, 2007.graphe"
           }
+        ],
+        "Other": [
+          {
+            "title": "Cross references from 思高圣经 Studium Biblicum Version",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Cross references from 思高圣经 Studium Biblicum Version.graphe"
+          },
+          {
+            "title": "京委本圣经 - StudioOneEditions",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/京委本圣经 - StudioOneEditions.graphe"
+          },
+          {
+            "title": "北京委员会圣经 - StudioOneEditions",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/北京委员会圣经 - StudioOneEditions.graphe"
+          }
         ]
       }
     },
     {
-      "language": "Chinese 中文 (Traditional 繁體中文)",
+      "language": "Chinese 中文 (Taiwanese 台語 台语)",
       "categories": {
         "Bibles": [
           {
@@ -3535,11 +3568,18 @@
             "path": "ZH TRADITIONAL/Bibles/Pa-khek-lé Pe̍h-ōe-jī Sèng-keng, 1933 - Barclay Taiwanese Bible, 1933 -.graphe"
           },
           {
-            "title": "Sheng Jing - Pinyin (Romanized Chinese)",
+            "title": "巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/Sheng Jing - Pinyin (Romanized Chinese).graphe"
-          },
+            "path": "ZH TRADITIONAL/Bibles/巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Traditional 繁體中文)",
+      "categories": {
+        "Bibles": [
           {
             "title": "中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011",
             "type": "Bible",
@@ -3625,22 +3665,10 @@
             "path": "ZH TRADITIONAL/Bibles/委辦譯本 - Chinese Deep-classical Delegate's Version 1908.graphe"
           },
           {
-            "title": "巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati.graphe"
-          },
-          {
             "title": "思高聖經 - Studium Biblicum Version, 1968",
             "type": "Bible",
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe"
-          },
-          {
-            "title": "新廣東話聖經, 1997",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新廣東話聖經, 1997.graphe"
           },
           {
             "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
@@ -3943,6 +3971,12 @@
             "path": "ZH TRADITIONAL/Dictionaries/中國英詞典.graphe"
           },
           {
+            "title": "希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG)",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Ancient Greek/Dictionaries/希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG).graphe"
+          },
+          {
             "title": "白雲曉聖經詞典, 2004",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -4021,6 +4055,14 @@
             "type": "Lexicon",
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Lexicons/聖經原文編號逐字中譯 - Literal Chinese Translation, 2007.graphe"
+          }
+        ],
+        "Other": [
+          {
+            "title": "Cross references from 思高聖經 Studium Biblicum Version",
+            "type": "Module",
+            "extension": ".graphe",
+            "path": "English/Other/Cross references from 思高聖經 Studium Biblicum Version.graphe"
           }
         ]
       }
@@ -7379,18 +7421,6 @@
             "path": "English/Other/Cross references from the OpenBible project.graphe"
           },
           {
-            "title": "Cross references from 思高圣经 Studium Biblicum Version",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Cross references from 思高圣经 Studium Biblicum Version.graphe"
-          },
-          {
-            "title": "Cross references from 思高聖經 Studium Biblicum Version",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/Cross references from 思高聖經 Studium Biblicum Version.graphe"
-          },
-          {
             "title": "Cross references from 新改訳聖書, New Japanese Bible - Shinkai-yaku, 1973",
             "type": "Module",
             "extension": ".graphe",
@@ -7467,18 +7497,6 @@
             "type": "Module",
             "extension": ".graphe",
             "path": "English/Other/Шин Бооцан, Эклц, Рут, Цецн Селвгүд, Псалмс, 2013.graphe"
-          },
-          {
-            "title": "京委本圣经 - StudioOneEditions",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/京委本圣经 - StudioOneEditions.graphe"
-          },
-          {
-            "title": "北京委员会圣经 - StudioOneEditions",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "English/Other/北京委员会圣经 - StudioOneEditions.graphe"
           }
         ],
         "Reading Plans": [

@@ -139,6 +139,19 @@ def load_language_names(path=None) -> dict:
     return {str(k): str(v).strip() for k, v in data.items() if str(v).strip()}
 
 
+def load_module_headings(path=None) -> dict:
+    """Modules listed under another heading than their bucket folder's (Richard, 28 December 2026: the 1997 Cantonese Bible
+    sat under Traditional Chinese, two Chinese Bibles under English). `catalog_module_headings.json` maps a module's bucket
+    path to where it is listed: either another language folder's name ("Cantonese", "ZH SIMPLIFIED"), which then takes that
+    folder's heading from catalog_language_names.json, or a heading written out in full. The module is not moved: its
+    `path` stays as it is, so downloads, update offers and installed copies are untouched. It keeps its own category."""
+    p = Path(path) if path else Path(__file__).resolve().parent / "catalog_module_headings.json"
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return {str(k): str(v).strip() for k, v in data.items() if str(v).strip()}
+
+
 def display_title(filename: str) -> str:
     stem = Path(filename).stem.rstrip()
     # Peel structural dot-tokens off the tail (may chain).
@@ -256,6 +269,9 @@ def main() -> None:
                         "catalog_titles.json beside this script, if present.")
     parser.add_argument("--language-names", help="JSON file mapping a bucket language folder to the heading the apps show and "
                         "search. Default: catalog_language_names.json beside this script, if present.")
+    parser.add_argument("--module-headings", help="JSON file mapping a module's bucket path to the language folder or heading it "
+                        "is listed under instead of its own folder's. Default: catalog_module_headings.json beside this "
+                        "script, if present.")
     parser.add_argument("--meta", help="JSON file of per-module author, publisher, summary and title for the catalogue search. "
                         "Default: catalog_meta.json beside this script, if present.")
     args = parser.parse_args()
@@ -264,6 +280,7 @@ def main() -> None:
     titles = load_titles(args.titles)
     meta = load_meta(args.meta)
     language_names = load_language_names(args.language_names)
+    module_headings = load_module_headings(args.module_headings)
 
     rel_paths = [p for p in list_bucket_objects() if p.endswith(VALID_SUFFIXES)]
 
@@ -319,7 +336,9 @@ def main() -> None:
                 entry["releaseDate"] = record["releaseDate"]
 
         # The heading may differ from the folder (catalog_language_names.json); `path` above keeps the folder.
-        heading = language_names.get(language, language)
+        # A module may be listed under another folder's heading, or one of its own (catalog_module_headings.json).
+        listed_under = module_headings.get(rel, language)
+        heading = language_names.get(listed_under, listed_under)
         languages.setdefault(heading, {}).setdefault(category, []).append(entry)
 
     catalog = {
@@ -347,6 +366,11 @@ def main() -> None:
     if withdrawn_count or unreleased_count:
         print(f"   withdrawn: {withdrawn_count}   unreleased: {unreleased_count}", end="")
     print()
+    stale = sorted(set(module_headings) - set(rel_paths))
+    if stale:
+        print(f"  NOTE: {len(stale)} path(s) in catalog_module_headings.json are no longer in the bucket:")
+        for s in stale[:20]:
+            print(f"    - {s}")
     if skipped:
         print(f"  WARNING: {len(skipped)} object(s) skipped (not language/category/file):")
         for s in skipped[:20]:
