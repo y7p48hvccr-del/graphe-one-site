@@ -2716,19 +2716,6 @@
       }
     },
     {
-      "language": "Carapana",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Dios Cʉ̃ Cauetibʉjʉ Cũrĩcã Tuti",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Carapana/Bibles/Dios Cʉ̃ Cauetibʉjʉ Cũrĩcã Tuti.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Casuarina Coast Asmat",
       "categories": {
         "Bibles": [
@@ -10697,20 +10684,6 @@
     {
       "language": "Icelandic Íslenska",
       "categories": {
-        "Bibles": [
-          {
-            "title": "An Bíobla Naofa, 1981",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Icelandic/Bibles/An Bíobla Naofa, 1981.graphe"
-          },
-          {
-            "title": "Íslenska Biblían, Icelandic Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Icelandic/Bibles/Íslenska Biblían, Icelandic Bible.graphe"
-          }
-        ],
         "Dictionaries": [
           {
             "title": "Icelandic-Cesky slovník",
@@ -10902,6 +10875,19 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Indonesian/Dictionaries/Peta dan Foto Alkitab.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Irish Gaeilge",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "An Bíobla Naofa, 1981",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Icelandic/Bibles/An Bíobla Naofa, 1981.graphe"
           }
         ]
       }
@@ -15898,12 +15884,6 @@
             "path": "Portuguese/Bibles/Bíblia Livre - Textus Receptus [B].graphe"
           },
           {
-            "title": "Bíblia Online SNT, Septuaginta + Novo Testamento, 2017",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia Online SNT, Septuaginta + Novo Testamento, 2017.graphe"
-          },
-          {
             "title": "Bíblia Sagrada — Edição Pastoral, 1990",
             "type": "Bible",
             "extension": ".graphe",
@@ -20702,19 +20682,6 @@
       }
     },
     {
-      "language": "TLATEPUZCO CHINANTEC",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "El Nuevo Testamento de nuestro señor Jesucristo- Versión chinanteca",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "TLATEPUZCO CHINANTEC/Bibles/El Nuevo Testamento de nuestro señor Jesucristo- Versión chinanteca.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "TOLPAN",
       "categories": {
         "Bibles": [
@@ -21220,12 +21187,6 @@
       "language": "Tigrinya ትግርኛ",
       "categories": {
         "Bibles": [
-          {
-            "title": "መ-ቅዱስ ትግርኛ, Tigrigna Bible, 1997",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tigrinya/Bibles/መ-ቅዱስ ትግርኛ, Tigrigna Bible, 1997.graphe"
-          },
           {
             "title": "መፅሓፍ ቅዱስ",
             "type": "Bible",

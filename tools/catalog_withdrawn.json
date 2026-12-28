@@ -1,5 +1,10 @@
 {
   "Amharic/Bibles/አዳስ ሴዳን - Amharic New Testament, 2010.graphe": "Broken: stops at 1 Thessalonians 1:2; 14 of 27 books missing (found 28 December 2026).",
   "Arabic/Other/أشكال الكلمات العربية.graphe": "Broken: the words table is empty; 927 rows left unprocessed (found 28 December 2026).",
-  "Samba Leko/Other/Samba Leko New Testament [X].graphe": "Broken: an empty file with no content tables (found 28 December 2026)."
+  "Samba Leko/Other/Samba Leko New Testament [X].graphe": "Broken: an empty file with no content tables (found 28 December 2026).",
+  "Carapana/Bibles/Dios Cʉ̃ Cauetibʉjʉ Cũrĩcã Tuti.graphe": "Broken: Revelation stops at chapter 10 of 22; Romans and Titus are absent (found 28 December 2026).",
+  "TLATEPUZCO CHINANTEC/Bibles/El Nuevo Testamento de nuestro señor Jesucristo- Versión chinanteca.graphe": "Broken: Revelation stops at chapter 4 of 22; Romans and Titus are absent (found 28 December 2026).",
+  "Tigrinya/Bibles/መ-ቅዱስ ትግርኛ, Tigrigna Bible, 1997.graphe": "Broken: Jeremiah stops at chapter 23 of 52; Lamentations has 15 verses (found 28 December 2026).",
+  "Icelandic/Bibles/Íslenska Biblían, Icelandic Bible.graphe": "Broken: Colossians has chapter 1 only, of 4 (found 28 December 2026).",
+  "Portuguese/Bibles/Bíblia Online SNT, Septuaginta + Novo Testamento, 2017.graphe": "Broken: the New Testament stops at Luke 4; 24 of its 27 books are absent (found 28 December 2026)."
 }
