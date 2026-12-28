@@ -654,7 +654,7 @@
             "path": "Ancient Greek/Bibles/Text-Critical Greek New Testament [B].graphe"
           },
           {
-            "title": "Textus Receptus 1550 Stephanus (with accents, Strong's numbers and par",
+            "title": "Textus Receptus 1550 Stephanus (with accents, Strong's numbers and parsing info)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Ancient Greek/Bibles/Textus Receptus 1550 Stephanus (with accents, Strong's numbers and par.graphe"
@@ -880,7 +880,7 @@
             "path": "Ancient Greek/Dictionaries/Bill Mounce's New Testament Greek dictionary (morphology).graphe"
           },
           {
-            "title": "Dictionnaire grec-français du Nouveau Testament par Didier Fontaine (G",
+            "title": "Dictionnaire grec-français du Nouveau Testament par Didier Fontaine (Grc-Fra)",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Ancient Greek/Dictionaries/Dictionnaire grec-français du Nouveau Testament par Didier Fontaine (G.graphe"
@@ -2054,7 +2054,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; K",
+            "title": "Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; KJV versification) + Delitzsch's Hebrew New Testament with Vowels and Strong's Number (DHNT'85+)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Biblical Hebrew/Bibles/Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; K.graphe"
@@ -2114,7 +2114,7 @@
             "path": "Biblical Hebrew/Bibles/Open Scriptures Hebrew Bible (OSHB) version 2.0 [B].graphe"
           },
           {
-            "title": "Open Scriptures Hebrew Bible (with vowels, accents, Strong's numbers a",
+            "title": "Open Scriptures Hebrew Bible (with vowels, accents, Strong's numbers and morphology)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Biblical Hebrew/Bibles/Open Scriptures Hebrew Bible (with vowels, accents, Strong's numbers a.graphe"
@@ -2144,7 +2144,7 @@
             "path": "Biblical Hebrew/Bibles/Westminster Leningrad Codex (morphological with vowels and accents).graphe"
           },
           {
-            "title": "Westminster Leningrad Codex (morphological with vowels, accents and St",
+            "title": "Westminster Leningrad Codex (morphological with vowels, accents and Strong's numbers)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Biblical Hebrew/Bibles/Westminster Leningrad Codex (morphological with vowels, accents and St.graphe"
@@ -2168,7 +2168,7 @@
             "path": "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels).graphe"
           },
           {
-            "title": "Westminster Leningrad Codex (with vowels, accents and Strong's numbers",
+            "title": "Westminster Leningrad Codex (with vowels, accents and Strong's numbers)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels, accents and Strong's numbers.graphe"
@@ -2990,7 +2990,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Xchiʼdxyi cuubi dxiohs nin bieʼgaluuʼyi daada Jesucristu (El Nuevo Tes",
+            "title": "Xchiʼdxyi cuubi dxiohs nin bieʼgaluuʼyi daada Jesucristu (El Nuevo Testamento en el zapoteco de Chichicapan y en español)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Chichicapan Zapotec/Bibles/Xchiʼdxyi cuubi dxiohs nin bieʼgaluuʼyi daada Jesucristu (El Nuevo Tes.graphe"
@@ -3111,7 +3111,7 @@
             "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本 - Chinese King James Version.graphe"
           },
           {
-            "title": "中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi",
+            "title": "中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washington)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi.graphe"
@@ -3383,7 +3383,7 @@
             "path": "ZH SIMPLIFIED/Commentaries/天道圣经注释.graphe"
           },
           {
-            "title": "当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions",
+            "title": "当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions…)",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "ZH SIMPLIFIED/Commentaries/当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions.graphe"
@@ -3627,7 +3627,7 @@
             "path": "ZH TRADITIONAL/Bibles/中文英王欽定本 - Chinese King James Version.graphe"
           },
           {
-            "title": "中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi",
+            "title": "中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washington)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Bibles/中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi.graphe"
@@ -4303,13 +4303,13 @@
             "path": "SMALL LANGUAGES/Bibles/Aramaic New Testament, 1905.graphe"
           },
           {
-            "title": "Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known",
+            "title": "Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known indexed words)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Classical Syriac/Bibles/Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known.graphe"
           },
           {
-            "title": "Mingana Syriac 148, with integrated Syriac dictionary (of known indexe",
+            "title": "Mingana Syriac 148, with integrated Syriac dictionary (of known indexed words)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Classical Syriac/Bibles/Mingana Syriac 148, with integrated Syriac dictionary (of known indexe.graphe"
@@ -4327,7 +4327,7 @@
             "path": "Classical Syriac/Bibles/Peshitto ܦܫܺܝܛܬܳܐ - Western Peshitta with vowels and integrated Syriac \".graphe"
           },
           {
-            "title": "Syriac Gospels Curetonian, with integrated Syriac dictionary (of known",
+            "title": "Syriac Gospels Curetonian, with integrated Syriac dictionary (of known indexed words)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Classical Syriac/Bibles/Syriac Gospels Curetonian, with integrated Syriac dictionary (of known.graphe"
@@ -5747,7 +5747,7 @@
             "summary": "Modernised edition. Haydock's Catholic Bible Commentary is a comprehensive verse-by-verse commentary on the entire Catholic Bible, originally compiled by George Leo Haydock and drawing heavily on the notes of Challoner, Calmet, and other Catholic scholars. It is written from a traditional Roman…"
           },
           {
-            "title": "Horae Hebraicae et Talmudicae (Exercitat - StudioOneModernisedEditions",
+            "title": "Horae Hebraicae et Talmudicae (Exercitat…) - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/Horae Hebraicae et Talmudicae (Exercitat - StudioOneModernisedEditions.graphe"
@@ -6162,12 +6162,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/TS'2009.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "Textual Criticism of the Hebrew Bible - StudioGraphēEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe"
           },
           {
             "title": "The Bible Study New Testament - StudioOneEditions",
@@ -6747,7 +6741,7 @@
             "path": "English/Devotionals/The Continual Burnt Offering, Harry Ironside.graphe"
           },
           {
-            "title": "The Continual Burnt Offering- (Daily Meditation - StudioGraphēEditions",
+            "title": "The Continual Burnt Offering- (Daily Meditation - StudioGraphēEditions…)",
             "type": "Devotional",
             "extension": ".graphe",
             "path": "English/Devotionals/The Continual Burnt Offering- (Daily Meditation - StudioGraphēEditions.graphe"
@@ -6765,7 +6759,7 @@
             "path": "English/Devotionals/The Interpreter- Spurgeon's Devotional Bible (Twice Daily).graphe"
           },
           {
-            "title": "Year Book of the Church and Sunday School (J. R - StudioGraphēEditions",
+            "title": "Year Book of the Church and Sunday School (J. R - StudioGraphēEditions…)",
             "type": "Devotional",
             "extension": ".graphe",
             "path": "English/Devotionals/Year Book of the Church and Sunday School (J. R - StudioGraphēEditions.graphe"
@@ -8534,7 +8528,7 @@
             "path": "Finnish/Dictionaries/Suomen kielen perussanakirja (pieni versio).graphe"
           },
           {
-            "title": "Suomen kielen perussanakirja (suomalais-suomala - StudioGraphēEditions",
+            "title": "Suomen kielen perussanakirja (suomalais-suomala - StudioGraphēEditions…)",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Finnish/Dictionaries/Suomen kielen perussanakirja (suomalais-suomala - StudioGraphēEditions.graphe"
@@ -10337,7 +10331,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Vajlugkub Ntshiab- Phau Qub Thiab Phau Tshiab ( - StudioGraphēEditions",
+            "title": "Vajlugkub Ntshiab- Phau Qub Thiab Phau Tshiab ( - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Hmong Njua/Bibles/Vajlugkub Ntshiab- Phau Qub Thiab Phau Tshiab ( - StudioGraphēEditions.graphe"
@@ -10931,7 +10925,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Stiidxa Dios didxazá (El Nuevo Testamento de nuestro señor Jesucristo",
+            "title": "Stiidxa Dios didxazá (El Nuevo Testamento de nuestro señor Jesucristo en el Zapoteco del Istmo)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Isthmus Zapotec/Bibles/Stiidxa Dios didxazá (El Nuevo Testamento de nuestro señor Jesucristo.graphe"
@@ -12720,7 +12714,7 @@
             "path": "Latin/Bibles/Nova Vulgata.graphe"
           },
           {
-            "title": "Nova Vulgata Bibliorum Sacrorum Editio (a Papa - StudioGraphēEditions",
+            "title": "Nova Vulgata Bibliorum Sacrorum Editio (a Papa - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Latin/Bibles/Nova Vulgata Bibliorum Sacrorum Editio (a Papa - StudioGraphēEditions.graphe"
@@ -12815,7 +12809,7 @@
             "path": "Latvian/Bibles/Jaunā Derība, New Testament, 1947.graphe"
           },
           {
-            "title": "Svētie Raksti — Bībele- Vecā un Jaunā Derība (r - StudioGraphēEditions",
+            "title": "Svētie Raksti — Bībele- Vecā un Jaunā Derība (r - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Latvian/Bibles/Svētie Raksti — Bībele- Vecā un Jaunā Derība (r - StudioGraphēEditions.graphe"
@@ -15351,7 +15345,7 @@
             "path": "Pangasinan/Bibles/Maung A Balita Biblia [B].graphe"
           },
           {
-            "title": "Maung a Balita Biblia- Good News Bible (Pangasi - StudioGraphēEditions",
+            "title": "Maung a Balita Biblia- Good News Bible (Pangasi - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Pangasinan/Bibles/Maung a Balita Biblia- Good News Bible (Pangasi - StudioGraphēEditions.graphe"
@@ -15514,7 +15508,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Tutu chaa cha iyo cuenda ra hahnu Jesucristo (El Nuevo Testamento de n",
+            "title": "Tutu chaa cha iyo cuenda ra hahnu Jesucristo (El Nuevo Testamento de nuestro señor Jesucristo)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Pinotepa Nacional Mixtec/Bibles/Tutu chaa cha iyo cuenda ra hahnu Jesucristo (El Nuevo Testamento de n.graphe"
@@ -16032,7 +16026,7 @@
             "path": "Portuguese/Bibles/Tradução O Livro em Português Comum.graphe"
           },
           {
-            "title": "Tradução de João Ferreira de Almeida (Versão Revista e Atualizada, gra",
+            "title": "Tradução de João Ferreira de Almeida (Versão Revista e Atualizada, grafia brasileira) com Strong",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Portuguese/Bibles/Tradução de João Ferreira de Almeida (Versão Revista e Atualizada, gra.graphe"
@@ -16359,7 +16353,7 @@
             "path": "Psikye/Bibles/Ghena ta Shala [B].graphe"
           },
           {
-            "title": "Ghena ta Shala- (La Bible en langue Kapsiki ave - StudioGraphēEditions",
+            "title": "Ghena ta Shala- (La Bible en langue Kapsiki ave - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Psikye/Bibles/Ghena ta Shala- (La Bible en langue Kapsiki ave - StudioGraphēEditions.graphe"
@@ -16994,12 +16988,6 @@
             "path": "Romanian/Dictionaries/Dicționarul etimologic român.graphe"
           },
           {
-            "title": "Dicționarul explicativ al limbii române (ediția a II-a revăzută și adă",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Romanian/Dictionaries/Dicționarul explicativ al limbii române (ediția a II-a revăzută și adă.graphe"
-          },
-          {
             "title": "Dicționarul explicativ al limbii române, ediția a II-a, 1998",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -17022,6 +17010,12 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Romanian/Dictionaries/Dicţionar biblic.graphe"
+          },
+          {
+            "title": "Dicționarul explicativ al limbii române (ediția a II-a revăzută și adăugită), 2009",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Romanian/Dictionaries/Dicționarul explicativ al limbii române (ediția a II-a revăzută și adă.graphe"
           },
           {
             "title": "Marele dicționar de neologisme, 2000",
@@ -17241,7 +17235,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Bibiliya Yera- Isezerano Rya Kera na Rishasha ( - StudioGraphēEditions",
+            "title": "Bibiliya Yera- Isezerano Rya Kera na Rishasha ( - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Rundi/Bibles/Bibiliya Yera- Isezerano Rya Kera na Rishasha ( - StudioGraphēEditions.graphe"
@@ -17394,7 +17388,7 @@
             "path": "Russian/Bibles/Книги Ветхого Завета в переводе П.А. Юнгерова [B].graphe"
           },
           {
-            "title": "Книги Ветхого Завета в переводе П.А. Юнгерова (с греческого текста LXX",
+            "title": "Книги Ветхого Завета в переводе П.А. Юнгерова (с греческого текста LXX)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Russian/Bibles/Книги Ветхого Завета в переводе П.А. Юнгерова (с греческого текста LXX.graphe"
@@ -17496,7 +17490,7 @@
             "path": "Russian/Bibles/Переводъ митр. Филарета Дроздова (съ еврейскаго текста) [B].graphe"
           },
           {
-            "title": "Переводъ проф. В. А. Левисона († 1869 г.) — проф. Д. А. Хвольсона († 1",
+            "title": "Переводъ проф. В. А. Левисона († 1869 г.) — проф. Д. А. Хвольсона († 1911 г.)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Russian/Bibles/Переводъ проф. В. А. Левисона († 1869 г.) — проф. Д. А. Хвольсона († 1.graphe"
@@ -18172,7 +18166,7 @@
             "path": "Russian/Dictionaries/Библейский атлас (картографическое издание) - StudioGraphēEditions.graphe"
           },
           {
-            "title": "Библейский атлас- (Цветные карты к Синодальному - StudioGraphēEditions",
+            "title": "Библейский атлас- (Цветные карты к Синодальному - StudioGraphēEditions…)",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Russian/Dictionaries/Библейский атлас- (Цветные карты к Синодальному - StudioGraphēEditions.graphe"
@@ -18196,7 +18190,7 @@
             "path": "Russian/Dictionaries/Библейский словарь к русской канонической Библии. В.П. Вихлянцев. 1998.graphe"
           },
           {
-            "title": "Библейский энциклопедический словарь. Э. Нюстрем. 1868. (изд. пересм.",
+            "title": "Библейский энциклопедический словарь. Э. Нюстрем. 1868. (изд. пересм. и испр.)",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Russian/Dictionaries/Библейский энциклопедический словарь. Э. Нюстрем. 1868. (изд. пересм..graphe"
@@ -18328,12 +18322,6 @@
             "path": "Russian/Dictionaries/Толковый словарь живого великорусского языка, Владимир Даль.graphe"
           },
           {
-            "title": "Толковый словарь живого великорусского языка, Владимир Даль (современн",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Толковый словарь живого великорусского языка, Владимир Даль (современн.graphe"
-          },
-          {
             "title": "Толковый словарь русского языка, Ушаков",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -18344,6 +18332,12 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Russian/Dictionaries/Толковый словарь, Ожегов и Шведова.graphe"
+          },
+          {
+            "title": "Толковый словарь живого великорусского языка, Владимир Даль (современное написание слов), 1998",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Russian/Dictionaries/Толковый словарь живого великорусского языка, Владимир Даль (современн.graphe"
           },
           {
             "title": "Энциклопедический словарь Брокгауза и Ефрона",
@@ -18593,7 +18587,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Библия на якутском языке (Якутская Библия - Yak - StudioGraphēEditions",
+            "title": "Библия на якутском языке (Якутская Библия - Yak - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Sakha/Bibles/Библия на якутском языке (Якутская Библия - Yak - StudioGraphēEditions.graphe"
@@ -20525,7 +20519,7 @@
             "path": "Swahili/Bibles/Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions.graphe"
           },
           {
-            "title": "Biblia Habari Njema kwa Watu Wote (Yenye Vitabu - StudioGraphēEditions",
+            "title": "Biblia Habari Njema kwa Watu Wote (Yenye Vitabu - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Swahili/Bibles/Biblia Habari Njema kwa Watu Wote (Yenye Vitabu - StudioGraphēEditions.graphe"
@@ -20561,7 +20555,7 @@
             "path": "Swahili/Bibles/Biblia Takatifu - StudioGraphēEditions [B].graphe"
           },
           {
-            "title": "Biblia Yote ya Agano la Kale na Agano Jipya (Sw - StudioGraphēEditions",
+            "title": "Biblia Yote ya Agano la Kale na Agano Jipya (Sw - StudioGraphēEditions…)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Swahili/Bibles/Biblia Yote ya Agano la Kale na Agano Jipya (Sw - StudioGraphēEditions.graphe"
@@ -20593,7 +20587,7 @@
             "path": "Swahili/Commentaries/Biblia Habari Njema- Toleo la Kujifunza - StudioGraphēEditions [C].graphe"
           },
           {
-            "title": "Biblia Kamili ya Agano la Kale na Agano Jipya (Bib - StudioOneEditions",
+            "title": "Biblia Kamili ya Agano la Kale na Agano Jipya (Bib…) - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Swahili/Commentaries/Biblia Kamili ya Agano la Kale na Agano Jipya (Bib - StudioOneEditions.graphe"
@@ -21206,6 +21200,14 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Tibetan/Bibles/དམ་པའི་གསུང་རབ་བོད་འགྱུར་གསར་མ། [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Textual Criticism of the Hebrew Bible - StudioGraphēEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe"
           }
         ]
       }
@@ -22773,7 +22775,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Diʼll danʼ nsaʼa yel nban (El Nuevo Testamento en el Zapoteco de Yalál",
+            "title": "Diʼll danʼ nsaʼa yel nban (El Nuevo Testamento en el Zapoteco de Yalálag)",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Yalálag Zapotec/Bibles/Diʼll danʼ nsaʼa yel nban (El Nuevo Testamento en el Zapoteco de Yalál.graphe"
