@@ -2518,7 +2518,7 @@
             "path": "Bunama/Bibles/Loina Hauhauna.graphe"
           },
           {
-            "title": "Loina Hauhauna (Tongan-language) - StudioGraphēEditions",
+            "title": "Loina Hauhauna - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Bunama/Bibles/Loina Hauhauna (Tongan-language) - StudioGraphēEditions.graphe"
@@ -5226,12 +5226,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "English/Bibles/Ge'ez Bible.graphe"
-          },
-          {
-            "title": "The Holy Bible, King James Version - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Lithuanian/Bibles/The Holy Bible, King James Version - StudioGraphēEditions.graphe"
           },
           {
             "title": "World Messianic Bible British Edition - StudioOneEditions",
@@ -12979,6 +12973,12 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Lithuanian/Bibles/Šventasis Raštas- Senasis ir Naujasis Testament - StudioGraphēEditions.graphe"
+          },
+          {
+            "title": "The Holy Bible, King James Version - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Lithuanian/Bibles/The Holy Bible, King James Version - StudioGraphēEditions.graphe"
           }
         ],
         "Commentaries": [
