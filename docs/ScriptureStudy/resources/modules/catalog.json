@@ -2615,19 +2615,6 @@
       }
     },
     {
-      "language": "CHINESE, HAKKA",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "CHINESE, HAKKA/Bibles/HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "CHIVIDUNDA",
       "categories": {
         "Bibles": [
@@ -2709,27 +2696,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Camsá/Bibles/Bëngbe Bëtsa Cabëngaftaca Entsoyebuambna.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Cantonese",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Shìng-King 1915 (Kwóng-Tung Wâ)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Cantonese/Bibles/Shìng-King 1915 (Kwóng-Tung Wâ) [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Shìng-King 1915 (Kwóng-Tung Wâ)",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Cantonese/Commentaries/Shìng-King 1915 (Kwóng-Tung Wâ) [C].graphe"
           }
         ]
       }
@@ -3000,6 +2966,1061 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Chichicapan Zapotec/Bibles/Xchiʼdxyi cuubi dxiohs nin bieʼgaluuʼyi daada Jesucristu (El Nuevo Tes.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Cantonese 粵語)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Shìng-King 1915 (Kwóng-Tung Wâ)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Cantonese/Bibles/Shìng-King 1915 (Kwóng-Tung Wâ) [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Shìng-King 1915 (Kwóng-Tung Wâ)",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Cantonese/Commentaries/Shìng-King 1915 (Kwóng-Tung Wâ) [C].graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Classical 文言文)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "新遺詔聖經, 1864",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/新遺詔聖經, 1864.graphe"
+          },
+          {
+            "title": "深文理和合本 - High Wenli Union Version, 1923",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/深文理和合本 - High Wenli Union Version, 1923.graphe"
+          },
+          {
+            "title": "淺文理和合本 - Easy Wenli Union Version, 1904",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/淺文理和合本 - Easy Wenli Union Version, 1904.graphe"
+          },
+          {
+            "title": "神天聖書, 1823",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/神天聖書, 1823.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Hakka 客家話)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "CHINESE, HAKKA/Bibles/HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Simplified 简体中文)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Chinese New Testament- Easy-to-Read Version",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/Chinese New Testament- Easy-to-Read Version [B].graphe"
+          },
+          {
+            "title": "Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版).graphe"
+          },
+          {
+            "title": "中文标准译本 - Chinese Standard Bible, Red letter edition, 2011",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/中文标准译本 - Chinese Standard Bible, Red letter edition, 2011 [B].graphe"
+          },
+          {
+            "title": "中文英王钦定本 - Chinese King James Version",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本 - Chinese King James Version.graphe"
+          },
+          {
+            "title": "中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi.graphe"
+          },
+          {
+            "title": "中文英皇钦定本(天上之声编译组) - Chinese King James Version (Message of Heaven)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/中文英皇钦定本(天上之声编译组) - Chinese King James Version (Message of Heaven).graphe"
+          },
+          {
+            "title": "京委本圣经 - Peking Committee Bible, 1899",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/京委本圣经 - Peking Committee Bible, 1899.graphe"
+          },
+          {
+            "title": "共同译本(四福音书) - Interconfessional Version (Four Gospels), 2015",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/共同译本(四福音书) - Interconfessional Version (Four Gospels), 2015.graphe"
+          },
+          {
+            "title": "北京官话译本, 1878",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/北京官话译本, 1878 [B].graphe"
+          },
+          {
+            "title": "原文直译参考用(CBOL)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/原文直译参考用(CBOL).graphe"
+          },
+          {
+            "title": "吕振中译本 - Lü Zheng Zhong, 1970",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/吕振中译本 - Lü Zheng Zhong, 1970 [B].graphe"
+          },
+          {
+            "title": "和合本(CBOL)附原文编号 - Chinese Union Version (CBOL) with Strong's Numbers",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/和合本(CBOL)附原文编号 - Chinese Union Version (CBOL) with Strong's Numbers.graphe"
+          },
+          {
+            "title": "和合本串珠附原文编号 - Chinese Union Version Cross References with Strong's Numb",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/和合本串珠附原文编号 - Chinese Union Version Cross References with Strong's Numb.graphe"
+          },
+          {
+            "title": "和合本修订版 - Revised Chinese Union Version, 2010",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/和合本修订版 - Revised Chinese Union Version, 2010 [B].graphe"
+          },
+          {
+            "title": "和合本附原文编号, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/和合本附原文编号, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu.graphe"
+          },
+          {
+            "title": "圣经原文编号逐字中译 - Literal Chinese Translation with Strong's Numbers, 2007",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/圣经原文编号逐字中译 - Literal Chinese Translation with Strong's Numbers, 2007.graphe"
+          },
+          {
+            "title": "圣经恢复本串珠 - Recovery Version Cross References, 2003",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/圣经恢复本串珠 - Recovery Version Cross References, 2003 [B].graphe"
+          },
+          {
+            "title": "委办译本 - Chinese Deep-classical Delegate's Version 1908",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/委办译本 - Chinese Deep-classical Delegate's Version 1908.graphe"
+          },
+          {
+            "title": "当代圣经 - Chinese Living Bible Simplified, Red letter edition, 1979",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/当代圣经 - Chinese Living Bible Simplified, Red letter edition, 1979.graphe"
+          },
+          {
+            "title": "当代译本修订版 - Chinese Contemporary Bible, 2012",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/当代译本修订版 - Chinese Contemporary Bible, 2012.graphe"
+          },
+          {
+            "title": "思高圣经 - Studium Biblicum Version Simplified, 1968",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/思高圣经 - Studium Biblicum Version Simplified, 1968 [B].graphe"
+          },
+          {
+            "title": "新标点和合本 - Chinese Union New Punctuation, 1988",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/新标点和合本 - Chinese Union New Punctuation, 1988 [B].graphe"
+          },
+          {
+            "title": "新汉语译本 - Contemporary Chinese Version Simplified",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/新汉语译本 - Contemporary Chinese Version Simplified [B].graphe"
+          },
+          {
+            "title": "新英语译本 - Chinese New English Translation, 2011",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/新英语译本 - Chinese New English Translation, 2011 [B].graphe"
+          },
+          {
+            "title": "新译本 - Chinese New Version, 1992",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/新译本 - Chinese New Version, 1992 [B].graphe"
+          },
+          {
+            "title": "新遗诏圣经, 1864",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/新遗诏圣经, 1864.graphe"
+          },
+          {
+            "title": "次经全书, 中华圣公会书籍委员会, 1933",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/次经全书, 中华圣公会书籍委员会, 1933.graphe"
+          },
+          {
+            "title": "次经全书, 香港圣公会, 2014",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/次经全书, 香港圣公会, 2014.graphe"
+          },
+          {
+            "title": "浅文理和合本 - Easy Wenli Union Version, 1904",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/浅文理和合本 - Easy Wenli Union Version, 1904.graphe"
+          },
+          {
+            "title": "环球圣经译本 - Worldwide Chinese Bible Simplified",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/环球圣经译本 - Worldwide Chinese Bible Simplified.graphe"
+          },
+          {
+            "title": "现代中文译本 - Today's Chinese Version, 1997",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/现代中文译本 - Today's Chinese Version, 1997.graphe"
+          },
+          {
+            "title": "重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Bibles/重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936 [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Chinese New Testament- Easy-to-Read Version",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/Chinese New Testament- Easy-to-Read Version [C].graphe"
+          },
+          {
+            "title": "SDA圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/SDA圣经注释.graphe"
+          },
+          {
+            "title": "中文圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/中文圣经注释.graphe"
+          },
+          {
+            "title": "中文标准译本 - Chinese Standard Bible, Red letter edition, 2011",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/中文标准译本 - Chinese Standard Bible, Red letter edition, 2011 [C].graphe"
+          },
+          {
+            "title": "丰盛生命研读本",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/丰盛生命研读本.graphe"
+          },
+          {
+            "title": "串珠圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/串珠圣经注释.graphe"
+          },
+          {
+            "title": "二十一世纪圣经新译",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/二十一世纪圣经新译.graphe"
+          },
+          {
+            "title": "北京官话译本, 1878",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/北京官话译本, 1878 [C].graphe"
+          },
+          {
+            "title": "司可福圣经释要, 1962",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/司可福圣经释要, 1962.graphe"
+          },
+          {
+            "title": "吕振中译本 - Lü Zheng Zhong, 1970",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/吕振中译本 - Lü Zheng Zhong, 1970 [C].graphe"
+          },
+          {
+            "title": "启导本圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/启导本圣经注释.graphe"
+          },
+          {
+            "title": "和合本修订版 - Revised Chinese Union Version, 2010",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/和合本修订版 - Revised Chinese Union Version, 2010 [C].graphe"
+          },
+          {
+            "title": "圣经专卷注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/圣经专卷注释.graphe"
+          },
+          {
+            "title": "圣道旅伴—新旧约全书要义：于中旻",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/圣道旅伴—新旧约全书要义：于中旻.graphe"
+          },
+          {
+            "title": "基督徒文摘解经系列 (Matthew Henry)- StudioGraphēEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/基督徒文摘解经系列 (Matthew Henry)- StudioGraphēEditions.graphe"
+          },
+          {
+            "title": "基督徒文摘解经系列：黄迦勒",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/基督徒文摘解经系列：黄迦勒.graphe"
+          },
+          {
+            "title": "天道圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/天道圣经注释.graphe"
+          },
+          {
+            "title": "当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions.graphe"
+          },
+          {
+            "title": "思高圣经 - Studium Biblicum Version Simplified, 1968",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/思高圣经 - Studium Biblicum Version Simplified, 1968 [C].graphe"
+          },
+          {
+            "title": "新旧约辅读（香港读经会）：曾立华, 2012",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/新旧约辅读（香港读经会）：曾立华, 2012.graphe"
+          },
+          {
+            "title": "新汉语译本 - Contemporary Chinese Version Simplified",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/新汉语译本 - Contemporary Chinese Version Simplified [C].graphe"
+          },
+          {
+            "title": "新英语译本 - Chinese New English Translation, 2011",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/新英语译本 - Chinese New English Translation, 2011 [C].graphe"
+          },
+          {
+            "title": "新译本 - Chinese New Version, 1992",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/新译本 - Chinese New Version, 1992 [C].graphe"
+          },
+          {
+            "title": "活泉新约希腊文解经：罗伯逊博士 Archibald T.Robertson",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/活泉新约希腊文解经：罗伯逊博士 Archibald T.Robertson.graphe"
+          },
+          {
+            "title": "深文理和合本（高文理和合本） - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/深文理和合本（高文理和合本） - StudioOneEditions.graphe"
+          },
+          {
+            "title": "灵修版圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/灵修版圣经注释.graphe"
+          },
+          {
+            "title": "精读本圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/精读本圣经注释.graphe"
+          },
+          {
+            "title": "罗马书,以弗所书注释：约翰加尔文, 1509-1564",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/罗马书,以弗所书注释：约翰加尔文, 1509-1564.graphe"
+          },
+          {
+            "title": "诗篇注解：包忠杰 - A Commentary On The Psalms Simplified, Paul H. Bartel, 1995",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/诗篇注解：包忠杰 - A Commentary On The Psalms Simplified, Paul H. Bartel, 1995.graphe"
+          },
+          {
+            "title": "读经扎记：王国显",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/读经扎记：王国显.graphe"
+          },
+          {
+            "title": "重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936 [C].graphe"
+          },
+          {
+            "title": "陈终道旧约小先知书及新约书信读经讲义",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/陈终道旧约小先知书及新约书信读经讲义.graphe"
+          },
+          {
+            "title": "雷氏研读本圣经：Charles C. Ryrie, 2007",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/雷氏研读本圣经：Charles C. Ryrie, 2007.graphe"
+          },
+          {
+            "title": "马唐纳圣经注释",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/马唐纳圣经注释.graphe"
+          },
+          {
+            "title": "马太福音注释-司布真 Commentary On Matthew, Charles Haddon Spurgeon",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/马太福音注释-司布真 Commentary On Matthew, Charles Haddon Spurgeon.graphe"
+          }
+        ],
+        "Cross-References": [
+          {
+            "title": "和合本串珠附原文编号 - StudioOneEditions",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Cross-References/和合本串珠附原文编号 - StudioOneEditions.graphe"
+          },
+          {
+            "title": "圣经恢复本串珠 - Recovery Version Cross References, 2003",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Cross-References/圣经恢复本串珠 - Recovery Version Cross References, 2003 [CR].graphe"
+          },
+          {
+            "title": "新标点和合本 - Chinese Union New Punctuation, 1988",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Cross-References/新标点和合本 - Chinese Union New Punctuation, 1988 [CR].graphe"
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "圣经人地名意义汇编 陈瑞庭, 1998",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/圣经人地名意义汇编 陈瑞庭, 1998.graphe"
+          },
+          {
+            "title": "圣经人物地理（以斯拉百科网）",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/圣经人物地理（以斯拉百科网）.graphe"
+          },
+          {
+            "title": "白云晓圣经词典, 2004",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/白云晓圣经词典, 2004.graphe"
+          },
+          {
+            "title": "简明圣经史地图解 梁天枢着, 1997",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/简明圣经史地图解 梁天枢着, 1997.graphe"
+          },
+          {
+            "title": "难字读音字解",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/难字读音字解.graphe"
+          }
+        ],
+        "Lexicons": [
+          {
+            "title": "信望爱资讯中心 - CBOL Simplified",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Lexicons/信望爱资讯中心 - CBOL Simplified.graphe"
+          },
+          {
+            "title": "原文编号字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Lexicons/原文编号字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,.graphe"
+          },
+          {
+            "title": "圣经原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Lexicons/圣经原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996.graphe"
+          },
+          {
+            "title": "圣经原文编号逐字中译 - Literal Chinese Translation Simplified, 2007",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Lexicons/圣经原文编号逐字中译 - Literal Chinese Translation Simplified, 2007.graphe"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chinese 中文 (Traditional 繁體中文)",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Pa-khek-lé Pe̍h-ōe-jī Sèng-keng, 1933 - Barclay Taiwanese Bible, 1933 -",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/Pa-khek-lé Pe̍h-ōe-jī Sèng-keng, 1933 - Barclay Taiwanese Bible, 1933 -.graphe"
+          },
+          {
+            "title": "Sheng Jing - Pinyin (Romanized Chinese)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/Sheng Jing - Pinyin (Romanized Chinese).graphe"
+          },
+          {
+            "title": "中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011.graphe"
+          },
+          {
+            "title": "中文英王欽定本 - Chinese King James Version",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/中文英王欽定本 - Chinese King James Version.graphe"
+          },
+          {
+            "title": "中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi.graphe"
+          },
+          {
+            "title": "中文英皇欽定本(天上之聲編譯組) - Chinese King James Version (Message of Heaven)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/中文英皇欽定本(天上之聲編譯組) - Chinese King James Version (Message of Heaven).graphe"
+          },
+          {
+            "title": "京委本聖經 - Peking Committee Bible, 1899",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/京委本聖經 - Peking Committee Bible, 1899.graphe"
+          },
+          {
+            "title": "共同譯本(四福音書) - Interconfessional Version (Four Gospels), 2015",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/共同譯本(四福音書) - Interconfessional Version (Four Gospels), 2015.graphe"
+          },
+          {
+            "title": "北京官話譯本, 1878",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/北京官話譯本, 1878 [B].graphe"
+          },
+          {
+            "title": "原文直譯參考用(CBOL)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/原文直譯參考用(CBOL).graphe"
+          },
+          {
+            "title": "呂振中譯本 - Lü Zheng Zhong, 1970",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/呂振中譯本 - Lü Zheng Zhong, 1970 [B].graphe"
+          },
+          {
+            "title": "和合本(CBOL)附原文編號 - Chinese Union Version (CBOL) with Strong's Numbers",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/和合本(CBOL)附原文編號 - Chinese Union Version (CBOL) with Strong's Numbers.graphe"
+          },
+          {
+            "title": "和合本串珠附原文編號 - Chinese Union Version Cross References with Strong's Numb",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/和合本串珠附原文編號 - Chinese Union Version Cross References with Strong's Numb.graphe"
+          },
+          {
+            "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/和合本修訂版 - Revised Chinese Union Version, 2010 [B].graphe"
+          },
+          {
+            "title": "和合本附原文編號, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/和合本附原文編號, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu.graphe"
+          },
+          {
+            "title": "委辦譯本 - Chinese Deep-classical Delegate's Version 1908",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/委辦譯本 - Chinese Deep-classical Delegate's Version 1908.graphe"
+          },
+          {
+            "title": "巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati.graphe"
+          },
+          {
+            "title": "思高聖經 - Studium Biblicum Version, 1968",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe"
+          },
+          {
+            "title": "新廣東話聖經, 1997",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新廣東話聖經, 1997.graphe"
+          },
+          {
+            "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988 [B].graphe"
+          },
+          {
+            "title": "新漢語譯本 - Contemporary Chinese Version",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新漢語譯本 - Contemporary Chinese Version [B].graphe"
+          },
+          {
+            "title": "新英語譯本 - Chinese New English Translation, 2011",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新英語譯本 - Chinese New English Translation, 2011 [B].graphe"
+          },
+          {
+            "title": "新譯本 - Chinese New Version, 1992",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/新譯本 - Chinese New Version, 1992 [B].graphe"
+          },
+          {
+            "title": "次經全書, 中華聖公會書籍委員會, 1933",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/次經全書, 中華聖公會書籍委員會, 1933.graphe"
+          },
+          {
+            "title": "次經全書, 香港聖公會, 2014",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/次經全書, 香港聖公會, 2014.graphe"
+          },
+          {
+            "title": "現代中文譯本 - Today's Chinese Version, 1997",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/現代中文譯本 - Today's Chinese Version, 1997.graphe"
+          },
+          {
+            "title": "環球聖經譯本 - Worldwide Chinese Bible",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/環球聖經譯本 - Worldwide Chinese Bible.graphe"
+          },
+          {
+            "title": "當代聖經 - Chinese Living Bible, Red letter edition, 1979",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/當代聖經 - Chinese Living Bible, Red letter edition, 1979.graphe"
+          },
+          {
+            "title": "當代譯本修訂版 - Chinese Contemporary Bible, 2012",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/當代譯本修訂版 - Chinese Contemporary Bible, 2012.graphe"
+          },
+          {
+            "title": "聖經原文編號逐字中譯 - Literal Chinese Translation with Strong's Numbers, 2007",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/聖經原文編號逐字中譯 - Literal Chinese Translation with Strong's Numbers, 2007.graphe"
+          },
+          {
+            "title": "聖經恢復本串珠 - Recovery Version Cross References, 2003",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/聖經恢復本串珠 - Recovery Version Cross References, 2003 [B].graphe"
+          },
+          {
+            "title": "重譯新約全書 - ZHU Baohui, NT with study notes, 1936",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/重譯新約全書 - ZHU Baohui, NT with study notes, 1936 [B].graphe"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Chinese Contemporary Bible (當代譯本修訂版) - StudioGraphēEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/Chinese Contemporary Bible (當代譯本修訂版) - StudioGraphēEditions.graphe"
+          },
+          {
+            "title": "SDA聖經註釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/SDA聖經註釋.graphe"
+          },
+          {
+            "title": "中文聖經註釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/中文聖經註釋.graphe"
+          },
+          {
+            "title": "串珠聖經注釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/串珠聖經注釋.graphe"
+          },
+          {
+            "title": "二十一世紀聖經新譯",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/二十一世紀聖經新譯.graphe"
+          },
+          {
+            "title": "信徒聖經註釋 達拉斯神學院聖經註解 Bible Knowledge Commentary",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/信徒聖經註釋 達拉斯神學院聖經註解 Bible Knowledge Commentary.graphe"
+          },
+          {
+            "title": "北京官話譯本, 1878",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/北京官話譯本, 1878 [C].graphe"
+          },
+          {
+            "title": "司可福聖經釋要, 1962",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/司可福聖經釋要, 1962.graphe"
+          },
+          {
+            "title": "呂振中譯本 - Lü Zheng Zhong, 1970",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/呂振中譯本 - Lü Zheng Zhong, 1970 [C].graphe"
+          },
+          {
+            "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/和合本修訂版 - Revised Chinese Union Version, 2010 [C].graphe"
+          },
+          {
+            "title": "啟導本聖經註釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/啟導本聖經註釋.graphe"
+          },
+          {
+            "title": "基督徒文摘解經系列：黃迦勒",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/基督徒文摘解經系列：黃迦勒.graphe"
+          },
+          {
+            "title": "天道聖經註釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/天道聖經註釋.graphe"
+          },
+          {
+            "title": "思高聖經 - Studium Biblicum Version, 1968",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/思高聖經 - Studium Biblicum Version, 1968 [C].graphe"
+          },
+          {
+            "title": "新漢語譯本 - Contemporary Chinese Version",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/新漢語譯本 - Contemporary Chinese Version [C].graphe"
+          },
+          {
+            "title": "新舊約輔讀（香港讀經會）：曾立華，2012",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/新舊約輔讀（香港讀經會）：曾立華，2012.graphe"
+          },
+          {
+            "title": "新英語譯本 - Chinese New English Translation, 2011",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/新英語譯本 - Chinese New English Translation, 2011 [C].graphe"
+          },
+          {
+            "title": "新譯本 - Chinese New Version, 1992",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/新譯本 - Chinese New Version, 1992 [C].graphe"
+          },
+          {
+            "title": "活泉新約希臘文解經：羅伯遜博士 Archibald T.Robertson",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/活泉新約希臘文解經：羅伯遜博士 Archibald T.Robertson.graphe"
+          },
+          {
+            "title": "精讀本聖經注釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/精讀本聖經注釋.graphe"
+          },
+          {
+            "title": "羅馬書,以弗所書注釋：約翰加爾文, 1509-1564",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/羅馬書,以弗所書注釋：約翰加爾文, 1509-1564.graphe"
+          },
+          {
+            "title": "聖經專卷註釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/聖經專卷註釋.graphe"
+          },
+          {
+            "title": "聖道旅伴—新舊約全書要義：于中旻",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/聖道旅伴—新舊約全書要義：于中旻.graphe"
+          },
+          {
+            "title": "詩篇註解：包忠傑 - A Commentary On The Psalms, Paul H. Bartel, 1995",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/詩篇註解：包忠傑 - A Commentary On The Psalms, Paul H. Bartel, 1995.graphe"
+          },
+          {
+            "title": "讀經扎記：王國顯",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/讀經扎記：王國顯.graphe"
+          },
+          {
+            "title": "豐盛生命研讀本",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/豐盛生命研讀本.graphe"
+          },
+          {
+            "title": "重譯新約全書 - ZHU Baohui, NT with study notes, 1936",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/重譯新約全書 - ZHU Baohui, NT with study notes, 1936 [C].graphe"
+          },
+          {
+            "title": "陳終道小先知書及新約書信讀經講義",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/陳終道小先知書及新約書信讀經講義.graphe"
+          },
+          {
+            "title": "雷氏研讀本聖經：Charles C. Ryrie, 2007",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/雷氏研讀本聖經：Charles C. Ryrie, 2007.graphe"
+          },
+          {
+            "title": "靈修版聖經注釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/靈修版聖經注釋.graphe"
+          },
+          {
+            "title": "馬唐納聖經注釋",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/馬唐納聖經注釋.graphe"
+          },
+          {
+            "title": "馬太福音注釋-司布真 Commentary On Matthew, Charles Haddon Spurgeon",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/馬太福音注釋-司布真 Commentary On Matthew, Charles Haddon Spurgeon.graphe"
+          }
+        ],
+        "Cross-References": [
+          {
+            "title": "和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Cross-References/和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions.graphe"
+          },
+          {
+            "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Cross-References/新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988 [CR].graphe"
+          },
+          {
+            "title": "聖經恢復本串珠 - Recovery Version Cross References, 2003",
+            "type": "Cross-Reference",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Cross-References/聖經恢復本串珠 - Recovery Version Cross References, 2003 [CR].graphe"
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "中國英詞典",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/中國英詞典.graphe"
+          },
+          {
+            "title": "白雲曉聖經詞典, 2004",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/白雲曉聖經詞典, 2004.graphe"
+          },
+          {
+            "title": "簡明聖經史地圖解 梁天樞著, 1997",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/簡明聖經史地圖解 梁天樞著, 1997.graphe"
+          },
+          {
+            "title": "粵語審音配詞字庫",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/粵語審音配詞字庫.graphe"
+          },
+          {
+            "title": "聖光聖經地理 Holy Light Bible Geography",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/聖光聖經地理 Holy Light Bible Geography.graphe"
+          },
+          {
+            "title": "聖經人地名意義匯編 陳瑞庭, 1998",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/聖經人地名意義匯編 陳瑞庭, 1998.graphe"
+          },
+          {
+            "title": "聖經人物地理（以斯拉百科網）",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/聖經人物地理（以斯拉百科網）.graphe"
+          },
+          {
+            "title": "重編國語辭典修訂本",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/重編國語辭典修訂本.graphe"
+          },
+          {
+            "title": "難字讀音字解",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/難字讀音字解.graphe"
+          }
+        ],
+        "Lexicons": [
+          {
+            "title": "信望愛資訊中心 - CBOL",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Lexicons/信望愛資訊中心 - CBOL.graphe"
+          },
+          {
+            "title": "原文編號字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Lexicons/原文編號字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,.graphe"
+          },
+          {
+            "title": "新約希臘文中文辭典 - A Greek-English Lexicon Of The New Testament And Other Ear",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Lexicons/新約希臘文中文辭典 - A Greek-English Lexicon Of The New Testament And Other Ear.graphe"
+          },
+          {
+            "title": "聖經原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Lexicons/聖經原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996.graphe"
+          },
+          {
+            "title": "聖經原文編號逐字中譯 - Literal Chinese Translation, 2007",
+            "type": "Lexicon",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Lexicons/聖經原文編號逐字中譯 - Literal Chinese Translation, 2007.graphe"
           }
         ]
       }
@@ -21764,1027 +22785,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Yucateco/Bibles/Biblia Maya de Yucatán con DC 1992 [B].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "ZH CLASSICAL",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "新遺詔聖經, 1864",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH CLASSICAL/Bibles/新遺詔聖經, 1864.graphe"
-          },
-          {
-            "title": "深文理和合本 - High Wenli Union Version, 1923",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH CLASSICAL/Bibles/深文理和合本 - High Wenli Union Version, 1923.graphe"
-          },
-          {
-            "title": "淺文理和合本 - Easy Wenli Union Version, 1904",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH CLASSICAL/Bibles/淺文理和合本 - Easy Wenli Union Version, 1904.graphe"
-          },
-          {
-            "title": "神天聖書, 1823",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH CLASSICAL/Bibles/神天聖書, 1823.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "ZH SIMPLIFIED",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Chinese New Testament- Easy-to-Read Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/Chinese New Testament- Easy-to-Read Version [B].graphe"
-          },
-          {
-            "title": "Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版).graphe"
-          },
-          {
-            "title": "中文标准译本 - Chinese Standard Bible, Red letter edition, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/中文标准译本 - Chinese Standard Bible, Red letter edition, 2011 [B].graphe"
-          },
-          {
-            "title": "中文英王钦定本 - Chinese King James Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本 - Chinese King James Version.graphe"
-          },
-          {
-            "title": "中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/中文英王钦定本(圣经信徒协会) - Chinese King James Version (Bible Believers Of Washi.graphe"
-          },
-          {
-            "title": "中文英皇钦定本(天上之声编译组) - Chinese King James Version (Message of Heaven)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/中文英皇钦定本(天上之声编译组) - Chinese King James Version (Message of Heaven).graphe"
-          },
-          {
-            "title": "京委本圣经 - Peking Committee Bible, 1899",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/京委本圣经 - Peking Committee Bible, 1899.graphe"
-          },
-          {
-            "title": "共同译本(四福音书) - Interconfessional Version (Four Gospels), 2015",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/共同译本(四福音书) - Interconfessional Version (Four Gospels), 2015.graphe"
-          },
-          {
-            "title": "北京官话译本, 1878",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/北京官话译本, 1878 [B].graphe"
-          },
-          {
-            "title": "原文直译参考用(CBOL)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/原文直译参考用(CBOL).graphe"
-          },
-          {
-            "title": "吕振中译本 - Lü Zheng Zhong, 1970",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/吕振中译本 - Lü Zheng Zhong, 1970 [B].graphe"
-          },
-          {
-            "title": "和合本(CBOL)附原文编号 - Chinese Union Version (CBOL) with Strong's Numbers",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/和合本(CBOL)附原文编号 - Chinese Union Version (CBOL) with Strong's Numbers.graphe"
-          },
-          {
-            "title": "和合本串珠附原文编号 - Chinese Union Version Cross References with Strong's Numb",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/和合本串珠附原文编号 - Chinese Union Version Cross References with Strong's Numb.graphe"
-          },
-          {
-            "title": "和合本修订版 - Revised Chinese Union Version, 2010",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/和合本修订版 - Revised Chinese Union Version, 2010 [B].graphe"
-          },
-          {
-            "title": "和合本附原文编号, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/和合本附原文编号, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu.graphe"
-          },
-          {
-            "title": "圣经原文编号逐字中译 - Literal Chinese Translation with Strong's Numbers, 2007",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/圣经原文编号逐字中译 - Literal Chinese Translation with Strong's Numbers, 2007.graphe"
-          },
-          {
-            "title": "圣经恢复本串珠 - Recovery Version Cross References, 2003",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/圣经恢复本串珠 - Recovery Version Cross References, 2003 [B].graphe"
-          },
-          {
-            "title": "委办译本 - Chinese Deep-classical Delegate's Version 1908",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/委办译本 - Chinese Deep-classical Delegate's Version 1908.graphe"
-          },
-          {
-            "title": "当代圣经 - Chinese Living Bible Simplified, Red letter edition, 1979",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/当代圣经 - Chinese Living Bible Simplified, Red letter edition, 1979.graphe"
-          },
-          {
-            "title": "当代译本修订版 - Chinese Contemporary Bible, 2012",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/当代译本修订版 - Chinese Contemporary Bible, 2012.graphe"
-          },
-          {
-            "title": "思高圣经 - Studium Biblicum Version Simplified, 1968",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/思高圣经 - Studium Biblicum Version Simplified, 1968 [B].graphe"
-          },
-          {
-            "title": "新标点和合本 - Chinese Union New Punctuation, 1988",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新标点和合本 - Chinese Union New Punctuation, 1988 [B].graphe"
-          },
-          {
-            "title": "新汉语译本 - Contemporary Chinese Version Simplified",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新汉语译本 - Contemporary Chinese Version Simplified [B].graphe"
-          },
-          {
-            "title": "新英语译本 - Chinese New English Translation, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新英语译本 - Chinese New English Translation, 2011 [B].graphe"
-          },
-          {
-            "title": "新译本 - Chinese New Version, 1992",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新译本 - Chinese New Version, 1992 [B].graphe"
-          },
-          {
-            "title": "新遗诏圣经, 1864",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新遗诏圣经, 1864.graphe"
-          },
-          {
-            "title": "次经全书, 中华圣公会书籍委员会, 1933",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/次经全书, 中华圣公会书籍委员会, 1933.graphe"
-          },
-          {
-            "title": "次经全书, 香港圣公会, 2014",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/次经全书, 香港圣公会, 2014.graphe"
-          },
-          {
-            "title": "浅文理和合本 - Easy Wenli Union Version, 1904",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/浅文理和合本 - Easy Wenli Union Version, 1904.graphe"
-          },
-          {
-            "title": "环球圣经译本 - Worldwide Chinese Bible Simplified",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/环球圣经译本 - Worldwide Chinese Bible Simplified.graphe"
-          },
-          {
-            "title": "现代中文译本 - Today's Chinese Version, 1997",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/现代中文译本 - Today's Chinese Version, 1997.graphe"
-          },
-          {
-            "title": "重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936 [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Chinese New Testament- Easy-to-Read Version",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/Chinese New Testament- Easy-to-Read Version [C].graphe"
-          },
-          {
-            "title": "SDA圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/SDA圣经注释.graphe"
-          },
-          {
-            "title": "中文圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/中文圣经注释.graphe"
-          },
-          {
-            "title": "中文标准译本 - Chinese Standard Bible, Red letter edition, 2011",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/中文标准译本 - Chinese Standard Bible, Red letter edition, 2011 [C].graphe"
-          },
-          {
-            "title": "丰盛生命研读本",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/丰盛生命研读本.graphe"
-          },
-          {
-            "title": "串珠圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/串珠圣经注释.graphe"
-          },
-          {
-            "title": "二十一世纪圣经新译",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/二十一世纪圣经新译.graphe"
-          },
-          {
-            "title": "北京官话译本, 1878",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/北京官话译本, 1878 [C].graphe"
-          },
-          {
-            "title": "司可福圣经释要, 1962",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/司可福圣经释要, 1962.graphe"
-          },
-          {
-            "title": "吕振中译本 - Lü Zheng Zhong, 1970",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/吕振中译本 - Lü Zheng Zhong, 1970 [C].graphe"
-          },
-          {
-            "title": "启导本圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/启导本圣经注释.graphe"
-          },
-          {
-            "title": "和合本修订版 - Revised Chinese Union Version, 2010",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/和合本修订版 - Revised Chinese Union Version, 2010 [C].graphe"
-          },
-          {
-            "title": "圣经专卷注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/圣经专卷注释.graphe"
-          },
-          {
-            "title": "圣道旅伴—新旧约全书要义：于中旻",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/圣道旅伴—新旧约全书要义：于中旻.graphe"
-          },
-          {
-            "title": "基督徒文摘解经系列 (Matthew Henry)- StudioGraphēEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/基督徒文摘解经系列 (Matthew Henry)- StudioGraphēEditions.graphe"
-          },
-          {
-            "title": "基督徒文摘解经系列：黄迦勒",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/基督徒文摘解经系列：黄迦勒.graphe"
-          },
-          {
-            "title": "天道圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/天道圣经注释.graphe"
-          },
-          {
-            "title": "当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/当代译本修订版 (Chinese Contemporary Bible, Revised Ed - StudioGraphēEditions.graphe"
-          },
-          {
-            "title": "思高圣经 - Studium Biblicum Version Simplified, 1968",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/思高圣经 - Studium Biblicum Version Simplified, 1968 [C].graphe"
-          },
-          {
-            "title": "新旧约辅读（香港读经会）：曾立华, 2012",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/新旧约辅读（香港读经会）：曾立华, 2012.graphe"
-          },
-          {
-            "title": "新汉语译本 - Contemporary Chinese Version Simplified",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/新汉语译本 - Contemporary Chinese Version Simplified [C].graphe"
-          },
-          {
-            "title": "新英语译本 - Chinese New English Translation, 2011",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/新英语译本 - Chinese New English Translation, 2011 [C].graphe"
-          },
-          {
-            "title": "新译本 - Chinese New Version, 1992",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/新译本 - Chinese New Version, 1992 [C].graphe"
-          },
-          {
-            "title": "活泉新约希腊文解经：罗伯逊博士 Archibald T.Robertson",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/活泉新约希腊文解经：罗伯逊博士 Archibald T.Robertson.graphe"
-          },
-          {
-            "title": "深文理和合本（高文理和合本） - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/深文理和合本（高文理和合本） - StudioOneEditions.graphe"
-          },
-          {
-            "title": "灵修版圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/灵修版圣经注释.graphe"
-          },
-          {
-            "title": "精读本圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/精读本圣经注释.graphe"
-          },
-          {
-            "title": "罗马书,以弗所书注释：约翰加尔文, 1509-1564",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/罗马书,以弗所书注释：约翰加尔文, 1509-1564.graphe"
-          },
-          {
-            "title": "诗篇注解：包忠杰 - A Commentary On The Psalms Simplified, Paul H. Bartel, 1995",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/诗篇注解：包忠杰 - A Commentary On The Psalms Simplified, Paul H. Bartel, 1995.graphe"
-          },
-          {
-            "title": "读经扎记：王国显",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/读经扎记：王国显.graphe"
-          },
-          {
-            "title": "重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/重译新约全书 - ZHU Baohui, NT with study notes Simplified, 1936 [C].graphe"
-          },
-          {
-            "title": "陈终道旧约小先知书及新约书信读经讲义",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/陈终道旧约小先知书及新约书信读经讲义.graphe"
-          },
-          {
-            "title": "雷氏研读本圣经：Charles C. Ryrie, 2007",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/雷氏研读本圣经：Charles C. Ryrie, 2007.graphe"
-          },
-          {
-            "title": "马唐纳圣经注释",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/马唐纳圣经注释.graphe"
-          },
-          {
-            "title": "马太福音注释-司布真 Commentary On Matthew, Charles Haddon Spurgeon",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/马太福音注释-司布真 Commentary On Matthew, Charles Haddon Spurgeon.graphe"
-          }
-        ],
-        "Cross-References": [
-          {
-            "title": "和合本串珠附原文编号 - StudioOneEditions",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Cross-References/和合本串珠附原文编号 - StudioOneEditions.graphe"
-          },
-          {
-            "title": "圣经恢复本串珠 - Recovery Version Cross References, 2003",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Cross-References/圣经恢复本串珠 - Recovery Version Cross References, 2003 [CR].graphe"
-          },
-          {
-            "title": "新标点和合本 - Chinese Union New Punctuation, 1988",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Cross-References/新标点和合本 - Chinese Union New Punctuation, 1988 [CR].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "圣经人地名意义汇编 陈瑞庭, 1998",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Dictionaries/圣经人地名意义汇编 陈瑞庭, 1998.graphe"
-          },
-          {
-            "title": "圣经人物地理（以斯拉百科网）",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Dictionaries/圣经人物地理（以斯拉百科网）.graphe"
-          },
-          {
-            "title": "白云晓圣经词典, 2004",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Dictionaries/白云晓圣经词典, 2004.graphe"
-          },
-          {
-            "title": "简明圣经史地图解 梁天枢着, 1997",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Dictionaries/简明圣经史地图解 梁天枢着, 1997.graphe"
-          },
-          {
-            "title": "难字读音字解",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Dictionaries/难字读音字解.graphe"
-          }
-        ],
-        "Lexicons": [
-          {
-            "title": "信望爱资讯中心 - CBOL Simplified",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Lexicons/信望爱资讯中心 - CBOL Simplified.graphe"
-          },
-          {
-            "title": "原文编号字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Lexicons/原文编号字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,.graphe"
-          },
-          {
-            "title": "圣经原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Lexicons/圣经原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996.graphe"
-          },
-          {
-            "title": "圣经原文编号逐字中译 - Literal Chinese Translation Simplified, 2007",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Lexicons/圣经原文编号逐字中译 - Literal Chinese Translation Simplified, 2007.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "ZH TRADITIONAL",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Pa-khek-lé Pe̍h-ōe-jī Sèng-keng, 1933 - Barclay Taiwanese Bible, 1933 -",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/Pa-khek-lé Pe̍h-ōe-jī Sèng-keng, 1933 - Barclay Taiwanese Bible, 1933 -.graphe"
-          },
-          {
-            "title": "Sheng Jing - Pinyin (Romanized Chinese)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/Sheng Jing - Pinyin (Romanized Chinese).graphe"
-          },
-          {
-            "title": "中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011.graphe"
-          },
-          {
-            "title": "中文英王欽定本 - Chinese King James Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/中文英王欽定本 - Chinese King James Version.graphe"
-          },
-          {
-            "title": "中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/中文英王欽定本(聖經信徒協會) - Chinese King James Version (Bible Believers Of Washi.graphe"
-          },
-          {
-            "title": "中文英皇欽定本(天上之聲編譯組) - Chinese King James Version (Message of Heaven)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/中文英皇欽定本(天上之聲編譯組) - Chinese King James Version (Message of Heaven).graphe"
-          },
-          {
-            "title": "京委本聖經 - Peking Committee Bible, 1899",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/京委本聖經 - Peking Committee Bible, 1899.graphe"
-          },
-          {
-            "title": "共同譯本(四福音書) - Interconfessional Version (Four Gospels), 2015",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/共同譯本(四福音書) - Interconfessional Version (Four Gospels), 2015.graphe"
-          },
-          {
-            "title": "北京官話譯本, 1878",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/北京官話譯本, 1878 [B].graphe"
-          },
-          {
-            "title": "原文直譯參考用(CBOL)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/原文直譯參考用(CBOL).graphe"
-          },
-          {
-            "title": "呂振中譯本 - Lü Zheng Zhong, 1970",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/呂振中譯本 - Lü Zheng Zhong, 1970 [B].graphe"
-          },
-          {
-            "title": "和合本(CBOL)附原文編號 - Chinese Union Version (CBOL) with Strong's Numbers",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/和合本(CBOL)附原文編號 - Chinese Union Version (CBOL) with Strong's Numbers.graphe"
-          },
-          {
-            "title": "和合本串珠附原文編號 - Chinese Union Version Cross References with Strong's Numb",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/和合本串珠附原文編號 - Chinese Union Version Cross References with Strong's Numb.graphe"
-          },
-          {
-            "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/和合本修訂版 - Revised Chinese Union Version, 2010 [B].graphe"
-          },
-          {
-            "title": "和合本附原文編號, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/和合本附原文編號, 封志理 - Chinese Union Version with Strong's Numbers, Joseph Fu.graphe"
-          },
-          {
-            "title": "委辦譯本 - Chinese Deep-classical Delegate's Version 1908",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/委辦譯本 - Chinese Deep-classical Delegate's Version 1908.graphe"
-          },
-          {
-            "title": "巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/巴克禮台語聖經漢羅 1933 - Barclay Taiwanese Bible, 1933 - Mixed Sino-Romanizati.graphe"
-          },
-          {
-            "title": "思高聖經 - Studium Biblicum Version, 1968",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe"
-          },
-          {
-            "title": "新廣東話聖經, 1997",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新廣東話聖經, 1997.graphe"
-          },
-          {
-            "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988 [B].graphe"
-          },
-          {
-            "title": "新漢語譯本 - Contemporary Chinese Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新漢語譯本 - Contemporary Chinese Version [B].graphe"
-          },
-          {
-            "title": "新英語譯本 - Chinese New English Translation, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新英語譯本 - Chinese New English Translation, 2011 [B].graphe"
-          },
-          {
-            "title": "新譯本 - Chinese New Version, 1992",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/新譯本 - Chinese New Version, 1992 [B].graphe"
-          },
-          {
-            "title": "次經全書, 中華聖公會書籍委員會, 1933",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/次經全書, 中華聖公會書籍委員會, 1933.graphe"
-          },
-          {
-            "title": "次經全書, 香港聖公會, 2014",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/次經全書, 香港聖公會, 2014.graphe"
-          },
-          {
-            "title": "現代中文譯本 - Today's Chinese Version, 1997",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/現代中文譯本 - Today's Chinese Version, 1997.graphe"
-          },
-          {
-            "title": "環球聖經譯本 - Worldwide Chinese Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/環球聖經譯本 - Worldwide Chinese Bible.graphe"
-          },
-          {
-            "title": "當代聖經 - Chinese Living Bible, Red letter edition, 1979",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/當代聖經 - Chinese Living Bible, Red letter edition, 1979.graphe"
-          },
-          {
-            "title": "當代譯本修訂版 - Chinese Contemporary Bible, 2012",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/當代譯本修訂版 - Chinese Contemporary Bible, 2012.graphe"
-          },
-          {
-            "title": "聖經原文編號逐字中譯 - Literal Chinese Translation with Strong's Numbers, 2007",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/聖經原文編號逐字中譯 - Literal Chinese Translation with Strong's Numbers, 2007.graphe"
-          },
-          {
-            "title": "聖經恢復本串珠 - Recovery Version Cross References, 2003",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/聖經恢復本串珠 - Recovery Version Cross References, 2003 [B].graphe"
-          },
-          {
-            "title": "重譯新約全書 - ZHU Baohui, NT with study notes, 1936",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/重譯新約全書 - ZHU Baohui, NT with study notes, 1936 [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Chinese Contemporary Bible (當代譯本修訂版) - StudioGraphēEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/Chinese Contemporary Bible (當代譯本修訂版) - StudioGraphēEditions.graphe"
-          },
-          {
-            "title": "SDA聖經註釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/SDA聖經註釋.graphe"
-          },
-          {
-            "title": "中文聖經註釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/中文聖經註釋.graphe"
-          },
-          {
-            "title": "串珠聖經注釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/串珠聖經注釋.graphe"
-          },
-          {
-            "title": "二十一世紀聖經新譯",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/二十一世紀聖經新譯.graphe"
-          },
-          {
-            "title": "信徒聖經註釋 達拉斯神學院聖經註解 Bible Knowledge Commentary",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/信徒聖經註釋 達拉斯神學院聖經註解 Bible Knowledge Commentary.graphe"
-          },
-          {
-            "title": "北京官話譯本, 1878",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/北京官話譯本, 1878 [C].graphe"
-          },
-          {
-            "title": "司可福聖經釋要, 1962",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/司可福聖經釋要, 1962.graphe"
-          },
-          {
-            "title": "呂振中譯本 - Lü Zheng Zhong, 1970",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/呂振中譯本 - Lü Zheng Zhong, 1970 [C].graphe"
-          },
-          {
-            "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/和合本修訂版 - Revised Chinese Union Version, 2010 [C].graphe"
-          },
-          {
-            "title": "啟導本聖經註釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/啟導本聖經註釋.graphe"
-          },
-          {
-            "title": "基督徒文摘解經系列：黃迦勒",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/基督徒文摘解經系列：黃迦勒.graphe"
-          },
-          {
-            "title": "天道聖經註釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/天道聖經註釋.graphe"
-          },
-          {
-            "title": "思高聖經 - Studium Biblicum Version, 1968",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/思高聖經 - Studium Biblicum Version, 1968 [C].graphe"
-          },
-          {
-            "title": "新漢語譯本 - Contemporary Chinese Version",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/新漢語譯本 - Contemporary Chinese Version [C].graphe"
-          },
-          {
-            "title": "新舊約輔讀（香港讀經會）：曾立華，2012",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/新舊約輔讀（香港讀經會）：曾立華，2012.graphe"
-          },
-          {
-            "title": "新英語譯本 - Chinese New English Translation, 2011",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/新英語譯本 - Chinese New English Translation, 2011 [C].graphe"
-          },
-          {
-            "title": "新譯本 - Chinese New Version, 1992",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/新譯本 - Chinese New Version, 1992 [C].graphe"
-          },
-          {
-            "title": "活泉新約希臘文解經：羅伯遜博士 Archibald T.Robertson",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/活泉新約希臘文解經：羅伯遜博士 Archibald T.Robertson.graphe"
-          },
-          {
-            "title": "精讀本聖經注釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/精讀本聖經注釋.graphe"
-          },
-          {
-            "title": "羅馬書,以弗所書注釋：約翰加爾文, 1509-1564",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/羅馬書,以弗所書注釋：約翰加爾文, 1509-1564.graphe"
-          },
-          {
-            "title": "聖經專卷註釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/聖經專卷註釋.graphe"
-          },
-          {
-            "title": "聖道旅伴—新舊約全書要義：于中旻",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/聖道旅伴—新舊約全書要義：于中旻.graphe"
-          },
-          {
-            "title": "詩篇註解：包忠傑 - A Commentary On The Psalms, Paul H. Bartel, 1995",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/詩篇註解：包忠傑 - A Commentary On The Psalms, Paul H. Bartel, 1995.graphe"
-          },
-          {
-            "title": "讀經扎記：王國顯",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/讀經扎記：王國顯.graphe"
-          },
-          {
-            "title": "豐盛生命研讀本",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/豐盛生命研讀本.graphe"
-          },
-          {
-            "title": "重譯新約全書 - ZHU Baohui, NT with study notes, 1936",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/重譯新約全書 - ZHU Baohui, NT with study notes, 1936 [C].graphe"
-          },
-          {
-            "title": "陳終道小先知書及新約書信讀經講義",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/陳終道小先知書及新約書信讀經講義.graphe"
-          },
-          {
-            "title": "雷氏研讀本聖經：Charles C. Ryrie, 2007",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/雷氏研讀本聖經：Charles C. Ryrie, 2007.graphe"
-          },
-          {
-            "title": "靈修版聖經注釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/靈修版聖經注釋.graphe"
-          },
-          {
-            "title": "馬唐納聖經注釋",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/馬唐納聖經注釋.graphe"
-          },
-          {
-            "title": "馬太福音注釋-司布真 Commentary On Matthew, Charles Haddon Spurgeon",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/馬太福音注釋-司布真 Commentary On Matthew, Charles Haddon Spurgeon.graphe"
-          }
-        ],
-        "Cross-References": [
-          {
-            "title": "和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Cross-References/和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions.graphe"
-          },
-          {
-            "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Cross-References/新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988 [CR].graphe"
-          },
-          {
-            "title": "聖經恢復本串珠 - Recovery Version Cross References, 2003",
-            "type": "Cross-Reference",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Cross-References/聖經恢復本串珠 - Recovery Version Cross References, 2003 [CR].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "中國英詞典",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/中國英詞典.graphe"
-          },
-          {
-            "title": "白雲曉聖經詞典, 2004",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/白雲曉聖經詞典, 2004.graphe"
-          },
-          {
-            "title": "簡明聖經史地圖解 梁天樞著, 1997",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/簡明聖經史地圖解 梁天樞著, 1997.graphe"
-          },
-          {
-            "title": "粵語審音配詞字庫",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/粵語審音配詞字庫.graphe"
-          },
-          {
-            "title": "聖光聖經地理 Holy Light Bible Geography",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/聖光聖經地理 Holy Light Bible Geography.graphe"
-          },
-          {
-            "title": "聖經人地名意義匯編 陳瑞庭, 1998",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/聖經人地名意義匯編 陳瑞庭, 1998.graphe"
-          },
-          {
-            "title": "聖經人物地理（以斯拉百科網）",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/聖經人物地理（以斯拉百科網）.graphe"
-          },
-          {
-            "title": "重編國語辭典修訂本",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/重編國語辭典修訂本.graphe"
-          },
-          {
-            "title": "難字讀音字解",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Dictionaries/難字讀音字解.graphe"
-          }
-        ],
-        "Lexicons": [
-          {
-            "title": "信望愛資訊中心 - CBOL",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Lexicons/信望愛資訊中心 - CBOL.graphe"
-          },
-          {
-            "title": "原文編號字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Lexicons/原文編號字典 封志理 - Greek and Hebrew Chinese Bible Concordance, Joseph Fung,.graphe"
-          },
-          {
-            "title": "新約希臘文中文辭典 - A Greek-English Lexicon Of The New Testament And Other Ear",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Lexicons/新約希臘文中文辭典 - A Greek-English Lexicon Of The New Testament And Other Ear.graphe"
-          },
-          {
-            "title": "聖經原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Lexicons/聖經原文字典 王正中 - Biblical Greek And Hebrew-Chinese Dictionary, 1996.graphe"
-          },
-          {
-            "title": "聖經原文編號逐字中譯 - Literal Chinese Translation, 2007",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Lexicons/聖經原文編號逐字中譯 - Literal Chinese Translation, 2007.graphe"
           }
         ]
       }

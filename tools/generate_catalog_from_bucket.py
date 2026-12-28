@@ -124,6 +124,21 @@ def load_meta(path=None) -> dict:
     return {str(k): v for k, v in data.items() if isinstance(v, dict)}
 
 
+def load_language_names(path=None) -> dict:
+    """Headings for catalogue languages whose bucket folder name is not what a reader would look for (Richard, 28 December
+    2026: a Chinese speaker cannot find "ZH SIMPLIFIED"). `catalog_language_names.json` maps a bucket folder to the heading
+    the apps show and search, e.g. "ZH SIMPLIFIED" -> "Chinese 中文 (Simplified 简体)". Only the heading changes: every
+    module's `path` keeps its folder, so nothing moves in the bucket and downloads, updates and installed copies are
+    untouched. Headings written "Name (Variant)" are shown by the apps as one "Name" group that opens into its variants,
+    and the catalogue search matches any part of the heading, so the reader can type the language's own name. A missing
+    file, or a folder not listed, means the folder name is the heading, as before."""
+    p = Path(path) if path else Path(__file__).resolve().parent / "catalog_language_names.json"
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return {str(k): str(v).strip() for k, v in data.items() if str(v).strip()}
+
+
 def display_title(filename: str) -> str:
     stem = Path(filename).stem.rstrip()
     # Peel structural dot-tokens off the tail (may chain).
@@ -239,6 +254,8 @@ def main() -> None:
     parser.add_argument("--titles", help="JSON file mapping a bucket path (<language>/<category>/<file>.graphe) to the module's "
                         "common name, used as the catalogue title instead of one derived from the file name. Default: "
                         "catalog_titles.json beside this script, if present.")
+    parser.add_argument("--language-names", help="JSON file mapping a bucket language folder to the heading the apps show and "
+                        "search. Default: catalog_language_names.json beside this script, if present.")
     parser.add_argument("--meta", help="JSON file of per-module author, publisher, summary and title for the catalogue search. "
                         "Default: catalog_meta.json beside this script, if present.")
     args = parser.parse_args()
@@ -246,6 +263,7 @@ def main() -> None:
     manifest = load_manifest(args.manifest) if args.manifest else {}
     titles = load_titles(args.titles)
     meta = load_meta(args.meta)
+    language_names = load_language_names(args.language_names)
 
     rel_paths = [p for p in list_bucket_objects() if p.endswith(VALID_SUFFIXES)]
 
@@ -300,7 +318,9 @@ def main() -> None:
             if record.get("releaseDate"):
                 entry["releaseDate"] = record["releaseDate"]
 
-        languages.setdefault(language, {}).setdefault(category, []).append(entry)
+        # The heading may differ from the folder (catalog_language_names.json); `path` above keeps the folder.
+        heading = language_names.get(language, language)
+        languages.setdefault(heading, {}).setdefault(category, []).append(entry)
 
     catalog = {
         "generated": datetime.utcnow().isoformat(),
