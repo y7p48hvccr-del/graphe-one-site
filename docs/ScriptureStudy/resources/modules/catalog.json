@@ -263,7 +263,7 @@
       }
     },
     {
-      "language": "Albanian",
+      "language": "Albanian Shqip",
       "categories": {
         "Bibles": [
           {
@@ -350,7 +350,7 @@
       }
     },
     {
-      "language": "Amharic",
+      "language": "Amharic አማርኛ",
       "categories": {
         "Bibles": [
           {
@@ -1068,7 +1068,7 @@
       }
     },
     {
-      "language": "Arabic",
+      "language": "Arabic العربية",
       "categories": {
         "Bibles": [
           {
@@ -1267,7 +1267,7 @@
       }
     },
     {
-      "language": "Armenian",
+      "language": "Armenian Հայերեն",
       "categories": {
         "Bibles": [
           {
@@ -1366,7 +1366,7 @@
       }
     },
     {
-      "language": "Assamese",
+      "language": "Assamese অসমীয়া",
       "categories": {
         "Bibles": [
           {
@@ -1462,7 +1462,7 @@
       }
     },
     {
-      "language": "Azerbaijani",
+      "language": "Azerbaijani Azərbaycanca",
       "categories": {
         "Bibles": [
           {
@@ -1705,7 +1705,7 @@
       }
     },
     {
-      "language": "Basque",
+      "language": "Basque Euskara",
       "categories": {
         "Bibles": [
           {
@@ -1768,7 +1768,7 @@
       }
     },
     {
-      "language": "Belarusian",
+      "language": "Belarusian Беларуская",
       "categories": {
         "Bibles": [
           {
@@ -1889,7 +1889,7 @@
       }
     },
     {
-      "language": "Bengali",
+      "language": "Bengali বাংলা",
       "categories": {
         "Bibles": [
           {
@@ -2400,7 +2400,7 @@
       }
     },
     {
-      "language": "Bulgarian",
+      "language": "Bulgarian Български",
       "categories": {
         "Bibles": [
           {
@@ -2511,7 +2511,7 @@
       }
     },
     {
-      "language": "Burmese",
+      "language": "Burmese မြန်မာ",
       "categories": {
         "Bibles": [
           {
@@ -2740,7 +2740,7 @@
       }
     },
     {
-      "language": "Catalan",
+      "language": "Catalan Català",
       "categories": {
         "Bibles": [
           {
@@ -4373,7 +4373,7 @@
       }
     },
     {
-      "language": "Croatian",
+      "language": "Croatian Hrvatski",
       "categories": {
         "Bibles": [
           {
@@ -4438,7 +4438,7 @@
       }
     },
     {
-      "language": "Czech",
+      "language": "Czech Čeština",
       "categories": {
         "Bibles": [
           {
@@ -4730,7 +4730,7 @@
       }
     },
     {
-      "language": "Danish",
+      "language": "Danish Dansk",
       "categories": {
         "Bibles": [
           {
@@ -4824,7 +4824,7 @@
       }
     },
     {
-      "language": "Dari",
+      "language": "Dari دری",
       "categories": {
         "Bibles": [
           {
@@ -4906,7 +4906,7 @@
       }
     },
     {
-      "language": "Dutch",
+      "language": "Dutch Nederlands",
       "categories": {
         "Bibles": [
           {
@@ -6025,6 +6025,12 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/TS'2009.commentaries - StudioOneModernisedEditions.graphe"
+          },
+          {
+            "title": "Textual Criticism of the Hebrew Bible - StudioGraphēEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe"
           },
           {
             "title": "The Bible Study New Testament - StudioOneEditions",
@@ -8218,7 +8224,7 @@
       }
     },
     {
-      "language": "Estonian",
+      "language": "Estonian Eesti",
       "categories": {
         "Bibles": [
           {
@@ -8329,7 +8335,7 @@
       }
     },
     {
-      "language": "Finnish",
+      "language": "Finnish Suomi",
       "categories": {
         "Bibles": [
           {
@@ -8518,7 +8524,7 @@
       }
     },
     {
-      "language": "French",
+      "language": "French Français",
       "categories": {
         "Bibles": [
           {
@@ -8864,7 +8870,7 @@
       }
     },
     {
-      "language": "Galician",
+      "language": "Galician Galego",
       "categories": {
         "Bibles": [
           {
@@ -8966,7 +8972,7 @@
       }
     },
     {
-      "language": "Georgian",
+      "language": "Georgian ქართული",
       "categories": {
         "Bibles": [
           {
@@ -9047,7 +9053,7 @@
       }
     },
     {
-      "language": "German",
+      "language": "German Deutsch",
       "categories": {
         "Bibles": [
           {
@@ -9661,7 +9667,7 @@
       }
     },
     {
-      "language": "Greek",
+      "language": "Greek Ελληνικά",
       "categories": {
         "Bibles": [
           {
@@ -9790,7 +9796,7 @@
       }
     },
     {
-      "language": "Gujarati",
+      "language": "Gujarati ગુજરાતી",
       "categories": {
         "Bibles": [
           {
@@ -9896,7 +9902,7 @@
       }
     },
     {
-      "language": "Haitian Creole",
+      "language": "Haitian Creole Kreyòl Ayisyen",
       "categories": {
         "Bibles": [
           {
@@ -10123,7 +10129,7 @@
       }
     },
     {
-      "language": "Hindi",
+      "language": "Hindi हिन्दी",
       "categories": {
         "Bibles": [
           {
@@ -10334,7 +10340,7 @@
       }
     },
     {
-      "language": "Hungarian",
+      "language": "Hungarian Magyar",
       "categories": {
         "Bibles": [
           {
@@ -10604,7 +10610,7 @@
       }
     },
     {
-      "language": "Icelandic",
+      "language": "Icelandic Íslenska",
       "categories": {
         "Bibles": [
           {
@@ -10712,7 +10718,7 @@
       }
     },
     {
-      "language": "Indonesian",
+      "language": "Indonesian Bahasa Indonesia",
       "categories": {
         "Bibles": [
           {
@@ -10802,7 +10808,7 @@
       }
     },
     {
-      "language": "Italian",
+      "language": "Italian Italiano",
       "categories": {
         "Bibles": [
           {
@@ -11017,7 +11023,7 @@
       }
     },
     {
-      "language": "Japanese",
+      "language": "Japanese 日本語",
       "categories": {
         "Bibles": [
           {
@@ -11537,7 +11543,7 @@
       }
     },
     {
-      "language": "Kannada",
+      "language": "Kannada ಕನ್ನಡ",
       "categories": {
         "Bibles": [
           {
@@ -11670,7 +11676,7 @@
       }
     },
     {
-      "language": "Kazakh",
+      "language": "Kazakh Қазақша",
       "categories": {
         "Bibles": [
           {
@@ -11776,7 +11782,7 @@
       }
     },
     {
-      "language": "Khmer",
+      "language": "Khmer ខ្មែរ",
       "categories": {
         "Bibles": [
           {
@@ -11816,7 +11822,7 @@
       }
     },
     {
-      "language": "Kinyarwanda",
+      "language": "Kinyarwanda Ikinyarwanda",
       "categories": {
         "Bibles": [
           {
@@ -12004,7 +12010,7 @@
       }
     },
     {
-      "language": "Korean",
+      "language": "Korean 한국어",
       "categories": {
         "Bibles": [
           {
@@ -12207,7 +12213,7 @@
       }
     },
     {
-      "language": "Kurdish",
+      "language": "Kurdish Kurdî",
       "categories": {
         "Bibles": [
           {
@@ -12345,7 +12351,7 @@
       }
     },
     {
-      "language": "Kyrgyz",
+      "language": "Kyrgyz Кыргызча",
       "categories": {
         "Bibles": [
           {
@@ -12465,7 +12471,7 @@
       }
     },
     {
-      "language": "Latin",
+      "language": "Latin Latina",
       "categories": {
         "Bibles": [
           {
@@ -12560,7 +12566,7 @@
       }
     },
     {
-      "language": "Latvian",
+      "language": "Latvian Latviešu",
       "categories": {
         "Bibles": [
           {
@@ -12708,7 +12714,7 @@
       }
     },
     {
-      "language": "Lithuanian",
+      "language": "Lithuanian Lietuvių",
       "categories": {
         "Bibles": [
           {
@@ -13004,7 +13010,7 @@
       }
     },
     {
-      "language": "Macedonian",
+      "language": "Macedonian Македонски",
       "categories": {
         "Bibles": [
           {
@@ -13232,7 +13238,7 @@
       }
     },
     {
-      "language": "Malay",
+      "language": "Malay Bahasa Melayu",
       "categories": {
         "Bibles": [
           {
@@ -13245,7 +13251,7 @@
       }
     },
     {
-      "language": "Malayalam",
+      "language": "Malayalam മലയാളം",
       "categories": {
         "Bibles": [
           {
@@ -13460,7 +13466,7 @@
       }
     },
     {
-      "language": "Marathi",
+      "language": "Marathi मराठी",
       "categories": {
         "Bibles": [
           {
@@ -13877,7 +13883,7 @@
       }
     },
     {
-      "language": "Mongolian",
+      "language": "Mongolian Монгол",
       "categories": {
         "Bibles": [
           {
@@ -14286,7 +14292,7 @@
       }
     },
     {
-      "language": "Nepali",
+      "language": "Nepali नेपाली",
       "categories": {
         "Bibles": [
           {
@@ -14543,7 +14549,7 @@
       }
     },
     {
-      "language": "Norwegian",
+      "language": "Norwegian Norsk",
       "categories": {
         "Bibles": [
           {
@@ -14800,7 +14806,7 @@
       }
     },
     {
-      "language": "Odia",
+      "language": "Odia ଓଡ଼ିଆ",
       "categories": {
         "Bibles": [
           {
@@ -15065,19 +15071,6 @@
       }
     },
     {
-      "language": "PL␊PL",
-      "categories": {
-        "Dictionaries": [
-          {
-            "title": "Słownik polsko-rosyjski",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Pampanga",
       "categories": {
         "Bibles": [
@@ -15176,7 +15169,7 @@
       }
     },
     {
-      "language": "Pashto",
+      "language": "Pashto پښتو",
       "categories": {
         "Bibles": [
           {
@@ -15234,7 +15227,7 @@
       }
     },
     {
-      "language": "Persian",
+      "language": "Persian فارسی",
       "categories": {
         "Bibles": [
           {
@@ -15318,7 +15311,7 @@
       }
     },
     {
-      "language": "Polish",
+      "language": "Polish Polski",
       "categories": {
         "Bibles": [
           {
@@ -15536,6 +15529,12 @@
             "path": "Polish/Dictionaries/Babylon Polish-English.graphe"
           },
           {
+            "title": "Słownik polsko-rosyjski",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe"
+          },
+          {
             "title": "Słownik polsko-ukraiński",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -15580,7 +15579,7 @@
       }
     },
     {
-      "language": "Portuguese",
+      "language": "Portuguese Português",
       "categories": {
         "Bibles": [
           {
@@ -16126,7 +16125,7 @@
       }
     },
     {
-      "language": "Punjabi",
+      "language": "Punjabi ਪੰਜਾਬੀ",
       "categories": {
         "Bibles": [
           {
@@ -16347,19 +16346,6 @@
       }
     },
     {
-      "language": "ROMANI",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "E Lashi Viasta, Gypsy Bible, 1984",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ROMANI/Bibles/E Lashi Viasta, Gypsy Bible, 1984.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Rampi",
       "categories": {
         "Bibles": [
@@ -16503,7 +16489,7 @@
       }
     },
     {
-      "language": "Romanian",
+      "language": "Romanian Română",
       "categories": {
         "Bibles": [
           {
@@ -16826,7 +16812,7 @@
       }
     },
     {
-      "language": "Romany",
+      "language": "Romany Romani",
       "categories": {
         "Bibles": [
           {
@@ -16846,6 +16832,12 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Romany/Bibles/E Devleso Lafi ko Gurbetsko dijalekt [B].graphe"
+          },
+          {
+            "title": "E Lashi Viasta, Gypsy Bible, 1984",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ROMANI/Bibles/E Lashi Viasta, Gypsy Bible, 1984.graphe"
           },
           {
             "title": "E Romaii Biblia 2020 (Kăldărărihko)",
@@ -17012,7 +17004,7 @@
       }
     },
     {
-      "language": "Russian",
+      "language": "Russian Русский",
       "categories": {
         "Bibles": [
           {
@@ -18522,7 +18514,7 @@
       }
     },
     {
-      "language": "Samoan",
+      "language": "Samoan Gagana Sāmoa",
       "categories": {
         "Bibles": [
           {
@@ -18756,7 +18748,7 @@
       }
     },
     {
-      "language": "Serbian",
+      "language": "Serbian Српски",
       "categories": {
         "Bibles": [
           {
@@ -18881,7 +18873,7 @@
       }
     },
     {
-      "language": "Shona",
+      "language": "Shona chiShona",
       "categories": {
         "Bibles": [
           {
@@ -19040,7 +19032,7 @@
       }
     },
     {
-      "language": "Sindhi",
+      "language": "Sindhi سنڌي",
       "categories": {
         "Bibles": [
           {
@@ -19053,7 +19045,7 @@
       }
     },
     {
-      "language": "Sinhala",
+      "language": "Sinhala සිංහල",
       "categories": {
         "Bibles": [
           {
@@ -19098,7 +19090,7 @@
       }
     },
     {
-      "language": "Slovak",
+      "language": "Slovak Slovenčina",
       "categories": {
         "Bibles": [
           {
@@ -19191,7 +19183,7 @@
       }
     },
     {
-      "language": "Slovenian",
+      "language": "Slovenian Slovenščina",
       "categories": {
         "Bibles": [
           {
@@ -19204,7 +19196,7 @@
       }
     },
     {
-      "language": "Somali",
+      "language": "Somali Soomaali",
       "categories": {
         "Bibles": [
           {
@@ -19231,7 +19223,7 @@
       }
     },
     {
-      "language": "Sotho",
+      "language": "Sotho Sesotho",
       "categories": {
         "Bibles": [
           {
@@ -19375,7 +19367,7 @@
       }
     },
     {
-      "language": "Spanish",
+      "language": "Spanish Español",
       "categories": {
         "Bibles": [
           {
@@ -20330,7 +20322,7 @@
       }
     },
     {
-      "language": "Swahili",
+      "language": "Swahili Kiswahili",
       "categories": {
         "Bibles": [
           {
@@ -20473,7 +20465,7 @@
       }
     },
     {
-      "language": "Swedish",
+      "language": "Swedish Svenska",
       "categories": {
         "Bibles": [
           {
@@ -20693,7 +20685,7 @@
       }
     },
     {
-      "language": "Tajik",
+      "language": "Tajik Тоҷикӣ",
       "categories": {
         "Bibles": [
           {
@@ -20735,7 +20727,7 @@
       }
     },
     {
-      "language": "Tamil",
+      "language": "Tamil தமிழ்",
       "categories": {
         "Bibles": [
           {
@@ -20851,7 +20843,7 @@
       }
     },
     {
-      "language": "Telugu",
+      "language": "Telugu తెలుగు",
       "categories": {
         "Bibles": [
           {
@@ -20933,7 +20925,7 @@
       }
     },
     {
-      "language": "Thai",
+      "language": "Thai ไทย",
       "categories": {
         "Bibles": [
           {
@@ -21018,7 +21010,7 @@
       }
     },
     {
-      "language": "Tibetan",
+      "language": "Tibetan བོད་ཡིག",
       "categories": {
         "Bibles": [
           {
@@ -21069,7 +21061,7 @@
       }
     },
     {
-      "language": "Tigrinya",
+      "language": "Tigrinya ትግርኛ",
       "categories": {
         "Bibles": [
           {
@@ -21238,7 +21230,7 @@
       }
     },
     {
-      "language": "Tongan",
+      "language": "Tongan Lea Faka-Tonga",
       "categories": {
         "Bibles": [
           {
@@ -21318,7 +21310,7 @@
       }
     },
     {
-      "language": "Tswana",
+      "language": "Tswana Setswana",
       "categories": {
         "Bibles": [
           {
@@ -21394,7 +21386,7 @@
       }
     },
     {
-      "language": "Turkish",
+      "language": "Turkish Türkçe",
       "categories": {
         "Bibles": [
           {
@@ -21439,7 +21431,7 @@
       }
     },
     {
-      "language": "Turkmen",
+      "language": "Turkmen Türkmençe",
       "categories": {
         "Bibles": [
           {
@@ -21682,7 +21674,7 @@
       }
     },
     {
-      "language": "Ukrainian",
+      "language": "Ukrainian Українська",
       "categories": {
         "Bibles": [
           {
@@ -21920,7 +21912,7 @@
       }
     },
     {
-      "language": "Urdu",
+      "language": "Urdu اردو",
       "categories": {
         "Bibles": [
           {
@@ -22021,7 +22013,7 @@
       }
     },
     {
-      "language": "Uyghur",
+      "language": "Uyghur ئۇيغۇرچە",
       "categories": {
         "Bibles": [
           {
@@ -22054,7 +22046,7 @@
       }
     },
     {
-      "language": "Uzbek",
+      "language": "Uzbek Oʻzbekcha",
       "categories": {
         "Bibles": [
           {
@@ -22156,7 +22148,7 @@
       }
     },
     {
-      "language": "Vietnamese",
+      "language": "Vietnamese Tiếng Việt",
       "categories": {
         "Bibles": [
           {
@@ -22304,7 +22296,7 @@
       }
     },
     {
-      "language": "Welsh",
+      "language": "Welsh Cymraeg",
       "categories": {
         "Bibles": [
           {
@@ -22540,19 +22532,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Wolof/Bibles/Téereb Injiil di Kàddug Yàlla, 2004.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "XX",
-      "categories": {
-        "Commentaries": [
-          {
-            "title": "Textual Criticism of the Hebrew Bible - StudioGraphēEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe"
           }
         ]
       }
