@@ -18625,14 +18625,6 @@
             "extension": ".graphe",
             "path": "Samba Leko/Bibles/Samba Leko New Testament [B].graphe"
           }
-        ],
-        "Other": [
-          {
-            "title": "Samba Leko New Testament",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "Samba Leko/Other/Samba Leko New Testament [X].graphe"
-          }
         ]
       }
     },
