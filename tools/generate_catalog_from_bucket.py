@@ -152,6 +152,17 @@ def load_module_headings(path=None) -> dict:
     return {str(k): str(v).strip() for k, v in data.items() if str(v).strip()}
 
 
+def load_withdrawn(path=None) -> dict:
+    """Modules left out of the catalogue because they are broken (Richard, 28 December 2026: an Amharic New Testament
+    that stops at 1 Thessalonians 1:2 "is unacceptable"). `catalog_withdrawn.json` maps a module's bucket path to the
+    reason. The file stays in the bucket; readers simply stop being offered it. Take the line out to list it again."""
+    p = Path(path) if path else Path(__file__).resolve().parent / "catalog_withdrawn.json"
+    if not p.exists():
+        return {}
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return {str(k): str(v).strip() for k, v in data.items()}
+
+
 def display_title(filename: str) -> str:
     stem = Path(filename).stem.rstrip()
     # Peel structural dot-tokens off the tail (may chain).
@@ -272,6 +283,8 @@ def main() -> None:
     parser.add_argument("--module-headings", help="JSON file mapping a module's bucket path to the language folder or heading it "
                         "is listed under instead of its own folder's. Default: catalog_module_headings.json beside this "
                         "script, if present.")
+    parser.add_argument("--withdrawn", help="JSON file mapping a broken module's bucket path to the reason it is left out of "
+                        "the catalogue. Default: catalog_withdrawn.json beside this script, if present.")
     parser.add_argument("--meta", help="JSON file of per-module author, publisher, summary and title for the catalogue search. "
                         "Default: catalog_meta.json beside this script, if present.")
     args = parser.parse_args()
@@ -281,6 +294,7 @@ def main() -> None:
     meta = load_meta(args.meta)
     language_names = load_language_names(args.language_names)
     module_headings = load_module_headings(args.module_headings)
+    withdrawn_paths = load_withdrawn(args.withdrawn)
 
     rel_paths = [p for p in list_bucket_objects() if p.endswith(VALID_SUFFIXES)]
 
@@ -311,7 +325,7 @@ def main() -> None:
         record = manifest.get(rel, {})
         avail = record.get("availability") or "available"
 
-        if avail == "withdrawn":
+        if avail == "withdrawn" or rel in withdrawn_paths:
             withdrawn_count += 1
             continue
 

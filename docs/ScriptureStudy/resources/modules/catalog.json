@@ -311,7 +311,7 @@
       }
     },
     {
-      "language": "Amanayé",
+      "language": "Ama",
       "categories": {
         "Bibles": [
           {
@@ -370,12 +370,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Amharic/Bibles/መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible- New Amharic Standard Version).graphe"
-          },
-          {
-            "title": "አዳስ ሴዳን - Amharic New Testament, 2010",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Amharic/Bibles/አዳስ ሴዳን - Amharic New Testament, 2010.graphe"
           },
           {
             "title": "የአማርኛ መጽሐፍ ቅዱስ (ሰማንያ አሃዱ)",
@@ -1154,14 +1148,6 @@
             "extension": ".graphe",
             "path": "Arabic/Dictionaries/معجم اللاهوت الكتابي.graphe"
           }
-        ],
-        "Other": [
-          {
-            "title": "أشكال الكلمات العربية",
-            "type": "Module",
-            "extension": ".graphe",
-            "path": "Arabic/Other/أشكال الكلمات العربية.graphe"
-          }
         ]
       }
     },
@@ -1215,7 +1201,7 @@
             "path": "Aramaic/Bibles/The Syriac Peshitta (with vowels).graphe"
           },
           {
-            "title": "Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Western Neo-Aramaic) New Testament, with int",
+            "title": "Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Central Neo-Aramaic) New Testament, with integrated Syriac dictionary",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Aramaic/Bibles/Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Western Neo-Aramaic) New Testament, with int.graphe"
