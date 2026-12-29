@@ -49,25 +49,32 @@
             "title": "Ñandejára Ñe'ẽ - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "AVAÑE'E/Bibles/Ñandejára Ñe'ẽ - StudioOneEditions [B].graphe"
+            "path": "AVAÑE'E/Bibles/Ñandejára Ñe'ẽ - StudioOneEditions [B].graphe",
+            "publisher": "Sociedad Bíblica Paraguaya",
+            "summary": "Ñandejára Ñe'ẽ is a complete Bible translation into Paraguayan Guaraní (Avañe'ẽ), the indigenous language that is co-official with Spanish in Paraguay. Produced by the Sociedad Bíblica Paraguaya and first published in 1996, it marked a major advance in making the full Scriptures available in contemporary Guaraní. The translation employs natural Paraguayan Guaraní vocabulary and style suited to church use and popular reading. It remains one of the most important indigenous-language Bible editions for Paraguay and is widely used in worship, teaching, and personal study among Guaraní speakers."
           },
           {
             "title": "Ñanderuete Ñe'ẽ Porã - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "AVAÑE'E/Bibles/Ñanderuete Ñe'ẽ Porã - StudioOneEditions.graphe"
+            "path": "AVAÑE'E/Bibles/Ñanderuete Ñe'ẽ Porã - StudioOneEditions.graphe",
+            "summary": "Ñanderuete Ñe'ẽ Porã is a complete Bible translation into Paraguayan Guaraní (Avañe'ẽ), prepared in association with the German Mission among the indigenous peoples of Paraguay. The principal translator was Harald Fürstenau. The version renders the divine name as Ñanderuete (with Jahve in parentheses in places) and aims at clear, natural Guaraní for native speakers. It is valued by Scripture students and indigenous churches as a major modern Guaraní Bible that supports worship, literacy, and study in the mother tongue."
           },
           {
             "title": "Ñandeyara Ñe'ẽ - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "AVAÑE'E/Bibles/Ñandeyara Ñe'ẽ - StudioOneEditions [B].graphe"
+            "path": "AVAÑE'E/Bibles/Ñandeyara Ñe'ẽ - StudioOneEditions [B].graphe",
+            "publisher": "Sociedad Bíblica del Paraguay",
+            "summary": "Ñandeyara Ñe'ẽ is the New Testament (Testamento Pyahu) in Paraguayan Guarani, issued in the Buenas Nuevas para el Paraguay series. It was prepared and revised under the Paraguay Bible Society and released in 1970 for Guarani-speaking readers. The translation renders the Christian Scriptures in the everyday Avañe'ẽ of Paraguay, supporting reading, teaching, and church use among indigenous and bilingual communities. It remains a standard reference for Guarani Scripture study and for comparing later Guarani Bible editions."
           },
           {
             "title": "Tûpâ Ñandeyára",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "AVAÑE'E/Bibles/Tûpâ Ñandeyára.graphe"
+            "path": "AVAÑE'E/Bibles/Tûpâ Ñandeyára.graphe",
+            "publisher": "British and Foreign Bible Society",
+            "summary": "Tûpâ Ñandeyára is the Guaraní (Avañe'ẽ) New Testament published in 1913 for speakers of Paraguayan Guaraní. Produced under the auspices of the British and Foreign Bible Society, it is an early complete NT rendering into the indigenous language of Paraguay and remains a landmark in Guaraní Christian literature. The translation presents the full New Testament text in a classical orthography reflective of early twentieth-century missionary scholarship. It is valued by students of Scripture and of Guaraní for its historical place in the vernacular Bible tradition and for access to the NT in the language still widely used in Paraguay. The work is also known under related titles such as Ore Jára Tûpã."
           }
         ],
         "Commentaries": [
@@ -75,7 +82,9 @@
             "title": "Ñandejára Ñe'ẽ - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "AVAÑE'E/Commentaries/Ñandejára Ñe'ẽ - StudioOneEditions [C].graphe"
+            "path": "AVAÑE'E/Commentaries/Ñandejára Ñe'ẽ - StudioOneEditions [C].graphe",
+            "publisher": "Sociedad Bíblica Paraguaya",
+            "summary": "Ñandejára Ñe'ẽ (God's Word) is the Paraguayan Guarani Bible prepared under the Sociedad Bíblica Paraguaya and first issued in 1996. This module presents the translation's footnotes and cross-references rather than the biblical text itself, supplying verse links, explanatory notes, and deuterocanonical references for readers of Avañe'ẽ. The notes support study of Scripture in Paraguay's co-official indigenous language alongside Spanish, aiding pastors, teachers, and lay readers who work in Guarani. They reflect standard Bible-society apparatus adapted to Guaraní Paraguaya usage and include material on the deuterocanonical books. The resource is valuable for linguistic and theological work in South American Guarani contexts."
           }
         ]
       }
@@ -109,7 +118,8 @@
             "title": "The New Testament - Abun language",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Abun/Bibles/The New Testament - Abun language.graphe"
+            "path": "Abun/Bibles/The New Testament - Abun language.graphe",
+            "summary": "This module contains the complete New Testament translated into Abun (also known as Karon or Madik), a Papuan language of the West Papuan family spoken chiefly on the Bird’s Head Peninsula of West Papua, Indonesia. The text opens with the Matthean genealogy and proceeds through the full New Testament corpus, rendering the Christian Scriptures in natural Abun vocabulary and grammar. The translation serves Abun-speaking churches and literacy programs, enabling Scripture reading, teaching, and worship in the mother tongue. It is the principal published New Testament for the Abun language community (ISO 639-3: kgr)."
           }
         ]
       }
@@ -270,7 +280,8 @@
             "title": "Bibla Shqip",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Albanian/Bibles/Bibla Shqip.graphe"
+            "path": "Albanian/Bibles/Bibla Shqip.graphe",
+            "summary": "Bibla Shqip is the Holy Bible in the Albanian language, providing the full scriptural text for Albanian-speaking readers. It renders the Old and New Testaments into modern standard Albanian so that the biblical narrative, law, prophecy, and gospel are accessible in a Balkan Indo-European tongue. Such Albanian Bibles serve personal devotion, preaching, liturgy, and study among communities in Albania, Kosovo, North Macedonia, and the diaspora. They stand in a translation tradition that includes earlier landmark work and later interconfessional and society editions aimed at clear, contemporary usage. For Scripture students the module supplies a complete vernacular witness for comparison, language work, and pastoral use."
           },
           {
             "title": "Bibla Shqip \"Së bashku\" 2020",
@@ -292,7 +303,8 @@
             "title": "Harta e Fotografi të Biblës",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Albanian/Dictionaries/Harta e Fotografi të Biblës.graphe"
+            "path": "Albanian/Dictionaries/Harta e Fotografi të Biblës.graphe",
+            "summary": "An Albanian-language Bible atlas and place-name dictionary that pairs maps with a gazetteer of biblical locations. It orients readers to the geography of Scripture so that narrative events can be followed on the ground, beginning with the Exodus itinerary (Ramses, Succoth, Hahiroth and the Red Sea crossing) and extending to other lands of the Bible. Entries combine cartographic overviews with brief historical notes drawn from the biblical text. The module functions as a ready reference for students, pastors and general readers who wish to visualise the spatial setting of the biblical world in their own language."
           }
         ]
       }
@@ -331,7 +343,8 @@
             "title": "Jesucristo oy oa’pak- Kenda Jesucristoa; monigka’uyatenok; Diostaj mo’",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Amarakaeri/Bibles/Jesucristo oy oa’pak- Kenda Jesucristoa; monigka’uyatenok; Diostaj mo’.graphe"
+            "path": "Amarakaeri/Bibles/Jesucristo oy oa’pak- Kenda Jesucristoa; monigka’uyatenok; Diostaj mo’.graphe",
+            "summary": "This module contains the New Testament in Amarakaeri (Harakmbut), an indigenous language of the Madre de Dios region of southeastern Peru. The translation renders the apostolic writings so that Amarakaeri speakers can read and hear Scripture in their mother tongue. It was produced in the tradition of SIL/Wycliffe vernacular Bible translation for Amazonian communities. The work supports literacy, church use, and linguistic preservation among the Amarakaeri people and is of value to students of Scripture in minority languages of the Americas."
           }
         ]
       }
@@ -357,7 +370,8 @@
             "title": "The Haile Selassie Amharic Bible, 1962",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Amharic/Bibles/The Haile Selassie Amharic Bible, 1962.graphe"
+            "path": "Amharic/Bibles/The Haile Selassie Amharic Bible, 1962.graphe",
+            "summary": "The Haile Selassie Amharic Bible is the major twentieth-century Amharic translation of the Holy Scriptures commissioned by Emperor Haile Selassie I of Ethiopia and issued in 1962. It was prepared by Ethiopian scholars to supply a clear, dignified rendering of the full Bible in modern literary Amharic for church, school, and public use. The work stands in continuity with Ethiopia’s ancient Geʿez scriptural tradition while also engaging the Hebrew and Greek base texts. For decades it served as the standard Amharic Bible among the Ethiopian Orthodox Tewahedo Church and wider Ethiopian Christian communities. Scripture students prize it as a landmark national translation that bridges Ethiopia’s classical biblical heritage with contemporary Amharic."
           },
           {
             "title": "መጽሐፍ ቅዱስ - (ካቶሊካዊ እትም - ኤማሁስ)",
@@ -477,7 +491,10 @@
             "title": "Byzantine + Nestle-Aland variants with Strong's numbers, 2005",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/Byzantine + Nestle-Aland variants with Strong's numbers, 2005.graphe"
+            "path": "Ancient Greek/Bibles/Byzantine + Nestle-Aland variants with Strong's numbers, 2005.graphe",
+            "author": "Maurice A. Robinson; William G. Pierpont",
+            "publisher": "Chilton Book Publishing",
+            "summary": "This Greek New Testament module presents the Byzantine majority text tradition together with Nestle-Aland critical variants, Strong's concordance numbers, and morphological parsing tags. It is based principally on the Robinson-Pierpont Byzantine Textform of 2005, enabling direct comparison between the Byzantine/majority text and the Nestle-Aland eclectic critical text. Each Greek word is linked to its Strong's number and supplied with part-of-speech and parsing codes to support lexical and grammatical study. The resource is especially useful for textual criticism, exegesis, and students who wish to weigh readings from the two major printed Greek New Testament traditions side by side."
           },
           {
             "title": "Codex Alexandrinus, designated by A or 02",
@@ -525,7 +542,8 @@
             "title": "Critical NT text",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/Critical NT text.graphe"
+            "path": "Ancient Greek/Bibles/Critical NT text.graphe",
+            "summary": "A critical edition of the Greek New Testament produced by modern textual criticism. It reconstructs the earliest attainable form of the text from the oldest and most reliable Greek manuscripts rather than following the later Textus Receptus tradition. Such critical texts are the scholarly basis for nearly all contemporary Bible translations and academic editions. They remain indispensable for exegesis, textual criticism, and close study of the New Testament in its original language."
           },
           {
             "title": "Greek New Testament- 1881 - StudioGraphēEditions",
@@ -549,7 +567,10 @@
             "title": "Nestle 1904 Greek New Testament",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/Nestle 1904 Greek New Testament.graphe"
+            "path": "Ancient Greek/Bibles/Nestle 1904 Greek New Testament.graphe",
+            "author": "Eberhard Nestle",
+            "publisher": "Württembergische Bibelanstalt",
+            "summary": "The Nestle Greek New Testament of 1904 is a critical edition of the Greek New Testament prepared by the German scholar Eberhard Nestle. Nestle formed the text by collating the major nineteenth-century critical editions of Tischendorf, Westcott and Hort, and Weymouth (later Weiss), printing the reading supported by the majority of these witnesses and noting variants in the apparatus. The resulting text offered a balanced, widely accepted standard that became the direct ancestor of the later Nestle-Aland editions. Still valued by students and translators, the 1904 Nestle text remains a landmark of modern New Testament textual criticism and a freely usable public-domain Greek base text."
           },
           {
             "title": "New Testament Patriarchial Text",
@@ -663,7 +684,10 @@
             "title": "Textus Receptus 1624 Elzevir",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/Textus Receptus 1624 Elzevir.graphe"
+            "path": "Ancient Greek/Bibles/Textus Receptus 1624 Elzevir.graphe",
+            "author": "Bonaventure Elzevir; Abraham Elzevir",
+            "publisher": "Elzevir",
+            "summary": "The 1624 Elzevir Textus Receptus is a landmark printed edition of the Greek New Testament produced by the Elzevir family of Leiden printers. It stands in the Erasmus–Stephanus–Beza textual tradition that became the standard Greek base for many Protestant translations, including the King James Version. The edition presents the Byzantine-majority form of the New Testament text that later Elzevir printings famously labelled the ‘text received by all.’ Its compact scholarly format made the Greek NT widely available to clergy and students in the early modern period. It remains a primary reference for comparing later critical editions and for studying the textual basis of Reformation-era Bible translations."
           },
           {
             "title": "Textus Receptus 1894 Scrivener",
@@ -699,7 +723,10 @@
             "title": "Tischendorf's Greek New Testament, 8th edition, 1869–72",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/Tischendorf's Greek New Testament, 8th edition, 1869–72.graphe"
+            "path": "Ancient Greek/Bibles/Tischendorf's Greek New Testament, 8th edition, 1869–72.graphe",
+            "author": "Constantin von Tischendorf",
+            "publisher": "Giesecke & Devrient",
+            "summary": "Tischendorf's Novum Testamentum Graece, Editio Octava Critica Maior, is the landmark eighth major critical edition of the Greek New Testament, issued in two volumes between 1869 and 1872. It presents a carefully reconstructed Greek text based on extensive first-hand collation of Greek manuscripts, ancient versions, and patristic citations, with special weight given to the great uncials, including Codex Sinaiticus, which Tischendorf himself discovered. The edition is renowned for its dense critical apparatus documenting variant readings and for establishing many of the text-critical methods that shaped later critical editions. For Scripture students and textual critics it remains a foundational historical witness to nineteenth-century New Testament textual criticism and a standard reference point for comparing manuscript evidence."
           },
           {
             "title": "Tregelles’s Greek New Testament",
@@ -711,7 +738,8 @@
             "title": "combines Textus Receptus, Scrivener, Byzantine Majority, Alexandrian-C",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/combines Textus Receptus, Scrivener, Byzantine Majority, Alexandrian-C.graphe"
+            "path": "Ancient Greek/Bibles/combines Textus Receptus, Scrivener, Byzantine Majority, Alexandrian-C.graphe",
+            "summary": "This module presents a single Greek New Testament that collates readings from the Textus Receptus, Scrivener’s edition, the Byzantine Majority Text, and the Alexandrian/Critical tradition. Variant spellings and word choices from the different base texts are marked inline so readers can see where the major printed editions agree or diverge. The Greek is annotated with Strong’s numbers and morphological tags, supporting lexical lookup and grammatical analysis. It is intended as a practical comparative tool for textual criticism and exegesis rather than a new critical edition. Because its underlying printed texts are public-domain sources, the compilation is widely distributed in Bible software as a free reference resource."
           },
           {
             "title": "Πατριαρχικό Κείμενο (Έκδοση Αντωνιάδη, 1904)",
@@ -725,7 +753,10 @@
             "title": "A Reader’s Greek New Testament- Third Edition, 2015",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Commentaries/A Reader’s Greek New Testament- Third Edition, 2015 [C].graphe"
+            "path": "Ancient Greek/Commentaries/A Reader’s Greek New Testament- Third Edition, 2015 [C].graphe",
+            "author": "Richard J. Goodrich and Albert L. Lukaszewski",
+            "publisher": "Zondervan",
+            "summary": "A Reader's Greek New Testament is a pedagogical edition of the Greek New Testament designed for intermediate students of Koine Greek. It prints a continuous Greek text with bottom-of-page glosses defining every word that occurs fewer than thirty times in the New Testament, allowing readers to progress without constant lexicon look-ups. The third edition (2015) follows the Greek text underlying the NIV and supplies apparatus notes that register significant differences from the UBS Greek New Testament. Edited by Richard J. Goodrich and Albert L. Lukaszewski and issued by Zondervan, the volume remains a standard classroom and personal tool for building reading fluency and vocabulary retention."
           },
           {
             "title": "Berean Greek Bible (BGB)",
@@ -791,7 +822,9 @@
             "title": "Greek NT According to Family 35. Pickering, 2015 with notes",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Commentaries/Greek NT According to Family 35. Pickering, 2015 with notes [C].graphe"
+            "path": "Ancient Greek/Commentaries/Greek NT According to Family 35. Pickering, 2015 with notes [C].graphe",
+            "author": "Wilbur N. Pickering",
+            "summary": "This work presents the Greek New Testament text reconstructed according to Family 35 (f35), a tightly coherent group of Byzantine minuscules that Wilbur N. Pickering argues best preserves the original wording. The accompanying apparatus and footnotes collate f35 readings against the broader manuscript tradition and against standard printed editions (TR, Majority/Byzantine, and modern critical texts). Notes address orthography, common minuscule confusions, and the rationale for preferring particular forms, with percentage support and sigla for competing witnesses. Pickering’s method stresses transmissional consistency and statistical unity within f35 rather than eclectic internal criteria. The apparatus is especially useful to students of New Testament textual criticism who want a rigorously documented Byzantine-family alternative to Nestle-Aland and related editions."
           },
           {
             "title": "Papyrus 115 (P. Oxy. 4499)",
@@ -851,7 +884,10 @@
             "title": "The Greek New Testament- SBL Edition.",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Commentaries/The Greek New Testament- SBL Edition..graphe"
+            "path": "Ancient Greek/Commentaries/The Greek New Testament- SBL Edition..graphe",
+            "author": "Michael W. Holmes",
+            "publisher": "Society of Biblical Literature",
+            "summary": "The Greek New Testament: SBL Edition (SBLGNT) is a critically established Greek New Testament text edited by Michael W. Holmes for the Society of Biblical Literature. This module presents the work’s textual apparatus rather than the continuous biblical text, recording variant readings drawn from major editions such as Westcott-Hort, Tregelles, Robinson-Pierpont, Nestle-Aland/UBS, and related witnesses. Sigla and Greek lemmata allow readers to see where the SBL text diverges from or agrees with those standard editions. The apparatus is valued by students and scholars for its transparent documentation of editorial decisions and for facilitating comparison between critical and Byzantine text forms. It remains a standard open-access reference tool for New Testament textual study."
           }
         ],
         "Dictionaries": [
@@ -871,7 +907,9 @@
             "title": "Bill Mounce's New Testament Greek dictionary (morphology)",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Bill Mounce's New Testament Greek dictionary (morphology).graphe"
+            "path": "Ancient Greek/Dictionaries/Bill Mounce's New Testament Greek dictionary (morphology).graphe",
+            "author": "William D. Mounce",
+            "summary": "This module is a New Testament Greek morphological dictionary built on the classification system of William D. Mounce. It supplies parsing labels for Greek forms (part of speech, case, number, gender, tense, voice, mood, person) together with Mounce's distinctive paradigm codes such as a-1a(1) and v-1a(4). The resource helps students and exegetes identify inflectional patterns quickly while reading the Greek New Testament. It complements Mounce's widely used grammars and analytical lexica and is valued for consistent, learner-oriented morphological analysis."
           },
           {
             "title": "Dictionnaire grec-français du Nouveau Testament par Didier Fontaine (Grc-Fra)",
@@ -913,13 +951,19 @@
             "title": "Statistical Restoration (SR) Greek New Testament Morphology",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Statistical Restoration (SR) Greek New Testament Morphology.graphe"
+            "path": "Ancient Greek/Dictionaries/Statistical Restoration (SR) Greek New Testament Morphology.graphe",
+            "author": "Alan Bunning",
+            "publisher": "Center for New Testament Restoration",
+            "summary": "This module supplies full morphological parsing for the Statistical Restoration (SR) Greek New Testament, a modern critical text produced by the Center for New Testament Restoration. It tags each Greek form with part of speech, case, gender, number, tense, voice, mood, person, and related grammatical features. The SR text itself is constructed by statistical comparison of early manuscript evidence rather than by traditional eclectic weighing alone. The morphology enables lemma searches, grammatical filtering, and syntactic study alongside the SR base text. It is a practical reference for students and scholars working with a rigorously data-driven Greek New Testament."
           },
           {
             "title": "The Bunning Heuristic Prototype (BHP) Greek New Testament Mmorphology",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/The Bunning Heuristic Prototype (BHP) Greek New Testament Mmorphology.graphe"
+            "path": "Ancient Greek/Dictionaries/The Bunning Heuristic Prototype (BHP) Greek New Testament Mmorphology.graphe",
+            "author": "Alan Bunning",
+            "publisher": "Center for New Testament Restoration",
+            "summary": "The Bunning Heuristic Prototype (BHP) is a morphological analysis database for the Greek New Testament developed by Alan Bunning at the Center for New Testament Restoration. It supplies detailed grammatical parsing for Koine Greek forms, covering part of speech together with features such as case, gender, number, tense, voice, mood, person, and related categories. The prototype applies heuristic methods to tag and classify New Testament vocabulary systematically for digital use. Scripture students and scholars rely on it for precise morphological reference when studying grammar, syntax, and lexical forms in the Greek text. It forms part of broader computational resources supporting New Testament textual and linguistic research."
           },
           {
             "title": "William J. Slater, Lexicon to Pindar",
@@ -943,13 +987,17 @@
             "title": "Древнегреческий словарь к текстам Нового Завет - 17188 статей",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Древнегреческий словарь к текстам Нового Завет - 17188 статей.graphe"
+            "path": "Ancient Greek/Dictionaries/Древнегреческий словарь к текстам Нового Завет - 17188 статей.graphe",
+            "summary": "This module is a bilingual Ancient Greek–Russian dictionary devoted to the vocabulary of the New Testament, containing 17,188 lexical entries. Greek headwords and forms drawn from the NT corpus are paired with concise Russian glosses, brief definitions, and cross-references (см.) to related or normalized lemmas. It is designed for Russian-speaking students, translators, and exegetes who need a compact lexical companion while reading the Greek New Testament. The work functions as a practical glossary rather than a full historical-critical lexicon on the scale of BDAG or LSJ, emphasizing quick sense equivalents and form linkage."
           },
           {
             "title": "Древнегреческо-русский словарь Дворецкого, 1958",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Древнегреческо-русский словарь Дворецкого, 1958.graphe"
+            "path": "Ancient Greek/Dictionaries/Древнегреческо-русский словарь Дворецкого, 1958.graphe",
+            "author": "И. Х. Дворецкий",
+            "publisher": "Государственное издательство иностранных и национальных словарей",
+            "summary": "The Ancient Greek–Russian Dictionary compiled by Iosif Khanaanovich Dvoretsky is the standard comprehensive lexicon of classical and Hellenistic Greek for Russian-speaking scholars. First issued in two volumes in 1958, it covers literary, philosophical, historical, and biblical Greek with extensive citations from major authors. Entries supply morphological data, multiple senses, and phraseology, making it a primary reference for students of the Septuagint and Greek New Testament who work in Russian. Its breadth and philological detail have kept it the default desk dictionary in Russian classical and biblical studies for decades."
           },
           {
             "title": "Симфония греческих словарных форм",
@@ -963,7 +1011,8 @@
             "title": "Analytic Septuagint - Concordance",
             "type": "Lexicon",
             "extension": ".graphe",
-            "path": "Ancient Greek/Lexicons/Analytic Septuagint - Concordance.graphe"
+            "path": "Ancient Greek/Lexicons/Analytic Septuagint - Concordance.graphe",
+            "summary": "This module is a dictionary-style analytical concordance to the Greek Septuagint (LXX), the ancient Greek translation of the Hebrew Scriptures. It lists Greek lemmas together with article or gender information, total occurrence counts, and the biblical books in which each form appears. The work supports lexical and statistical study of Septuagint vocabulary, allowing readers to trace how terms are distributed across the Greek Old Testament. Such concordances remain standard reference tools for students comparing the LXX with the Hebrew text and for research in Hellenistic Jewish Greek."
           }
         ],
         "Other": [
@@ -971,13 +1020,19 @@
             "title": "Statistical Restoration (SR) Greek New Testament (Koine)",
             "type": "Module",
             "extension": ".graphe",
-            "path": "Ancient Greek/Other/Statistical Restoration (SR) Greek New Testament (Koine) [X].graphe"
+            "path": "Ancient Greek/Other/Statistical Restoration (SR) Greek New Testament (Koine) [X].graphe",
+            "author": "Alan Bunning",
+            "publisher": "Center for New Testament Restoration",
+            "summary": "The Statistical Restoration (SR) Greek New Testament is a critically reconstructed Koine Greek text of the New Testament produced by the Center for New Testament Restoration. It applies statistical and computational methods to the full body of Greek manuscript evidence in order to restore the most probable original readings. The edition is designed for transparent, data-driven textual criticism rather than traditional eclectic committee judgment alone. It is valued by students and scholars who want an openly documented, machine-assisted base text aligned with extensive manuscript collations. The work is commonly paired with CNTR’s related tools and databases for detailed variant study."
           },
           {
             "title": "Statistical Restoration (SR) Greek New Testament (Medieval)",
             "type": "Module",
             "extension": ".graphe",
-            "path": "Ancient Greek/Other/Statistical Restoration (SR) Greek New Testament (Medieval) [X].graphe"
+            "path": "Ancient Greek/Other/Statistical Restoration (SR) Greek New Testament (Medieval) [X].graphe",
+            "author": "Alan Bunning",
+            "publisher": "Center for New Testament Restoration",
+            "summary": "The Statistical Restoration (SR) Greek New Testament is a critically restored Greek text of the New Testament produced by the Center for New Testament Restoration. It applies statistical and computational methods to collated manuscript evidence in order to reconstruct a text that aims to approximate the earliest recoverable form of the Greek New Testament. The Medieval designation points to its engagement with the medieval Byzantine manuscript tradition alongside other witnesses. The work is valued by students and scholars as a transparent, data-driven alternative to traditional critical editions, supporting textual comparison, variant analysis, and original-language study."
           },
           {
             "title": "The Analytical Lexicon of the Greek New Testament - StudioOneEditions",
@@ -989,7 +1044,10 @@
             "title": "The Bunning Heuristic Prototype (BHP) Greek New Testament Lemmas",
             "type": "Module",
             "extension": ".graphe",
-            "path": "Ancient Greek/Other/The Bunning Heuristic Prototype (BHP) Greek New Testament Lemmas.graphe"
+            "path": "Ancient Greek/Other/The Bunning Heuristic Prototype (BHP) Greek New Testament Lemmas.graphe",
+            "author": "Alan Bunning",
+            "publisher": "Center for New Testament Restoration",
+            "summary": "The Bunning Heuristic Prototype (BHP) Greek New Testament Lemmas is a specialized lexical dictionary of base word forms (lemmas) for the Greek New Testament. It arises from Alan Bunning’s computational and text-critical work associated with the Center for New Testament Restoration, using heuristic methods to identify and organize Koine Greek lexical stems. As a dictionary module it maps inflected New Testament forms to their lemmas, supporting morphological analysis, concordance building, and lexical lookup. The resource is especially useful to students and scholars doing original-language exegesis, computational study of Koine Greek, and New Testament linguistic or textual research."
           },
           {
             "title": "Αρχαίες ελληνικές μορφές λέξεων - StudioOneEditions",
@@ -1063,7 +1121,9 @@
             "title": "Quiarinio pueyaso rupaa pa jiyaniijia Jesucristojiniji pueyano rupaaji",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Arabela/Bibles/Quiarinio pueyaso rupaa pa jiyaniijia Jesucristojiniji pueyano rupaaji.graphe"
+            "path": "Arabela/Bibles/Quiarinio pueyaso rupaa pa jiyaniijia Jesucristojiniji pueyano rupaaji.graphe",
+            "publisher": "Summer Institute of Linguistics",
+            "summary": "This module contains the New Testament in Arabela (also known as Chiripuno), a Zaparoan language of the Peruvian Amazon. The native-language title identifies the work as the New Testament of the Lord Jesus Christ for Arabela speakers. Produced by SIL missionary-linguists, it supplies Scripture in the mother tongue of a small and endangered speech community. The translation is a primary resource for Arabela literacy, church use, and documentation of a poorly attested language family. It remains the standard Arabela New Testament in digital Bible libraries."
           }
         ]
       }
@@ -1082,7 +1142,9 @@
             "title": "live Arabic(targamet El hayah)",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Arabic/Bibles/live Arabic(targamet El hayah).graphe"
+            "path": "Arabic/Bibles/live Arabic(targamet El hayah).graphe",
+            "publisher": "International Bible Society",
+            "summary": "Tarjamat al-Hayat (ترجمة الحياة), also widely known as Kitab al-Hayat (كتاب الحياة, The Book of Life), is a meaning-based Arabic Bible translation in the Living Bible tradition. It renders Scripture in clear, contemporary Arabic rather than the classical literary style of the Van Dyck version, aiming for natural readability and dynamic equivalence. Produced for church, personal, and outreach use across the Arabic-speaking world, it helps modern readers grasp narrative flow and theological sense without heavy dependence on archaic phrasing. The work is valued by students and congregations seeking an accessible Arabic text for study, devotion, and life application."
           },
           {
             "title": "الكتاب المقدس، الترجمة العربية المبسطة",
@@ -1094,7 +1156,10 @@
             "title": "فانديك - Smith Van Dyke",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Arabic/Bibles/فانديك - Smith Van Dyke.graphe"
+            "path": "Arabic/Bibles/فانديك - Smith Van Dyke.graphe",
+            "author": "Eli Smith; Cornelius Van Allen Van Dyck",
+            "publisher": "American Mission Press (Beirut)",
+            "summary": "The Smith-Van Dyck Bible is the classic Protestant translation of the full Bible into Arabic, completed in Beirut in 1865. Begun by Eli Smith and finished after his death by Cornelius Van Dyck, it was based primarily on the Hebrew Masoretic Text and the Greek Textus Receptus, with careful attention to classical Arabic style. For more than a century it has been the standard Arabic Bible used by Arabic-speaking evangelical and Protestant churches. Its dignified literary register and wide distribution make it a foundational text for Arabic Scripture study, preaching, and comparative translation work."
           },
           {
             "title": "كَلِمَةُ يَهْوَهْ إِيلْوهِيم إلَهُ آبْرَاهَام وَإِسْحاق وَيَعْقُوب.",
@@ -1108,7 +1173,9 @@
             "title": "التفسير التطبيقي",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Arabic/Commentaries/التفسير التطبيقي.graphe"
+            "path": "Arabic/Commentaries/التفسير التطبيقي.graphe",
+            "publisher": "Tyndale House Publishers",
+            "summary": "The Life Application Study Bible commentary (Arabic edition), known as التفسير التطبيقي, provides extensive explanatory and applicational notes on the biblical text. It addresses historical, theological, and contemporary questions—such as modern scientific challenges to the creation account—while emphasizing practical Christian living. Notes are written in a clear, pastoral style intended to help readers understand Scripture and apply it to daily life. The work is widely used among Arabic-speaking students and churches as a bridge between exposition and personal discipleship."
           },
           {
             "title": "القمص أنطونيوس فكري",
@@ -1140,13 +1207,18 @@
             "title": "قاموس الكتاب المقدس",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Arabic/Dictionaries/قاموس الكتاب المقدس.graphe"
+            "path": "Arabic/Dictionaries/قاموس الكتاب المقدس.graphe",
+            "author": "بطرس عبد الملك، جون ألكسندر طمسن، إبراهيم مطر",
+            "publisher": "دار الثقافة",
+            "summary": "The Dictionary of the Bible (Qamus al-Kitab al-Muqaddas) is the standard modern Arabic Bible dictionary used throughout the Arab Christian world. Compiled by an evangelical scholarly committee led by Butrus Abd al-Malik, John Alexander Thompson, and Ibrahim Matar, it supplies concise articles on biblical persons, places, flora and fauna, customs, theology, and material culture. Entries rest on historical, geographical, and linguistic research and are written for pastors, seminary students, and general readers of Scripture. It remains the foundational one-volume reference for Arabic-language Bible study."
           },
           {
             "title": "معجم اللاهوت الكتابي",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Arabic/Dictionaries/معجم اللاهوت الكتابي.graphe"
+            "path": "Arabic/Dictionaries/معجم اللاهوت الكتابي.graphe",
+            "author": "Xavier Léon-Dufour",
+            "summary": "This is the Arabic edition of the Vocabulaire de théologie biblique, the landmark dictionary of biblical theology edited by the Jesuit exegete Xavier Léon-Dufour. It treats major biblical themes and terms in synthetic articles that trace each concept across the Old and New Testaments rather than offering mere lexical definitions. The work is valued by Scripture students for its canonical and theological approach, bridging critical exegesis and dogmatic reflection. French entry headwords in the module reflect the original French organization of the dictionary."
           }
         ]
       }
@@ -1198,13 +1270,15 @@
             "title": "The Syriac Peshitta (with vowels)",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Aramaic/Bibles/The Syriac Peshitta (with vowels).graphe"
+            "path": "Aramaic/Bibles/The Syriac Peshitta (with vowels).graphe",
+            "summary": "The Peshitta is the authoritative Syriac version of the Bible used by Syriac Christian churches from late antiquity onward. Its Old Testament was translated primarily from the Hebrew, and its New Testament from the Greek, yielding a coherent Aramaic witness to the scriptural text. This module supplies the fully vocalized (pointed) form of the Peshitta, with vowel signs that guide pronunciation and facilitate accurate reading of Classical Syriac. Scholars value the Peshitta for textual criticism, comparative Semitics, and the study of early Christian interpretation in the Syriac tradition. It remains the liturgical and canonical Bible for the Syriac Orthodox Church, the Assyrian Church of the East, the Maronite Church, and related communities."
           },
           {
             "title": "Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Central Neo-Aramaic) New Testament, with integrated Syriac dictionary",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Aramaic/Bibles/Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Western Neo-Aramaic) New Testament, with int.graphe"
+            "path": "Aramaic/Bibles/Turoyo Surayt ܛܽܘܪܳܝܳܐ ܣܽܪܰܝܬ (Western Neo-Aramaic) New Testament, with int.graphe",
+            "summary": "This module presents the New Testament in Turoyo (Surayt), a Neo-Aramaic language of the Syriac Orthodox communities historically rooted in the Tur Abdin region. The text is written in Syriac script and reflects a living Western Neo-Aramaic vernacular rather than classical Syriac. An integrated dictionary of indexed Syriac words supports lexical comparison with earlier Aramaic and Peshitta traditions. The translation serves both heritage speakers in the diaspora and scholars of modern Aramaic dialects. It supplies accessible Scripture in a threatened minority language while preserving links to the broader Syriac Christian textual heritage."
           },
           {
             "title": "ܕܝܬܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ܘܡܙܡܘܪ̈ܐ ܒܠܫܢܐ ܐܬܘܪܝܐ",
@@ -1216,7 +1290,8 @@
             "title": "ܟܬ݂ܳܘܳܐ ܩܰܕܺܝܫܳܐ ܘܰܥܕܳܐ ܚܰܕ̄ܬ݂ܳܐ ܕܡܳܪܰܢ ܝܶܫܽܘܥ ܡܫܺܝܚܳܐ ܡܰܦܰܩܬܳܐ ܒܰܪ ܫܰܒܳܐ",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Aramaic/Bibles/ܟܬ݂ܳܘܳܐ ܩܰܕܺܝܫܳܐ ܘܰܥܕܳܐ ܚܰܕ̄ܬ݂ܳܐ ܕܡܳܪܰܢ ܝܶܫܽܘܥ ܡܫܺܝܚܳܐ ܡܰܦܰܩܬܳܐ ܒܰܪ ܫܰܒܳܐ.graphe"
+            "path": "Aramaic/Bibles/ܟܬ݂ܳܘܳܐ ܩܰܕܺܝܫܳܐ ܘܰܥܕܳܐ ܚܰܕ̄ܬ݂ܳܐ ܕܡܳܪܰܢ ܝܶܫܽܘܥ ܡܫܺܝܚܳܐ ܡܰܦܰܩܬܳܐ ܒܰܪ ܫܰܒܳܐ.graphe",
+            "summary": "This module contains the New Testament in Western Neo-Aramaic, the modern Aramaic dialect historically spoken in the Syrian villages of Maaloula, Baxʿa, and Jubbʿadin. Designated the Bar Shabba translation (ܡܰܦܰܩܬܳܐ ܒܰܪ ܫܰܒܳܐ), it renders the Christian scriptures in a living descendant of Palestinian Aramaic. The text is presented together with principal readings drawn from the classical Syriac Peshitta and Harklean versions and includes an integrated dictionary of indexed Syriac words. It is of particular value to students of Neo-Aramaic dialects, comparative Semitics, and the history of Bible translation among Levantine Christian communities."
           }
         ],
         "Commentaries": [
@@ -1238,7 +1313,10 @@
             "title": "Aramaic-English Dictionary",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Aramaic/Dictionaries/Aramaic-English Dictionary.graphe"
+            "path": "Aramaic/Dictionaries/Aramaic-English Dictionary.graphe",
+            "author": "George Anton Kiraz",
+            "publisher": "Beth Mardutho: The Syriac Institute",
+            "summary": "The SEDRA (Syriac Electronic Data Research Archive) Aramaic-English Dictionary is a comprehensive lexical database of Classical Syriac (Aramaic) compiled by George Anton Kiraz, originally developed in conjunction with his concordance to the Syriac New Testament Peshitta. Each entry provides the unvocalized and vocalized Syriac forms, root, lexeme, morphological analysis (part of speech, gender, number, state), English definitions, and cross-references to Strong's Greek numbers where applicable. The database reflects the SEDRA3 release and is a foundational resource for scholars working with the Peshitta and other Classical Syriac texts. It is widely used in Bible software packages as a dictionary companion to Syriac New Testament modules."
           }
         ],
         "Lexicons": [
@@ -1246,7 +1324,10 @@
             "title": "Aramaic-English Peshitta NT Lexicon",
             "type": "Lexicon",
             "extension": ".graphe",
-            "path": "Aramaic/Lexicons/Aramaic-English Peshitta NT Lexicon.graphe"
+            "path": "Aramaic/Lexicons/Aramaic-English Peshitta NT Lexicon.graphe",
+            "author": "George A. Kiraz",
+            "publisher": "Beth Mardutho: The Syriac Institute / Gorgias Press",
+            "summary": "The Aramaic-English Peshitta NT Lexicon is based on the SEDRA (Syriac Electronic Data Retrieval Archive) database compiled by George A. Kiraz, providing a comprehensive lexical and morphological analysis of every word in the Peshitta New Testament. Each entry supplies the unvocalized and vocalized Syriac forms, root, lexeme, part of speech, gender, number, state, and cross-references to Strong's Greek numbers, linking the Aramaic text to its Greek equivalents. The database represents decades of scholarly work and is the standard computational resource for Peshitta morphology and lexicography. It is an indispensable tool for students and scholars working in Syriac studies, New Testament textual criticism, and Semitic linguistics. The lexicon is maintained and distributed through Beth Mardutho: The Syriac Institute."
           }
         ],
         "Other": [
@@ -1279,7 +1360,8 @@
             "title": "ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ԱՐԵՒԵԼԱՀԱՅԵՐԵՆ ՆՈՐ ԹԱՐԳՄԱՆՈՒԹԻՒՆ, Eastern Armenian Bibl",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Armenian/Bibles/ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ԱՐԵՒԵԼԱՀԱՅԵՐԵՆ ՆՈՐ ԹԱՐԳՄԱՆՈՒԹԻՒՆ, Eastern Armenian Bibl.graphe"
+            "path": "Armenian/Bibles/ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ԱՐԵՒԵԼԱՀԱՅԵՐԵՆ ՆՈՐ ԹԱՐԳՄԱՆՈՒԹԻՒՆ, Eastern Armenian Bibl.graphe",
+            "summary": "The Eastern Armenian New Translation (Արեւելահայերեն Նոր Թարգմանութիւն) is a modern scholarly rendering of the entire Christian Bible into Eastern Armenian (Արեւելահայերեն), published in 1994 by the Armenian Bible Society. It was produced to bring the Scriptures into contemporary Eastern Armenian as spoken in Armenia and the former Soviet republics, replacing older classical or Western Armenian versions for this readership. The translation follows modern textual-critical principles and aims for both accuracy to the original Hebrew and Greek texts and accessibility to modern Armenian speakers. It represents a significant milestone in Armenian biblical scholarship and Christian publishing in the post-Soviet era. The work is widely used in Armenian Apostolic, Evangelical, and Protestant congregations in Armenia and the diaspora communities that use Eastern Armenian."
           },
           {
             "title": "ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ՄԱՏԵԱՆ ՀԻՆ ԵՒ ՆՈՐ ԿՏԱԿԱՐԱՆԱՑ, հ. Յովհաննու Զօհրապեան վա",
@@ -1291,7 +1373,8 @@
             "title": "Աստուածաշունչ Արեւմտահայերէն, Western Armenian Bible, 1994",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Armenian/Bibles/Աստուածաշունչ Արեւմտահայերէն, Western Armenian Bible, 1994.graphe"
+            "path": "Armenian/Bibles/Աստուածաշունչ Արեւմտահայերէն, Western Armenian Bible, 1994.graphe",
+            "summary": "The Western Armenian Bible (Արեւմտահայերէն Աստուածաշունչ) is a translation of the Holy Scriptures into Western Armenian, the dialect spoken primarily by Armenian diaspora communities originating from Anatolia and the broader Ottoman Empire. The 1994 edition was produced under the auspices of the Bible Society and represents a revision of earlier Western Armenian translations, employing the traditional Armenian script and orthography characteristic of the diaspora literary standard. Western Armenian differs phonologically and morphologically from Eastern Armenian (spoken in the Republic of Armenia), making this translation essential for diaspora congregations in Lebanon, Syria, Europe, and the Americas. The text sample confirms the characteristic Western Armenian verb forms and vocabulary, such as 'կը շարժէր' and 'ըսաւ', which are diagnostic of the Western dialect. This Bible is widely used in Armenian Apostolic, Catholic, and Evangelical communities of the diaspora."
           },
           {
             "title": "Արարատ Աստվածաշունչ Արևելահայերեն",
@@ -1321,7 +1404,8 @@
             "title": "Հայերեն (արեւմտահայերեն) Նոր Կտակարան, Armenian (Western) NT, 1953",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Armenian/Bibles/Հայերեն (արեւմտահայերեն) Նոր Կտակարան, Armenian (Western) NT, 1953.graphe"
+            "path": "Armenian/Bibles/Հայերեն (արեւմտահայերեն) Նոր Կտակարան, Armenian (Western) NT, 1953.graphe",
+            "summary": "This module contains the Western Armenian New Testament, a translation into the Western dialect of the Armenian language (արեւմտահայերեն), published in 1953. Western Armenian, spoken primarily by diaspora communities descended from Armenians of Anatolia and the former Ottoman Empire, is distinct from Eastern Armenian used in the Republic of Armenia. The 1953 edition represents a standard modern Western Armenian rendering of the New Testament, produced for use by Armenian-speaking Christian communities worldwide. It is a valuable resource for diaspora Armenians and scholars studying Armenian Biblical translation history. This translation follows classical Armenian ecclesiastical traditions while making the text accessible to modern Western Armenian readers."
           },
           {
             "title": "Նոր Էջմիածին Աստվածաշունչ",
@@ -1341,7 +1425,8 @@
             "title": "Արարատյան Թարգմանություն մասնիկներով",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Armenian/Commentaries/Արարատյան Թարգմանություն մասնիկներով [C].graphe"
+            "path": "Armenian/Commentaries/Արարատյան Թարգմանություն մասնիկներով [C].graphe",
+            "summary": "The Araratian Translation (Արարատյան Թարգմանություն) is an Armenian Bible translation, and this module specifically contains the footnotes and cross-reference particles accompanying that translation. The footnotes provide scriptural cross-references to parallel passages across both Old and New Testaments, as evidenced by the sample text listing books such as Isaiah, Psalms, Jeremiah, Romans, and Revelation. This commentary-type module serves as a reference aid for readers of the Araratian Armenian Bible text, linking verses to their broader scriptural context. It is intended for Armenian-speaking students of Scripture who wish to trace thematic and textual connections throughout the biblical canon."
           },
           {
             "title": "Գրաբար Աստվածաշունչ (1895)",
@@ -1428,7 +1513,9 @@
             "title": "अवधी, Awadhi New Testament-FL-Easy to Read, 2005",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Awadhi/Bibles/अवधी, Awadhi New Testament-FL-Easy to Read, 2005.graphe"
+            "path": "Awadhi/Bibles/अवधी, Awadhi New Testament-FL-Easy to Read, 2005.graphe",
+            "publisher": "World Bible Translation Center",
+            "summary": "The Awadhi Easy to Read Version is a New Testament translation rendered in Awadhi, an Indo-Aryan language spoken primarily in the Awadh region of Uttar Pradesh and Nepal. It was produced under the Easy to Read Version (ERV) philosophy, which prioritizes clarity and accessibility for readers with limited literacy or those encountering the Bible for the first time. The translation uses natural Awadhi vocabulary and syntax rather than formal or archaic register, making it suitable for evangelism and basic discipleship. It was published in 2005 as part of the World Bible Translation Center's broader effort to provide mother-tongue scriptures across South Asian language communities. The text sample, beginning with the genealogy of Jesus in Matthew 1, demonstrates the use of colloquial Awadhi terms such as 'बेटवा' (son) and 'महतारी' (mother), confirming the vernacular character of the translation."
           }
         ]
       }
@@ -1462,7 +1549,8 @@
             "title": "مقدَس کتاب آذربايجان ديلی, Daily Bible Azerbaijan",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Azerbaijani/Bibles/مقدَس کتاب آذربايجان ديلی, Daily Bible Azerbaijan.graphe"
+            "path": "Azerbaijani/Bibles/مقدَس کتاب آذربايجان ديلی, Daily Bible Azerbaijan.graphe",
+            "summary": "The Azerbaijani Bible (Müqəddəs Kitab) is a translation of the Holy Scriptures into the Azerbaijani language, used by Christian communities in Azerbaijan and among Azerbaijani-speaking populations. This module presents the text in the modern Latin-script orthography standard in the Republic of Azerbaijan. The 'Daily Bible' edition is formatted to support daily Bible reading plans, making Scripture accessible for personal devotion. It represents an important missionary and translation effort to provide God's Word to Turkic-speaking peoples of the South Caucasus region."
           },
           {
             "title": "مقدَس کتاب آذربایجان دیلی (Azerbaijani Language) - St",
@@ -1502,13 +1590,15 @@
             "title": "Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "BATS'I K'OP/Bibles/Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes.graphe"
+            "path": "BATS'I K'OP/Bibles/Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes.graphe",
+            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the highlands of Chiapas, Mexico. The translation is titled 'Achʼ Testamento: Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jesucristoe,' meaning 'New Testament: The word of our Savior our Lord Jesus Christ.' It represents a significant effort to provide Scripture in an indigenous language of southern Mexico, enabling Tzotzil-speaking communities to access the biblical text in their mother tongue. The work is part of broader Bible translation initiatives supported by Bible societies serving indigenous languages of Latin America. It holds considerable value for communities where Tzotzil is the primary language of worship and daily life."
           },
           {
             "title": "Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "BATS'I K'OP/Bibles/Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane.graphe"
+            "path": "BATS'I K'OP/Bibles/Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane.graphe",
+            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the Chiapas highlands of Mexico. The title translates roughly as 'The New Testament: the Word of Jesus Christ our Savior.' The translation was produced through the collaborative work of SIL International linguists and indigenous mother-tongue translators, following standard principles of meaning-based translation. It represents a landmark achievement in making Scripture accessible to Tzotzil-speaking communities who have historically had limited access to Christian texts in their native language. The translation is valuable to scholars of Mayan linguistics as well as to Bible translators working with indigenous Mesoamerican language communities."
           },
           {
             "title": "Sc'op riox- ja' li' yaloj ti chac' jcuxlejaltic ta sbatel osli ti cajv",
@@ -1548,7 +1638,8 @@
             "title": "Buuk Do Kinorohingan",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "BOROS DUSUN/Bibles/Buuk Do Kinorohingan.graphe"
+            "path": "BOROS DUSUN/Bibles/Buuk Do Kinorohingan.graphe",
+            "summary": "The Buuk Do Kinorohingan is the Holy Bible translated into Boros Dusun (Kadazan-Dusun), the language of the indigenous Kadazan-Dusun people of Sabah, Malaysian Borneo. It renders the full Christian scriptures into one of Sabah's principal native languages, making the Bible accessible to a significant indigenous community of East Malaysia. The translation was undertaken under the auspices of the Bible Society of Malaysia (Lembaga Alkitab Malaysia), following the society's broader mission to provide Scripture in the mother tongues of Malaysia's diverse ethnic groups. The Kadazan-Dusun language, spoken by hundreds of thousands of people, has a rich oral and literary tradition, and this Bible represents a major milestone in the community's Christian heritage. It is an important resource for Kadazan-Dusun congregations, churches, and Bible study groups throughout Sabah."
           }
         ]
       }
@@ -1705,7 +1796,10 @@
             "title": "Navarro-Labourdin Basque NT",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Basque/Bibles/Navarro-Labourdin Basque NT.graphe"
+            "path": "Basque/Bibles/Navarro-Labourdin Basque NT.graphe",
+            "author": "Joanes Leizarraga",
+            "publisher": "Pierre Hautin",
+            "summary": "This module contains the 1571 Basque New Testament translated by Joanes Leizarraga (Joannes Leiçarraga), the first New Testament ever printed in the Basque language. Commissioned by the Protestant queen Jeanne d'Albret of Navarre, it was printed in La Rochelle and represents a landmark in both Basque literary history and Reformation-era biblical translation. The translation employs the Navarro-Labourdin (Navarrese-Lapurdian) dialect of Basque, using a distinctive 16th-century orthography that includes cedilla forms and archaic verb constructions. For over three centuries it remained the only complete printed Basque New Testament and is of immense value to scholars of Basque linguistics, Reformation history, and Bible translation history."
           }
         ],
         "Commentaries": [
@@ -1780,19 +1874,23 @@
             "title": "Новы Закон Спадара а Спаса нашага Ісуса Хрыста, 1959",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Belarusian/Bibles/Новы Закон Спадара а Спаса нашага Ісуса Хрыста, 1959.graphe"
+            "path": "Belarusian/Bibles/Новы Закон Спадара а Спаса нашага Ісуса Хрыста, 1959.graphe",
+            "summary": "The 'Новы Закон Спадара а Спаса нашага Ісуса Хрыста' (New Testament of Our Lord and Saviour Jesus Christ) is a Belarusian translation of the New Testament published in 1959. It represents one of the significant twentieth-century translations of Christian Scripture into the Belarusian language, intended to make the New Testament accessible to Belarusian-speaking readers. The translation follows a traditional formal equivalence approach, rendering the Greek source text into classical literary Belarusian. It holds historical importance as a witness to Belarusian religious and linguistic heritage during the Soviet era. The text is of scholarly and devotional value to students of Belarusian linguistics, church history, and biblical studies."
           },
           {
             "title": "Новы Запавет Госпада нашага Ісуса Хрыста, 1931",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Belarusian/Bibles/Новы Запавет Госпада нашага Ісуса Хрыста, 1931.graphe"
+            "path": "Belarusian/Bibles/Новы Запавет Госпада нашага Ісуса Хрыста, 1931.graphe",
+            "summary": "This is the 1931 Belarusian New Testament, published under the title 'Новы Запавет Госпада нашага Ісуса Хрыста' (New Testament of Our Lord Jesus Christ). It represents one of the early complete Belarusian-language editions of the New Testament, produced during a period of significant activity in Belarusian Bible translation in the early twentieth century. The translation was issued under the auspices of the British and Foreign Bible Society and rendered the New Testament into classical literary Belarusian of the interwar period. It remains a historically important witness to the development of the Belarusian literary language and its use in sacred scripture. The text sample confirms standard Belarusian orthography and vocabulary consistent with the 1930s literary norm."
           },
           {
             "title": "Новы Запавет, Чарняўскі, 1999",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Belarusian/Bibles/Новы Запавет, Чарняўскі, 1999.graphe"
+            "path": "Belarusian/Bibles/Новы Запавет, Чарняўскі, 1999.graphe",
+            "author": "Vasil Charnyawski",
+            "summary": "This is the Belarusian New Testament translated by Vasil Charnyawski (Чарняўскі), published in 1999. It represents a modern scholarly translation of the New Testament into the Belarusian language, aiming to render the Greek source text in contemporary literary Belarusian. The translation is notable for its use of native Belarusian vocabulary and phonological rendering of proper names, as seen in the sample text where names such as Абрагам, Ізаак, and Якуб appear in Belarusian orthographic form. It serves as an important resource for Belarusian-speaking Christians and scholars of Slavic biblical translations."
           },
           {
             "title": "Новы Запавет. Пераклад Біблейскай камісіі Беларускай Праваслаўнай Царк",
@@ -1816,7 +1914,9 @@
             "title": "Чатыры Эванэліі і Апостальскія Дзеі, Гадлеўскі, 1939",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Belarusian/Bibles/Чатыры Эванэліі і Апостальскія Дзеі, Гадлеўскі, 1939.graphe"
+            "path": "Belarusian/Bibles/Чатыры Эванэліі і Апостальскія Дзеі, Гадлеўскі, 1939.graphe",
+            "author": "Vincenty Hadleuski",
+            "summary": "This is a Belarusian Catholic translation of the Four Gospels and the Acts of the Apostles, prepared by the Roman Catholic priest Vincenty Hadleuski (Вінцэнты Гадлеўскі) and published in 1939. It represents one of the earliest and most significant translations of New Testament books into modern literary Belarusian, produced under the auspices of the Catholic Belarusian cultural movement of the interwar period. The translation employs classical Belarusian orthography of the pre-reform era and reflects a Catholic liturgical and scholarly approach to rendering the Greek text. It covers the four canonical Gospels (Matthew, Mark, Luke, and John) together with the Acts of the Apostles. The work remains an important historical and linguistic monument of Belarusian Christian literature."
           }
         ],
         "Dictionaries": [
@@ -1824,25 +1924,29 @@
             "title": "Беларуска-Украінскі слоўнік",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Belarusian/Dictionaries/Беларуска-Украінскі слоўнік.graphe"
+            "path": "Belarusian/Dictionaries/Беларуска-Украінскі слоўнік.graphe",
+            "summary": "The Belarusian–Ukrainian Dictionary (Беларуска-Украінскі слоўнік) is a bilingual lexicographic reference work providing word-for-word correspondences between the Belarusian and Ukrainian languages, two closely related East Slavic languages. Each entry lists a Belarusian headword followed by one or more Ukrainian equivalents, covering a broad vocabulary range including common words, verbs, and abstract nouns. Such a dictionary is valuable for translators, linguists, and scholars working with Slavic-language biblical or theological texts, enabling precise cross-referencing between Belarusian and Ukrainian Bible translations and commentaries. The text sample confirms the structure: Belarusian source words (e.g. АБАВЯЗАК, НАДРУКАВАЦЬ, НАДТА) are mapped to multiple Ukrainian renderings (e.g. ОБОВ'ЯЗОК, НАДРУКУВАТИ, ЗАНАДТО). This module serves as a practical tool for anyone needing to navigate between these two cognate literary and liturgical languages."
           },
           {
             "title": "Беларуска-рускі слоўнік",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Belarusian/Dictionaries/Беларуска-рускі слоўнік.graphe"
+            "path": "Belarusian/Dictionaries/Беларуска-рускі слоўнік.graphe",
+            "summary": "The Belarusian-Russian Dictionary (Беларуска-рускі слоўнік) is a bilingual lexicographic reference work providing equivalents and definitions for Belarusian vocabulary rendered into Russian. It serves as a practical tool for translating between the two closely related East Slavic languages, enabling readers to understand Belarusian texts through Russian glosses. The dictionary covers a broad range of everyday and literary vocabulary, making it useful for students, translators, and scholars working with Belarusian-language biblical or theological materials. In a Bible software context it allows users encountering Belarusian Scripture translations or religious texts to look up unfamiliar Belarusian words and find their Russian equivalents. The text sample confirms the structure: Belarusian headwords (e.g. 'А', 'АБ') followed by Russian translation equivalents."
           },
           {
             "title": "Білорусько-український словник",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Belarusian/Dictionaries/Білорусько-український словник.graphe"
+            "path": "Belarusian/Dictionaries/Білорусько-український словник.graphe",
+            "summary": "The Belarusian–Ukrainian Dictionary (Білорусько-український словник) is a bilingual lexicographic reference work providing equivalents between the Belarusian and Ukrainian languages, two closely related East Slavic languages. The dictionary assists readers and translators in navigating vocabulary, semantic nuances, and idiomatic usage across both languages. Its 2014 edition reflects modern standardised orthography and lexical norms of both languages. For Scripture students and theologians working in Eastern European linguistic contexts, such a resource aids in comparing biblical translations and theological terminology across these two sister languages."
           },
           {
             "title": "Руска-беларускі слоўнік",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Belarusian/Dictionaries/Руска-беларускі слоўнік.graphe"
+            "path": "Belarusian/Dictionaries/Руска-беларускі слоўнік.graphe",
+            "summary": "The Ruska-Belarusian Dictionary (Руска-беларускі слоўнік) is a bilingual lexicographic reference work providing systematic Russian-to-Belarusian word equivalents and translations. It serves as a practical tool for translators, language learners, and scholars working between Russian and Belarusian, two closely related East Slavic languages. The dictionary covers a broad vocabulary range including abstract nouns, verbs, and common terms, offering multiple Belarusian equivalents for many Russian headwords to reflect lexical nuance. As a reference resource in Bible software, it aids readers engaging with Belarusian-language Scripture and theological texts by clarifying terminology drawn from Russian sources. Such dictionaries are foundational for Belarusian linguistic and biblical scholarship, supporting the ongoing standardisation and promotion of the Belarusian literary language."
           }
         ]
       }
@@ -1876,7 +1980,8 @@
             "title": "Ka Lamana'a Mono'i Lu Mu Tifi'ehina Ka Yabe",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Benabena/Bibles/Ka Lamana'a Mono'i Lu Mu Tifi'ehina Ka Yabe.graphe"
+            "path": "Benabena/Bibles/Ka Lamana'a Mono'i Lu Mu Tifi'ehina Ka Yabe.graphe",
+            "summary": "Ka Lamana'a Mono'i Lu Mu Tifi'ehina Ka Yabe is a translation of the Christian Scriptures (New Testament) into Benabena, a Papuan language of the Eastern Highlands Province of Papua New Guinea. The translation was produced under the auspices of SIL International (formerly the Summer Institute of Linguistics) in partnership with Wycliffe Bible Translators, following SIL's standard methodology of working with mother-tongue speakers to produce accurate and natural vernacular Scripture. Benabena (ISO 639-3: bef) is spoken by tens of thousands of people in the highlands of Papua New Guinea. This module makes the translated text accessible to users of Bible software, supporting both personal study and literacy work among Benabena-speaking communities."
           }
         ]
       }
@@ -2043,7 +2148,10 @@
             "title": "Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; KJV versification) + Delitzsch's Hebrew New Testament with Vowels and Strong's Number (DHNT'85+)",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Bibles/Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; K.graphe"
+            "path": "Biblical Hebrew/Bibles/Biblia Hebraica Stuttgartensia (Strong's numbers + morphology codes; K.graphe",
+            "author": "Karl Elliger and Wilhelm Rudolph",
+            "publisher": "Deutsche Bibelgesellschaft",
+            "summary": "Biblia Hebraica Stuttgartensia (BHS) is the standard critical edition of the Hebrew and Aramaic Old Testament, based on the Leningrad Codex (Codex Leningradensis, 1008/09 AD), the oldest complete manuscript of the Hebrew Bible. This module augments the BHS text with Strong's reference numbers and morphological parsing codes keyed to KJV versification, enabling lexical and grammatical study of the Hebrew Old Testament in Bible software. It is further combined with Franz Delitzsch's Hebrew New Testament (DHNT, 1885 edition) with vowel pointing and Strong's numbers, providing a complete tagged Hebrew Bible corpus spanning both Testaments. The result is an indispensable resource for students of biblical Hebrew wishing to perform word studies, grammatical analysis, and cross-referencing with Strong's concordance tools."
           },
           {
             "title": "Delitzsch's Hebrew New Testament 1877, 1998 (consonants)",
@@ -2079,13 +2187,16 @@
             "title": "Hebrew Study Bible, The text is the Westminster Leningrad Codex",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Bibles/Hebrew Study Bible, The text is the Westminster Leningrad Codex.graphe"
+            "path": "Biblical Hebrew/Bibles/Hebrew Study Bible, The text is the Westminster Leningrad Codex.graphe",
+            "publisher": "J. Alan Groves Center for Advanced Biblical Research",
+            "summary": "The Westminster Leningrad Codex (WLC) is a digitally encoded transcription of the Leningrad Codex (Codex Leningradensis), the oldest complete manuscript of the Hebrew Bible, dated 1008/1009 CE. It includes full Masoretic pointing, cantillation marks (te'amim), and ketiv/qere notations, making it the standard critical text for academic and liturgical study of the Hebrew Scriptures. The digital edition was produced under the auspices of the Westminster Hebrew Institute (now the J. Alan Groves Center for Advanced Biblical Research) and has become the base text for numerous scholarly Bible software products and critical editions. It is widely used in seminaries, universities, and research contexts as the authoritative electronic representation of the Tiberian Masoretic tradition. The text is freely available for non-commercial use and serves as the foundation for morphologically tagged Hebrew Bible databases."
           },
           {
             "title": "Hebrew Study Bible, The text is the Westminster Leningrad Codex with v",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Bibles/Hebrew Study Bible, The text is the Westminster Leningrad Codex with v.graphe"
+            "path": "Biblical Hebrew/Bibles/Hebrew Study Bible, The text is the Westminster Leningrad Codex with v.graphe",
+            "summary": "The Hebrew Study Bible presents the Westminster Leningrad Codex (WLC), the authoritative pointed Hebrew text of the Old Testament complete with vowel pointings and cantillation (trope) marks, keyed to Strong's concordance numbers for every word. Each Hebrew word is accompanied by an interlinear English gloss and a transliteration into Latin characters, making the text accessible to students who are learning Biblical Hebrew as well as to experienced scholars. The Westminster Leningrad Codex itself is based on the Leningrad Codex (Codex Leningradensis, 1008/1009 CE), the oldest complete manuscript of the Hebrew Bible and the standard text underlying most modern critical editions. This module combines lexical, phonetic, and translational aids in a single layer, allowing readers to study the Hebrew scriptures with grammatical and vocabulary support simultaneously. It is widely used in Bible software platforms as a foundational Hebrew study resource for seminarians, pastors, and lay students alike."
           },
           {
             "title": "Modern Hebrew Bible, compilation from Westmister (OT) and Salkinson-Gi",
@@ -2109,7 +2220,8 @@
             "title": "Targum Onkelos",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Bibles/Targum Onkelos.graphe"
+            "path": "Biblical Hebrew/Bibles/Targum Onkelos.graphe",
+            "summary": "Targum Onkelos is the authoritative Aramaic translation of the Torah (the Five Books of Moses), traditionally attributed to the proselyte Onkelos and believed to have been composed or redacted in Babylonia during the early centuries of the Common Era. It holds a uniquely authoritative status in Jewish tradition, being cited alongside the Hebrew text in synagogue readings and endorsed by the Talmud as the definitive Aramaic rendering of the Pentateuch. The translation is characterised by its close adherence to the Hebrew source text, its avoidance of anthropomorphic descriptions of God (using circumlocutions such as 'the Word of the LORD'), and its preservation of early rabbinic interpretive traditions. Onkelos is an indispensable resource for scholars studying the history of biblical interpretation, Aramaic linguistics, and the development of Jewish exegesis. It remains a primary text in Jewish yeshiva study and in academic Semitic philology."
           },
           {
             "title": "Westminster Leningrad Codex (consonants with Strong's numbers)",
@@ -2169,7 +2281,9 @@
             "title": "כֶּתֶר אֲרָם צוֹבָא - Tanah Aleppo Codex",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Bibles/כֶּתֶר אֲרָם צוֹבָא - Tanah Aleppo Codex.graphe"
+            "path": "Biblical Hebrew/Bibles/כֶּתֶר אֲרָם צוֹבָא - Tanah Aleppo Codex.graphe",
+            "publisher": "Ben-Zvi Institute",
+            "summary": "The Aleppo Codex (כֶּתֶר אֲרָם צוֹבָא, Keter Aram Tzova) is the oldest and most authoritative manuscript of the complete Hebrew Bible, written in the 10th century CE in Tiberias and vocalized and annotated with Masoretic notes by Aaron ben Moses ben Asher. It served as the base text for Maimonides' ruling on the correct form of the Torah scroll and was long considered the most reliable witness to the biblical text. A significant portion of the manuscript was lost or damaged following the 1947 Aleppo pogrom, but the surviving sections are preserved in Israel and have been digitized and published by the Ben-Zvi Institute in Jerusalem. The codex is the primary textual basis for the Hebrew University Bible Project and represents the pinnacle of the Tiberian Masoretic tradition. It is an indispensable resource for scholars of the Hebrew Bible, textual criticism, and the history of the biblical text."
           },
           {
             "title": "תנַ\"ךְ Hebrew Old Testament Interlinear with Strong's Numbers",
@@ -2203,7 +2317,10 @@
             "title": "Hebrew and Chaldee Lexicon by Friedrich Wilhelm Gesenius (1846)",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Biblical Hebrew/Dictionaries/Hebrew and Chaldee Lexicon by Friedrich Wilhelm Gesenius (1846).graphe"
+            "path": "Biblical Hebrew/Dictionaries/Hebrew and Chaldee Lexicon by Friedrich Wilhelm Gesenius (1846).graphe",
+            "author": "Wilhelm Gesenius",
+            "publisher": "Samuel Bagster and Sons",
+            "summary": "Gesenius's Hebrew and Chaldee Lexicon to the Old Testament Scriptures is one of the most influential Hebrew lexicons ever produced, originally compiled by the German orientalist Wilhelm Gesenius and translated into English by Samuel Prideaux Tregelles. The 1846 edition represents an early English rendering of Gesenius's seminal Hebräisches und chaldäisches Handwörterbuch, providing detailed etymological, grammatical, and semantic analyses of every Hebrew and Aramaic word found in the Old Testament. The lexicon draws extensively on comparative Semitic philology, referencing Arabic, Syriac, Ethiopic, and Phoenician cognates to illuminate the meaning and history of biblical vocabulary. Each entry includes citations from biblical texts, ancient versions such as the Septuagint and Vulgate, and classical sources, making it an indispensable tool for serious Old Testament scholarship. Though superseded in some respects by later works such as BDB, it remains a foundational reference widely consulted by students, clergy, and academic scholars of biblical Hebrew."
           },
           {
             "title": "Еврейскій и Халдейскій этимологическій словарь к книгамъ Ветхаго Завет",
@@ -2332,7 +2449,8 @@
             "title": "íívyéébé ihjyu- jetsocríjyodítyú cáátúnuháámɨ",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bora/Bibles/íívyéébé ihjyu- jetsocríjyodítyú cáátúnuháámɨ.graphe"
+            "path": "Bora/Bibles/íívyéébé ihjyu- jetsocríjyodítyú cáátúnuháámɨ.graphe",
+            "summary": "The Bora New Testament is a translation of the Christian scriptures into the Bora language (ISO 639-3: boa), spoken by the Bora people of the Peruvian and Colombian Amazon. Produced under the auspices of SIL International and Wycliffe Bible Translators, the translation renders the Greek New Testament into the tonal, polysynthetic Bora language using a specialised orthography that marks tone and vowel distinctions. The work makes the New Testament accessible to Bora-speaking communities in their mother tongue for the first time and represents a significant contribution to indigenous-language Bible translation in Amazonia. It is an invaluable resource for Scripture engagement, literacy development, and linguistic documentation of the Bora language."
           }
         ]
       }
@@ -2345,7 +2463,10 @@
             "title": "Testamant nevez, 1827",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Breton/Bibles/Testamant nevez, 1827.graphe"
+            "path": "Breton/Bibles/Testamant nevez, 1827.graphe",
+            "author": "Jean-François Le Gonidec",
+            "publisher": "British and Foreign Bible Society",
+            "summary": "The Testamant Nevez of 1827 is the first complete New Testament translated into literary Breton, produced by the pioneering Breton linguist and lexicographer Jean-François Le Gonidec. Published under the auspices of the British and Foreign Bible Society, it represented a landmark achievement in Breton literature and Christian mission, bringing the New Testament text to Breton speakers in a carefully standardized orthography that Le Gonidec himself had developed. The translation drew on Le Gonidec's deep scholarly knowledge of the Celtic language family and his commitment to producing an accurate and readable vernacular text. It remains historically significant as the foundational printed Breton Bible text and a cornerstone of modern Breton literary culture."
           }
         ]
       }
@@ -2400,13 +2521,16 @@
             "title": "Bulgarian New Testament- Easy-to-Read Version",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bulgarian/Bibles/Bulgarian New Testament- Easy-to-Read Version [B].graphe"
+            "path": "Bulgarian/Bibles/Bulgarian New Testament- Easy-to-Read Version [B].graphe",
+            "publisher": "World Bible Translation Center",
+            "summary": "The Bulgarian New Testament: Easy-to-Read Version (ERV-BG) is a translation of the Christian New Testament into contemporary Bulgarian, produced under the auspices of the World Bible Translation Center (now Bible League International). It employs a clear, natural Bulgarian style aimed at accessibility for modern readers, including those with limited literacy or those for whom Bulgarian is a second language. The translation prioritizes plain language and readability without sacrificing fidelity to the original Greek texts. It is part of the broader Easy-to-Read Version family of translations produced in numerous world languages. This version serves both personal devotional use and evangelistic outreach in Bulgarian-speaking communities."
           },
           {
             "title": "Библията НЗ, 2000",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bulgarian/Bibles/Библията НЗ, 2000.graphe"
+            "path": "Bulgarian/Bibles/Библията НЗ, 2000.graphe",
+            "summary": "This module contains the Bulgarian New Testament as published in the year 2000, a modern Bulgarian translation of the New Testament scriptures. The text is rendered in contemporary Bulgarian and is intended to make the New Testament accessible to modern Bulgarian-speaking readers. It follows standard chapter and verse divisions of the canonical New Testament. The translation is associated with the Bulgarian Bible Society and represents one of the widely used Bulgarian Protestant scripture editions. It is a valuable resource for Bulgarian-language biblical study, preaching, and personal devotion."
           },
           {
             "title": "Библията на български език 1871 г.",
@@ -2418,13 +2542,16 @@
             "title": "Новият завет - съвременен превод",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bulgarian/Bibles/Новият завет - съвременен превод.graphe"
+            "path": "Bulgarian/Bibles/Новият завет - съвременен превод.graphe",
+            "summary": "This module contains the New Testament in Bulgarian in a contemporary (modern) translation, rendering the original Greek text into clear, accessible modern Bulgarian prose. The translation title 'Новият завет - съвременен превод' means 'The New Testament - Contemporary Translation' in Bulgarian. It is designed to make the New Testament understandable to modern Bulgarian readers by using current idiomatic language rather than archaic ecclesiastical vocabulary. The sample text from Matthew 1 confirms a readable, plain-language rendering of the genealogy of Jesus Christ, consistent with a contemporary translation approach. This version is a valuable resource for Bulgarian-speaking Bible students, church congregations, and individuals seeking an accessible entry point into the New Testament scriptures."
           },
           {
             "title": "Цариградската Библия, 1914",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bulgarian/Bibles/Цариградската Библия, 1914.graphe"
+            "path": "Bulgarian/Bibles/Цариградската Библия, 1914.graphe",
+            "publisher": "British and Foreign Bible Society",
+            "summary": "The Constantinople Bible (Цариградската Библия) is a Bulgarian translation of the Holy Scriptures first published in Constantinople in 1871 and subsequently revised, with the 1914 edition representing a significant revision of that text. It was produced under the auspices of the British and Foreign Bible Society and became one of the foundational Bulgarian-language Bible translations used by Protestant missionaries and Bulgarian evangelical communities. The translation follows the traditional ecclesiastical Bulgarian literary language of the nineteenth century, rendering both Old and New Testaments from the original Hebrew and Greek sources. It holds considerable historical and philological value as a witness to the development of modern Bulgarian literary and religious vocabulary."
           }
         ],
         "Commentaries": [
@@ -2432,7 +2559,9 @@
             "title": "Bulgarian New Testament- Easy-to-Read Version",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Bulgarian/Commentaries/Bulgarian New Testament- Easy-to-Read Version [C].graphe"
+            "path": "Bulgarian/Commentaries/Bulgarian New Testament- Easy-to-Read Version [C].graphe",
+            "publisher": "World Bible Translation Center",
+            "summary": "The Bulgarian Easy-to-Read Version (ERV) New Testament is a modern Bulgarian translation produced by World Bible Translation Center, designed to render the biblical text in clear, contemporary Bulgarian that is accessible to a broad readership including those with limited literacy. This module contains the footnote commentary layer of that translation, providing explanatory notes on key terms, names, titles, and concepts—such as 'Christ,' 'Messiah,' 'repentance,' and significant historical figures—to aid reader comprehension. The notes reflect the translation team's concern to clarify cultural, linguistic, and theological background embedded in the Greek New Testament text. As an Easy-to-Read Version, the translation prioritises natural modern idiom over formal equivalence, making it particularly valuable for evangelism and new-reader Bible study in Bulgarian-speaking contexts. The footnote apparatus supplements the main text by defining terms that may be unfamiliar to contemporary Bulgarian readers."
           },
           {
             "title": "Библията на български език 1871 г.",
@@ -2446,7 +2575,8 @@
             "title": "Български речник на синоними",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Bulgarian/Dictionaries/Български речник на синоними.graphe"
+            "path": "Bulgarian/Dictionaries/Български речник на синоними.graphe",
+            "summary": "A Bulgarian dictionary of synonyms (речник на синоними) providing grouped lists of semantically related words and near-equivalents in the Bulgarian language. It is organized thematically or alphabetically by headword, with each entry presenting a cluster of synonymous or closely related terms. Such a reference aids translators and students of Bulgarian Scripture by clarifying nuanced distinctions between words that may appear interchangeable in translation. The sample text illustrates typical synonym clusters covering conjunctions, pejorative terms, legal and normative vocabulary, and qualitative adjectives. It serves as a practical lexical tool for anyone working with Bulgarian Biblical or theological texts."
           }
         ]
       }
@@ -2526,7 +2656,10 @@
             "title": "Burmese Bible, 1840",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Burmese/Bibles/Burmese Bible, 1840.graphe"
+            "path": "Burmese/Bibles/Burmese Bible, 1840.graphe",
+            "author": "Adoniram Judson",
+            "publisher": "American Baptist Mission Press",
+            "summary": "The 1840 Burmese Bible is the landmark complete translation of the Christian scriptures into the Burmese (Myanmar) language, produced by the pioneering American Baptist missionary Adoniram Judson. Judson labored for decades in Burma to master the language and produce this translation, completing the New Testament in 1832 and the full Bible by 1840. It represents one of the most significant achievements in the history of Protestant Bible translation in Southeast Asia. The translation follows the Hebrew and Greek source texts with fidelity while rendering the scriptures into classical literary Burmese, making it foundational to the Burmese Christian community. This version has remained the basis for subsequent Burmese Bible editions and continues to be highly regarded among Burmese Christians."
           },
           {
             "title": "Garrad Bible",
@@ -2624,7 +2757,8 @@
             "title": "Ilagano lwa sambi kwa wanhu weng’ha",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "CHIVIDUNDA/Bibles/Ilagano lwa sambi kwa wanhu weng’ha.graphe"
+            "path": "CHIVIDUNDA/Bibles/Ilagano lwa sambi kwa wanhu weng’ha.graphe",
+            "summary": "This module contains the New Testament in Chividunda (Vidunda), a Bantu language spoken in the Kilosa District of Morogoro Region, Tanzania. The title 'Ilagano lwa sambi kwa wanhu weng'ha' translates as 'The New Testament for All People' in Chividunda. It represents a Bible translation effort serving the Vidunda-speaking community of central Tanzania. The translation follows standard missionary and Bible society practice of rendering the New Testament into the vernacular for accessibility by local communities. It is a valuable resource for Chividunda-speaking Christians and for linguistic study of this minority Tanzanian Bantu language."
           }
         ]
       }
@@ -2645,7 +2779,8 @@
             "title": "Таӈпыӈыԓ Луканэн, 2003",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "CHUKCHI/Commentaries/Таӈпыӈыԓ Луканэн, 2003 [C].graphe"
+            "path": "CHUKCHI/Commentaries/Таӈпыӈыԓ Луканэн, 2003 [C].graphe",
+            "summary": "This module contains the scholarly footnotes accompanying the 2003 Chukchi-language translation of the Gospel of Luke (Таӈпыӈыԓ Луканэн). The notes explain linguistic and cultural translation choices made in rendering key biblical terms into Chukchi, referencing the work of earlier Chukchi-language scholars and translators including V. Bogoraz, A. Argentov, M. Petelin, and L. Radloff. The commentary provides lexical explanations of Chukchi equivalents for concepts such as 'cross,' 'leprosy,' and terms from Jewish law, helping readers understand how Greek and Hebrew source concepts were conveyed in the Chukchi language. It is a valuable resource for understanding the translation methodology and linguistic decisions behind this rare Scripture translation into one of the Chukotko-Kamchatkan languages of the Russian Far East."
           }
         ]
       }
@@ -2697,7 +2832,9 @@
             "title": "Bëngbe Bëtsa Cabëngaftaca Entsoyebuambna",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Camsá/Bibles/Bëngbe Bëtsa Cabëngaftaca Entsoyebuambna.graphe"
+            "path": "Camsá/Bibles/Bëngbe Bëtsa Cabëngaftaca Entsoyebuambna.graphe",
+            "publisher": "SIL International",
+            "summary": "This module contains the New Testament of the Bible translated into Kamsá (Camsa), a language isolate spoken by the Camëntsá people of the Sibundoy Valley in the Putumayo department of Colombia. The translation was produced under the auspices of SIL International in cooperation with Wycliffe Bible Translators, following standard principles of meaning-based translation to render Scripture accessible in the vernacular. The title 'Bëngbe Bëtsa Cabëngaftaca Entsoyebuambna' translates roughly as 'The Holy Word New Testament of Our Lord.' This work is of significant value to both the Camëntsá-speaking community and to linguists, as Kamsá is a language isolate with no known relatives and is considered endangered. It represents one of the few substantial literary texts available in the Kamsá language."
           }
         ]
       }
@@ -3981,7 +4118,10 @@
             "title": "希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG)",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG).graphe"
+            "path": "Ancient Greek/Dictionaries/希漢新約語義大詞典 - Semantic Dictionary of New Testament Greek (SDNTG).graphe",
+            "author": "Johannes P. Louw, Eugene A. Nida",
+            "publisher": "United Bible Societies",
+            "summary": "This module is a Greek–Chinese semantic lexicon of New Testament vocabulary organized by Louw–Nida semantic domains rather than by alphabetical lemma alone. Each entry pairs the Greek form with domain numbers, part-of-speech and semantic-class labels, Chinese glosses and explanations, and often brief contextual or verse illustrations, including cross-references to Chinese Bible renderings such as the Studium Biblicum version. It follows the domain taxonomy of the Louw and Nida Greek-English Lexicon of the New Testament Based on Semantic Domains, making meaning relationships and near-synonyms easier to compare than in traditional alphabetic lexicons. The work is especially valuable for Chinese-speaking students and translators who need controlled, sense-based definitions of Koine Greek rather than mere gloss lists."
           },
           {
             "title": "白雲曉聖經詞典, 2004",
@@ -4142,25 +4282,30 @@
             "title": "Библия Церковнославянская",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Church Slavonic/Bibles/Библия Церковнославянская.graphe"
+            "path": "Church Slavonic/Bibles/Библия Церковнославянская.graphe",
+            "summary": "The Church Slavonic Bible is the liturgical Bible of the Eastern Orthodox Church, written in Church Slavonic (Old Church Slavonic in its Russian ecclesiastical recension), a sacred language closely related to but distinct from spoken Slavic languages. It is based on the Septuagint for the Old Testament and represents centuries of translation and revision work originating with Saints Cyril and Methodius in the ninth century, later refined through multiple Muscovite and Synodal recensions. The most widely used printed edition is the Elizabethan Bible of 1751, commissioned under Empress Elizabeth of Russia, which remains the standard liturgical text for Russian Orthodox worship to this day. Its distinctive orthography, accentuation marks, titla abbreviations, and archaic grammatical forms set it apart from modern Russian and Bulgarian, making it an invaluable resource for students of Slavic religious literature and Eastern Orthodox theology. It holds immense importance for understanding the liturgical tradition of Slavic Christianity and the textual history of the Greek Septuagint in Slavic lands."
           },
           {
             "title": "Библия Церковнославянская, 1900",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Church Slavonic/Bibles/Библия Церковнославянская, 1900.graphe"
+            "path": "Church Slavonic/Bibles/Библия Церковнославянская, 1900.graphe",
+            "summary": "The Church Slavonic Bible is the liturgical Bible of the Eastern Orthodox Church in the Slavic tradition, used in worship and theological study for centuries. The 1900 edition represents the standard Synodal recension of the Church Slavonic text, which descends from the Ostrog Bible of 1581 and was refined through subsequent Petrine and Elizabethan revisions. The text employs the traditional Church Slavonic orthography with titla, superscript letters, and diacritical marks characteristic of pre-reform ecclesiastical printing. This module uses a specialized UCS8 encoding with custom font support (e.g., Irmologion) rather than standard Unicode, requiring dedicated font installation for correct display. It remains an essential resource for Orthodox liturgical scholars, Slavicists, and students of Byzantine Christianity."
           },
           {
             "title": "Елизаветинская Библия, 1751",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Church Slavonic/Bibles/Елизаветинская Библия, 1751.graphe"
+            "path": "Church Slavonic/Bibles/Елизаветинская Библия, 1751.graphe",
+            "publisher": "Святейший Синод",
+            "summary": "The Elizabethan Bible (Елизаветинская Библия) of 1751 is the authoritative Church Slavonic edition of the Orthodox Bible, commissioned under Empress Elizabeth of Russia and published by the Holy Synod. It is a thorough revision of the earlier Petrine Bible of 1712–1751, based on the Greek Septuagint while also consulting Hebrew and Latin sources. This edition became the liturgical and canonical Bible of the Russian Orthodox Church and remains in continuous liturgical use to the present day. Its Church Slavonic text is considered the normative scriptural standard in Eastern Orthodox Slavic tradition. The 1751 edition has been reprinted numerous times and is a foundational reference for Orthodox biblical scholarship and worship."
           },
           {
             "title": "Новый Завет на церковнославянском языке",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Church Slavonic/Bibles/Новый Завет на церковнославянском языке.graphe"
+            "path": "Church Slavonic/Bibles/Новый Завет на церковнославянском языке.graphe",
+            "summary": "The New Testament in Church Slavonic (Церковнославянский язык) is the sacred liturgical text used by Eastern Orthodox and Eastern Catholic churches of the Slavic tradition. The text derives ultimately from the translation tradition initiated by Saints Cyril and Methodius in the 9th century, with the authoritative printed recension established by the Elizabeth Bible (Елизаветинская Библия) of 1751 under the Russian Orthodox Church. Church Slavonic served as the primary liturgical and literary language of Slavic Christianity for over a millennium and remains in active liturgical use today. This module preserves the traditional Cyrillic orthography and morphology of the Church Slavonic New Testament, making it invaluable for scholars of Slavic linguistics, Orthodox theology, and liturgical studies. It is an essential reference for understanding the textual and devotional heritage of the Eastern Christian world."
           },
           {
             "title": "Псалтирь на церковнославянском с ударениями (гражданский шрифт)",
@@ -4186,13 +4331,16 @@
             "title": "Лексисъ съ толкованiемъ словенскіхъ мовъ просто",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Church Slavonic/Dictionaries/Лексисъ съ толкованiемъ словенскіхъ мовъ просто.graphe"
+            "path": "Church Slavonic/Dictionaries/Лексисъ съ толкованiемъ словенскіхъ мовъ просто.graphe",
+            "author": "Лаврентій Зизаній",
+            "summary": "The 'Leksys' (Lexis) of Lavrentiy Zyzaniy, published in Vilnius in 1596, is one of the earliest printed Church Slavonic–Ukrainian glossaries, appended to his grammar ('Hramatyka Slovenska'). It lists Church Slavonic words alongside their Ukrainian vernacular equivalents, serving as a practical vocabulary aid for readers of liturgical and scriptural texts. The work is a landmark in the history of East Slavic lexicography and provides invaluable documentation of late-sixteenth-century Ukrainian vernacular language. Its bilingual structure makes it an important resource for scholars studying the development of Church Slavonic, Old Ukrainian, and the cultural milieu of the Polish–Lithuanian Commonwealth."
           },
           {
             "title": "Русско-старославянский словарь 1.0",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Church Slavonic/Dictionaries/Русско-старославянский словарь 1.0.graphe"
+            "path": "Church Slavonic/Dictionaries/Русско-старославянский словарь 1.0.graphe",
+            "summary": "The Russo-Church Slavonic Dictionary (Русско-старославянский словарь) is a bilingual reference work providing Russian-to-Old Church Slavonic equivalents, enabling users to look up modern Russian words and find their counterparts in the classical liturgical and literary language of medieval Slavic Christianity. Old Church Slavonic (Church Slavonic, tagged 'cu') served as the primary written and liturgical language of Orthodox Slavic peoples for centuries and remains in liturgical use in the Russian Orthodox Church today. Such a dictionary is an invaluable tool for students of Slavic philology, Orthodox theology, hagiography, and the textual history of Slavic Scripture translations. The sample text confirms the bilingual structure, showing Russian entries followed by their Old Church Slavonic equivalents (е.g. 'а, нъ' and letters/words in Cyrillic Old Church Slavonic orthography). This module supports detailed linguistic and exegetical work on texts such as the Ostromir Gospels and other canonical Church Slavonic manuscripts."
           },
           {
             "title": "Синонїма славеноросскаѧ",
@@ -4279,7 +4427,8 @@
             "title": "Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known indexed words)",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Classical Syriac/Bibles/Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known.graphe"
+            "path": "Classical Syriac/Bibles/Khabouris Peshitta ܦܫܝܛܬܐ with integrated Syriac dictionary (of known.graphe",
+            "summary": "The Khabouris Codex is a medieval Syriac manuscript of the New Testament written in Classical Syriac (Aramaic), widely regarded by Eastern Aramaic Christianity as one of the most important witnesses to the Peshitta text tradition. The codex is named after the Khabur River region of northeastern Syria, where it was reportedly discovered, and is dated by its colophon to approximately 164 CE, though most scholars place the manuscript's actual physical production in the medieval period. As a Peshitta text, it represents the standard canonical Bible of Syriac-speaking churches, including the Assyrian Church of the East and the Chaldean Catholic Church. This Bible software module presents the Syriac text of the Khabouris Codex with an integrated dictionary of known indexed Syriac words, making it a valuable tool for students of Classical Syriac and Aramaic primacy research. The module is of particular interest to scholars investigating the hypothesis that the New Testament was originally composed in Aramaic rather than Greek."
           },
           {
             "title": "Mingana Syriac 148, with integrated Syriac dictionary (of known indexed words)",
@@ -4291,13 +4440,15 @@
             "title": "Peshitta ܦܫܝܛܬܲܐ - with eastern vowels and integrated Syriac dictionary",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Classical Syriac/Bibles/Peshitta ܦܫܝܛܬܲܐ - with eastern vowels and integrated Syriac dictionary.graphe"
+            "path": "Classical Syriac/Bibles/Peshitta ܦܫܝܛܬܲܐ - with eastern vowels and integrated Syriac dictionary.graphe",
+            "summary": "The Peshitta is the standard version of the Bible for churches in the Syriac Christian tradition, with its Old Testament portion dating to the early centuries of the Common Era and its New Testament widely used by the fifth century. This module presents the Peshitta text in Classical Syriac (syc) with Eastern (Chaldean/Assyrian) vowel pointing, making it accessible to readers familiar with the Eastern liturgical tradition. The Eastern vowelization distinguishes it from the unpointed or Western-pointed editions often found in Western academic contexts. An integrated Syriac dictionary of indexed words is included, allowing users to look up definitions and parsing information directly within the text. This combination makes the module a valuable resource for students and scholars studying the Aramaic biblical tradition and Syriac Christianity."
           },
           {
             "title": "Peshitto ܦܫܺܝܛܬܳܐ - Western Peshitta with vowels and integrated Syriac \"",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Classical Syriac/Bibles/Peshitto ܦܫܺܝܛܬܳܐ - Western Peshitta with vowels and integrated Syriac \".graphe"
+            "path": "Classical Syriac/Bibles/Peshitto ܦܫܺܝܛܬܳܐ - Western Peshitta with vowels and integrated Syriac \".graphe",
+            "summary": "The Peshitta (ܦܫܺܝܛܬܳܐ, 'simple' or 'common') is the standard version of the Bible for churches in the Syriac tradition, analogous in status to the Latin Vulgate in the Western church. This module presents the Western Peshitta text in Classical Syriac (Serto or Western script) with full vowel pointing, making it accessible for liturgical and scholarly use. It integrates a Syriac 'Strongs'-style lexicon for the New Testament and a Syriac dictionary of indexed words covering both Testaments, enabling original-language word study. The text represents one of the oldest continuous Bible translation traditions, with roots in the early centuries of the Common Era, and is of particular importance for Semitic-language textual criticism. It is an essential resource for students of Syriac Christianity, Aramaic linguistics, and the textual history of Scripture."
           },
           {
             "title": "Syriac Gospels Curetonian, with integrated Syriac dictionary (of known indexed words)",
@@ -4309,7 +4460,9 @@
             "title": "Syriac Gospels Sinaitic Palimpsest, with integrated Syriac dictionary",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Classical Syriac/Bibles/Syriac Gospels Sinaitic Palimpsest, with integrated Syriac dictionary.graphe"
+            "path": "Classical Syriac/Bibles/Syriac Gospels Sinaitic Palimpsest, with integrated Syriac dictionary.graphe",
+            "author": "Agnes Smith Lewis",
+            "summary": "The Sinaitic Syriac Palimpsest (Codex Sinaiticus Syriacus) is a late 4th- or early 5th-century manuscript of the four Gospels in Old Syriac, discovered by Agnes Smith Lewis at St. Catherine's Monastery on Mount Sinai in 1892 and published in 1894. It is one of only two witnesses to the Old Syriac Gospel tradition, the other being the Curetonian Gospels, and preserves a text type considered among the earliest Syriac translations of the New Testament. The manuscript is a palimpsest, with the Gospel text written beneath a later hagiographic text, requiring painstaking transcription and scholarly reconstruction. It is of enormous text-critical value for understanding the transmission of the Gospels and the history of the Syriac-speaking church. This module presents the reconstructed Syriac text with an integrated dictionary of attested vocabulary to aid students of Classical Syriac."
           }
         ],
         "Commentaries": [
@@ -4317,7 +4470,8 @@
             "title": "Analysis of the Syriac Peshitta verses",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Classical Syriac/Commentaries/Analysis of the Syriac Peshitta verses.graphe"
+            "path": "Classical Syriac/Commentaries/Analysis of the Syriac Peshitta verses.graphe",
+            "summary": "This module provides a detailed morphological and lexical analysis of the Syriac Peshitta, the classical Syriac version of the Bible used as the standard scripture of Syriac Christianity. Each word is broken down into its root, vocalised form, grammatical category, person, gender, number, state, tense, and form, along with its English meaning. The module also includes suffix and enclitic information, making it a comprehensive parsing tool for students and scholars of Classical Syriac. It is particularly valuable for those studying the Peshitta as a witness to early textual traditions and for Semitic language learners approaching Biblical texts."
           }
         ],
         "Dictionaries": [
@@ -4325,7 +4479,10 @@
             "title": "Syriac-English Dictionary",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Classical Syriac/Dictionaries/Syriac-English Dictionary.graphe"
+            "path": "Classical Syriac/Dictionaries/Syriac-English Dictionary.graphe",
+            "author": "George Anton Kiraz",
+            "publisher": "Beth Mardutho: The Syriac Institute",
+            "summary": "The SEDRA (Syriac Electronic Data Research Archive) Syriac-English Dictionary is a comprehensive lexical database of Classical Syriac compiled by George Anton Kiraz under the auspices of Beth Mardutho: The Syriac Institute. It provides Syriac lexemes with English glosses, full morphological analysis (including gender, number, and state), vocalized and unvocalized forms with transliterations, and cross-references to Strong's Greek numbers where applicable. The dictionary is derived from the Peshitta New Testament text and covers the vocabulary of the classical Syriac canon. It is an indispensable tool for scholars working with the Peshitta and other Classical Syriac texts. The SEDRA database has been widely adopted in Bible software platforms for Syriac lexical and morphological research."
           }
         ],
         "Lexicons": [
@@ -4333,7 +4490,10 @@
             "title": "Syriac-English Peshitta NT Lexicon",
             "type": "Lexicon",
             "extension": ".graphe",
-            "path": "Classical Syriac/Lexicons/Syriac-English Peshitta NT Lexicon.graphe"
+            "path": "Classical Syriac/Lexicons/Syriac-English Peshitta NT Lexicon.graphe",
+            "author": "George Anton Kiraz",
+            "publisher": "Beth Mardutho: The Syriac Institute",
+            "summary": "The Syriac-English Peshitta NT Lexicon is a lexical reference tool for the New Testament portion of the Peshitta, the classical Syriac version of the Bible. It is derived from the SEDRA (Syriac Electronic Data Retrieval Archive) database developed by George Anton Kiraz, providing vocalized Syriac forms, unvocalized roots and lexemes, full morphological parsing, and English glosses for every word in the Peshitta New Testament. Each entry includes grammatical category, gender, number, and state information alongside cross-references to Strong's Greek numbers, allowing students to relate Syriac readings to their Greek equivalents. The lexicon is an indispensable resource for scholars and students engaged in Peshitta textual studies, Syriac linguistics, and New Testament textual criticism. It represents one of the most systematically structured digital resources for Classical Syriac biblical vocabulary available in Bible software."
           }
         ],
         "Other": [
@@ -4488,7 +4648,10 @@
             "title": "Biblija na hrvatskom, 1831",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Croatian/Bibles/Biblija na hrvatskom, 1831.graphe"
+            "path": "Croatian/Bibles/Biblija na hrvatskom, 1831.graphe",
+            "author": "Matija Petar Katančić",
+            "publisher": "Typis Regiae Universitatis Hungaricae",
+            "summary": "This is the 1831 Croatian Bible translated by Matija Petar Katančić (1750–1825), a Croatian Franciscan friar, poet, and classical scholar. Completed before his death and published posthumously in Buda, it represents the first complete Catholic translation of the Bible into the Croatian (Štokavian) literary language, rendered from the Latin Vulgate. The work is a landmark of Croatian linguistic and religious history, reflecting Katančić's deep philological training and commitment to providing Croatian Catholics with a vernacular Scripture. It was published in six volumes and remained an important reference for Croatian biblical scholarship throughout the 19th century. Scripture students value it as a witness to early modern Croatian literary language and the Catholic biblical tradition in the region."
           },
           {
             "title": "Biblija- suvremeni hrvatski prijevod",
@@ -4500,7 +4663,8 @@
             "title": "Hrvatski Novi Zavjet – Rijeka 2001",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Croatian/Bibles/Hrvatski Novi Zavjet – Rijeka 2001.graphe"
+            "path": "Croatian/Bibles/Hrvatski Novi Zavjet – Rijeka 2001.graphe",
+            "summary": "Hrvatski Novi Zavjet (Croatian New Testament) published in Rijeka in 2001 is a modern Croatian-language translation of the New Testament prepared for contemporary Croatian readers. It renders the Greek New Testament into standard modern Croatian, making the scriptures accessible to Croatian-speaking audiences across Croatia and the diaspora. The translation reflects careful attention to both textual fidelity and contemporary Croatian idiom, produced under the auspices of a Croatian Christian publishing initiative. It covers all twenty-seven books of the New Testament and is widely used in Croatian Protestant and ecumenical contexts. The 2001 Rijeka edition represents a significant milestone in Croatian Bible translation history."
           }
         ],
         "Commentaries": [
@@ -4553,7 +4717,9 @@
             "title": "Bible kralická, 1579",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Czech/Bibles/Bible kralická, 1579.graphe"
+            "path": "Czech/Bibles/Bible kralická, 1579.graphe",
+            "publisher": "Jednota bratrská (Bohemian Brethren)",
+            "summary": "The Bible kralická (Kralice Bible) is the first complete Czech translation of the Bible made directly from the original Hebrew and Greek texts, produced by the Bohemian Brethren and published in six volumes between 1579 and 1594 at Kralice nad Oslavou in Moravia. The 1579 date refers to the first volume (covering the Pentateuch), the opening instalment of the landmark multi-volume project. It became the foundational literary and spiritual text of Czech Protestantism and exerted an influence on the Czech language comparable to that of the Luther Bible on German or the King James Version on English. Its precise, scholarly rendering and elegant Early Modern Czech style made it the standard Bible for Czech Protestants for centuries and it remains a reference point for Czech biblical scholarship to this day."
           },
           {
             "title": "Bible kralická, 1579 (NZ)",
@@ -4595,7 +4761,8 @@
             "title": "Ekumenický překlad, 1979",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Czech/Bibles/Ekumenický překlad, 1979.graphe"
+            "path": "Czech/Bibles/Ekumenický překlad, 1979.graphe",
+            "summary": "The Ekumenický překlad (Ecumenical Translation) is a modern Czech translation of the Bible produced collaboratively by representatives of Protestant, Catholic, and Orthodox churches in Czechoslovakia. First published in full in 1979, it was the result of decades of ecumenical scholarly effort aimed at providing a common, academically rigorous Czech text accessible to all Christian traditions. The translation draws on critical editions of the Hebrew Old Testament and Greek New Testament and employs contemporary Czech idiom while maintaining fidelity to the original languages. It remains the standard ecumenical Bible in the Czech-speaking world and is widely used in liturgy, scholarship, and personal study. Revised editions have been published, but the 1979 version represents the foundational text of this translation tradition."
           },
           {
             "title": "Ekumenický překlad, 1979 (podle katolického a pravoslavného kánonu)",
@@ -4607,13 +4774,16 @@
             "title": "Nová smlouva, 2000",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Czech/Bibles/Nová smlouva, 2000.graphe"
+            "path": "Czech/Bibles/Nová smlouva, 2000.graphe",
+            "summary": "Nová smlouva (2000) is a Czech-language New Testament published by the evangelical ministry Křesťanský život (Christian Life) in the year 2000. It presents the New Testament text in accessible contemporary Czech, intended for use in evangelical and charismatic Czech-speaking Christian communities. The translation aims to render the Greek New Testament faithfully while remaining readable for modern Czech speakers. It has been distributed widely in the Czech Republic as a standalone New Testament volume and has been made available in various Bible software platforms. Its 2000 edition reflects editorial refinements to bring the text into closer alignment with modern Czech usage."
           },
           {
             "title": "Překlad NZ od P. Dr. Pavla Škrabala O. P.",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Czech/Bibles/Překlad NZ od P. Dr. Pavla Škrabala O. P..graphe"
+            "path": "Czech/Bibles/Překlad NZ od P. Dr. Pavla Škrabala O. P..graphe",
+            "author": "Pavel Škrabal",
+            "summary": "This Czech-language New Testament translation was produced by Pavel Škrabal O.P. (Order of Preachers/Dominicans), a Czech Dominican priest and biblical scholar. The translation is rendered directly from the Greek original and reflects the Catholic exegetical tradition, with attention to theological precision characteristic of Dominican scholarship. Škrabal's version is notable for its careful rendering of Greek idiom into natural Czech, making it a valuable resource for Czech Catholic biblical study. As a mid-twentieth-century Catholic translation it predates the widely used Czech ecumenical Bible (ČEP) and represents an important stage in Czech vernacular biblical translation history."
           }
         ],
         "Commentaries": [
@@ -4627,13 +4797,17 @@
             "title": "Český studijní překlad (2009)",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Czech/Commentaries/Český studijní překlad (2009) [C].graphe"
+            "path": "Czech/Commentaries/Český studijní překlad (2009) [C].graphe",
+            "publisher": "Nadační fond pro studijní překlad Bible",
+            "summary": "The Český studijní překlad (Czech Study Translation) is a scholarly Czech Bible translation first published in 2009, designed to remain as close as possible to the original Hebrew, Aramaic, and Greek texts while remaining readable in Czech. This module contains the footnotes and commentary apparatus accompanying the translation, providing textual, linguistic, and theological annotations that explain translation choices, cross-references, and interpretive options. The notes reflect a commitment to transparency about the source texts, including discussion of Hebrew and Greek terms, variant readings, and intertextual connections. It is intended as a study resource for Czech-speaking pastors, students, and serious Bible readers who wish to engage deeply with the biblical text. The annotation style is exegetically oriented, frequently citing parallel passages and explaining the significance of key terms in the original languages."
           },
           {
             "title": "Český studijní překlad Miloše Pavlíka",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "Czech/Commentaries/Český studijní překlad Miloše Pavlíka [C].graphe"
+            "path": "Czech/Commentaries/Český studijní překlad Miloše Pavlíka [C].graphe",
+            "author": "Miloš Pavlík",
+            "summary": "The Český studijní překlad (Czech Study Translation) is a detailed, philologically rigorous Czech translation of the Bible prepared by Miloš Pavlík, designed to bring the reader as close as possible to the original Hebrew, Aramaic, and Greek texts. This module contains the extensive footnotes and commentary apparatus accompanying the translation, providing textual, grammatical, and exegetical annotations on individual verses. The notes frequently discuss alternative renderings, manuscript variants, and the semantic range of key terms, making this an invaluable resource for Czech-speaking students of Scripture. The commentary reflects a commitment to formal equivalence and transparency about translation decisions, often citing parallel passages and noting philological nuances. It serves as both a translator's workshop record and a scholarly reference tool for readers seeking to understand the textual basis of the translation."
           }
         ],
         "Dictionaries": [
@@ -4641,13 +4815,17 @@
             "title": "Biblický Slovník podle Bible Kralické z r. 1613 (Novotný).",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Czech/Dictionaries/Biblický Slovník podle Bible Kralické z r. 1613 (Novotný)..graphe"
+            "path": "Czech/Dictionaries/Biblický Slovník podle Bible Kralické z r. 1613 (Novotný)..graphe",
+            "author": "Adolf Novotný",
+            "publisher": "Kalich",
+            "summary": "Biblický slovník (Biblical Dictionary) by Adolf Novotný is a comprehensive Czech-language biblical reference work keyed to the language and terminology of the Kralice Bible (Bible Kralická) of 1613, the classic Czech Protestant translation. The dictionary provides encyclopaedic entries covering persons, places, objects, theological concepts, and cultural background found in Scripture, drawing on the scholarship of its era. It is an essential reference for Czech readers working with the Kralice Bible text, supplying linguistic, historical, and theological commentary on biblical vocabulary. This Bible software module was digitised from a freely available DOC source by Michal Tausk and adapted for electronic use. The work remains a standard Czech biblical reference tool widely used in Protestant theological study in the Czech and Slovak lands."
           },
           {
             "title": "České-ruský slovník",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Czech/Dictionaries/České-ruský slovník.graphe"
+            "path": "Czech/Dictionaries/České-ruský slovník.graphe",
+            "summary": "A Czech-Russian bilingual dictionary providing lexical equivalents between the Czech and Russian languages. This type of reference work lists Czech headwords with their Russian translations, supporting readers who need to move between these two closely related Slavic languages. Such dictionaries are valuable for Bible students and scholars working with Czech and Russian Scripture translations, enabling cross-linguistic comprehension of theological and everyday vocabulary. The sample text confirms Russian-language definitions corresponding to Czech entries, covering a broad range of common and specialised terms."
           }
         ],
         "Lexicons": [
@@ -4708,7 +4886,8 @@
             "title": "Tnuʼu vaʼa tnuʼu Jesucristo",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "DIUXI-TILANTONGO/Bibles/Tnuʼu vaʼa tnuʼu Jesucristo.graphe"
+            "path": "DIUXI-TILANTONGO/Bibles/Tnuʼu vaʼa tnuʼu Jesucristo.graphe",
+            "summary": "Tnuʼu vaʼa tnuʼu Jesucristo is a translation of the New Testament (or portions thereof) into Diuxi-Tilantongo Mixtec, an Oto-Manguean language spoken in the Mixteca Alta region of Oaxaca, Mexico. The translation was produced through the collaborative work of SIL International linguist-translators working with native Mixtec speakers, following SIL's methodology of community-based indigenous Scripture translation. The title means 'Good Word of Jesus Christ,' reflecting the indigenous naming conventions used by SIL and the Bible Society of Mexico for Mixtec-language Scripture publications. This work serves the Diuxi-Tilantongo Mixtec speech community, providing access to the Christian scriptures in their mother tongue. It is a significant resource for both linguistic study of the Mixtec language family and for evangelization and discipleship among Mixtec-speaking communities."
           }
         ]
       }
@@ -4742,7 +4921,8 @@
             "title": "Pab tummad karta pab Jesucristobal igal-pin mezhijad",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "DULEGAYA/Bibles/Pab tummad karta pab Jesucristobal igal-pin mezhijad.graphe"
+            "path": "DULEGAYA/Bibles/Pab tummad karta pab Jesucristobal igal-pin mezhijad.graphe",
+            "summary": "The Dulegaya New Testament is a translation of the Christian New Testament into Dulegaya (also known as Kuna or Guna), an indigenous language spoken primarily by the Kuna people of the Guna Yala region of Panama and parts of Colombia. The title literally means 'The New Covenant Scriptures of Jesus Christ' in Dulegaya. This translation was produced through the collaborative work of SIL International and Wycliffe Bible Translators in partnership with the Kuna community. It represents a significant milestone in making the Christian scriptures accessible to the Kuna-speaking population in their mother tongue. The translation follows standard New Testament canonical order and uses indigenous linguistic conventions to convey the biblical text faithfully."
           }
         ]
       }
@@ -4845,13 +5025,16 @@
             "title": "Dansk Bibel, Danish Bible, 1871",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Danish/Bibles/Dansk Bibel, Danish Bible, 1871.graphe"
+            "path": "Danish/Bibles/Dansk Bibel, Danish Bible, 1871.graphe",
+            "summary": "The Dansk Bibel of 1871 is a Danish translation of the Christian Bible authorized and published by the Danish Bible Society. It represents a significant revision of earlier Danish scripture translations and was widely used in Danish Lutheran worship and devotional life throughout the late nineteenth and early twentieth centuries. The translation follows a formal equivalence approach rooted in the received Hebrew and Greek texts, rendering them into the cultivated Danish prose of the period. Its language, characteristic of nineteenth-century literary Danish, makes it an important witness to both the history of Danish biblical scholarship and the development of the Danish literary language. It remains a valuable resource for students of Scandinavian church history and the history of Bible translation."
           },
           {
             "title": "Danske Bibel 1871-1907",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Danish/Bibles/Danske Bibel 1871-1907 [B].graphe"
+            "path": "Danish/Bibles/Danske Bibel 1871-1907 [B].graphe",
+            "publisher": "Det Danske Bibelselskab",
+            "summary": "The Danske Bibel of 1871/1907 is the authorised Danish translation of the Bible produced under the auspices of the Danish Bible Society. The 1871 Old Testament and 1907 revision represent a significant phase in Danish biblical scholarship, rendering the Scriptures in dignified nineteenth-century Danish prose. This translation served as the standard Danish Bible for church and devotional use for many decades and is characterised by its formal equivalence approach and elevated literary style. It remains an important historical witness to Danish religious and linguistic heritage. The text is fully canonical, covering both Old and New Testaments in the traditional Danish orthography of the period."
           },
           {
             "title": "Det Danske Bibel, 1931",
