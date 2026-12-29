@@ -380,12 +380,6 @@
             "path": "Amharic/Bibles/መጽሐፍ ቅዱስ - (ካቶሊካዊ እትም - ኤማሁስ) [B].graphe"
           },
           {
-            "title": "መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible- New Amharic Standard Version)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Amharic/Bibles/መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible- New Amharic Standard Version).graphe"
-          },
-          {
             "title": "የአማርኛ መጽሐፍ ቅዱስ (ሰማንያ አሃዱ)",
             "type": "Bible",
             "extension": ".graphe",
@@ -730,12 +724,6 @@
             "path": "Ancient Greek/Bibles/The Greek New Testament According to the Byzant - StudioGraphēEditions.graphe"
           },
           {
-            "title": "The Greek New Testament, Produced at Tyndale House, Cambridge",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Ancient Greek/Bibles/The Greek New Testament, Produced at Tyndale House, Cambridge.graphe"
-          },
-          {
             "title": "The New Testament in the Original Greek - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -944,12 +932,6 @@
             "extension": ".graphe",
             "path": "Ancient Greek/Dictionaries/An Intermediate Greek-English Lexicon - Henry George Liddell-Robert Sc.graphe",
             "summary": "A Greek-English Lexicon - Abridged (Liddell, Scott, Jones), best known as Middle Liddell/Scott - MLSJ."
-          },
-          {
-            "title": "Bill Mounce's New Testament Greek dictionary",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Bill Mounce's New Testament Greek dictionary.graphe"
           },
           {
             "title": "Bill Mounce's New Testament Greek dictionary (morphology)",
@@ -1334,12 +1316,6 @@
             "summary": "This module presents the New Testament in Turoyo (Surayt), a Neo-Aramaic language of the Syriac Orthodox communities historically rooted in the Tur Abdin region. The text is written in Syriac script and reflects a living Western Neo-Aramaic vernacular rather than classical Syriac. An integrated dictionary of indexed Syriac words supports lexical comparison with earlier Aramaic and Peshitta traditions. The translation serves both heritage speakers in the diaspora and scholars of modern Aramaic dialects. It supplies accessible Scripture in a threatened minority language while preserving links to the broader Syriac Christian textual heritage."
           },
           {
-            "title": "ܕܝܬܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ܘܡܙܡܘܪ̈ܐ ܒܠܫܢܐ ܐܬܘܪܝܐ",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Aramaic/Bibles/ܕܝܬܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ܘܡܙܡܘܪ̈ܐ ܒܠܫܢܐ ܐܬܘܪܝܐ [B].graphe"
-          },
-          {
             "title": "ܟܬ݂ܳܘܳܐ ܩܰܕܺܝܫܳܐ ܘܰܥܕܳܐ ܚܰܕ̄ܬ݂ܳܐ ܕܡܳܪܰܢ ܝܶܫܽܘܥ ܡܫܺܝܚܳܐ ܡܰܦܰܩܬܳܐ ܒܰܪ ܫܰܒܳܐ",
             "type": "Bible",
             "extension": ".graphe",
@@ -1353,12 +1329,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Aramaic/Commentaries/Analysis of Peshitta verses.graphe"
-          },
-          {
-            "title": "ܕܝܬܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ܘܡܙܡܘܪ̈ܐ ܒܠܫܢܐ ܐܬܘܪܝܐ",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Aramaic/Commentaries/ܕܝܬܩܐ ܚܕܬܐ ܕܡܪܢ ܝܫܘܥ ܡܫܝܚܐ ܘܡܙܡܘܪ̈ܐ ܒܠܫܢܐ ܐܬܘܪܝܐ [C].graphe"
           }
         ],
         "Dictionaries": [
@@ -1718,40 +1688,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Bafia/Commentaries/Bafia New Testament [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Bagheli",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Bagheli Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Bagheli/Bibles/Bagheli Bible [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Bagheli Bible",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Bagheli/Commentaries/Bagheli Bible [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Bahnar",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Sơ̆p Hlabơar Nơ̆r 'Bok Kei-Dei",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Bahnar/Bibles/Sơ̆p Hlabơar Nơ̆r 'Bok Kei-Dei.graphe"
           }
         ]
       }
@@ -2996,14 +2932,6 @@
             "publisher": "American Bible Society",
             "summary": "Ang Biblia (Bugna Version) is the classic Protestant translation of the Bible into Cebuano, the most widely spoken Visayan language of the central and southern Philippines, first issued as a whole Bible in 1917. This module contains the whole Bible, all 66 books of the Old and New Testaments. The translation was produced by Protestant missionaries working with Cebuano speakers under the auspices of the American Bible Society, and follows a formal, fairly literal approach in the tradition of the older English and Spanish Protestant versions. Its diction is now somewhat archaic, but it remains a standard church and devotional text among Cebuano-speaking Protestants. For Scripture students it is useful both as a literal Cebuano rendering and as a landmark in the history of Philippine Bible translation."
           }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Mga Mapaug mgaHulagway sa Biblia",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Cebuano/Dictionaries/Mga Mapaug mgaHulagway sa Biblia.graphe"
-          }
         ]
       }
     },
@@ -3233,19 +3161,6 @@
       }
     },
     {
-      "language": "Chinese 中文 (Hakka 客家話 客家话)",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "CHINESE, HAKKA/Bibles/HAK-NGÎ SṲN-KÎN – Hien-thoi Thòi-vân Hak-ngî Yi̍t-pún – Sîn-Khiu Yok Ch.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Chinese 中文 (Pinyin 拼音)",
       "categories": {
         "Bibles": [
@@ -3273,12 +3188,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "ZH SIMPLIFIED/Bibles/Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版).graphe"
-          },
-          {
-            "title": "中文标准译本 - Chinese Standard Bible, Red letter edition, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/中文标准译本 - Chinese Standard Bible, Red letter edition, 2011 [B].graphe"
           },
           {
             "title": "中文英王钦定本 - Chinese King James Version",
@@ -3795,12 +3704,6 @@
       "language": "Chinese 中文 (Traditional 繁體中文)",
       "categories": {
         "Bibles": [
-          {
-            "title": "中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011.graphe"
-          },
           {
             "title": "中文英王欽定本 - Chinese King James Version",
             "type": "Bible",
@@ -4446,12 +4349,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Chuvash/Bibles/БИБЛИ (Chuvash Bible) - StudioOneEditions [B].graphe"
-          },
-          {
-            "title": "Иисус Христос Хуҫамӑр",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Chuvash/Bibles/Иисус Христос Хуҫамӑр [B].graphe"
           }
         ],
         "Commentaries": [
@@ -4460,14 +4357,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Chuvash/Commentaries/БИБЛИ (Chuvash Bible) - StudioOneEditions [C].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Иисус Христос Хуҫамӑр",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Chuvash/Dictionaries/Иисус Христос Хуҫамӑр [D].graphe"
           }
         ]
       }
@@ -4651,19 +4540,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "SMALL LANGUAGES/Bibles/Bohairic New Testament, 2011.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Coptic (Sahidic)",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Sahidica - A New Edition of the New Testament in Sahidic Coptic, 2006.graphe"
           }
         ]
       }
@@ -5103,12 +4979,6 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Bibelen på Hverdagsdansk",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Danish/Bibles/Bibelen på Hverdagsdansk [B].graphe"
-          },
-          {
             "title": "Dansk Bibel, Danish Bible, 1871",
             "type": "Bible",
             "extension": ".graphe",
@@ -5144,12 +5014,6 @@
           }
         ],
         "Commentaries": [
-          {
-            "title": "Bibelen på Hverdagsdansk",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Danish/Commentaries/Bibelen på Hverdagsdansk [C].graphe"
-          },
           {
             "title": "Danske Bibel 1871-1907",
             "type": "Commentary",
@@ -5293,12 +5157,6 @@
       "language": "Dutch Nederlands",
       "categories": {
         "Bibles": [
-          {
-            "title": "EBV24 een eigentijdse Bijbelvertaling",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Dutch/Bibles/EBV24 een eigentijdse Bijbelvertaling.graphe"
-          },
           {
             "title": "Statenvertaling Jongbloed-editie",
             "type": "Bible",
@@ -5878,18 +5736,6 @@
             "summary": "Modernised edition. Heinrich August Wilhelm Meyer's Critical and Exegetical Commentary on the New Testament is a monumental 21-volume work of German Protestant scholarship, originally published in German and translated into English, covering every book of the New Testament with rigorous…"
           },
           {
-            "title": "Dake's Annotated Reference Bible Study Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Dake's Annotated Reference Bible Study Notes - StudioOneEditions.graphe"
-          },
-          {
-            "title": "David Guzik Commentary on the Bible - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/David Guzik Commentary on the Bible - StudioOneEditions.graphe"
-          },
-          {
             "title": "EasyEnglish Bible Commentaries - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6237,12 +6083,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/Murd.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "NOG.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/NOG.commentaries - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "New Heart English Bible",
@@ -6786,12 +6626,6 @@
             "summary": "Modernised edition. Vincent's Word Studies in the New Testament is a four-volume exegetical reference work by Marvin R. Vincent, first published in 1887, offering detailed philological and grammatical analysis of key Greek terms throughout the New Testament. Vincent examines the etymology…"
           },
           {
-            "title": "WCA-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/WCA-c.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "WMBB.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7052,12 +6886,6 @@
             "path": "English/Devotionals/Faith's Checkbook by Charles Haddon Spurgeon.graphe",
             "author": "Charles Haddon Spurgeon",
             "summary": "Faith's Checkbook is a classic devotional by Charles Haddon Spurgeon consisting of 366 daily readings, one for each day of the year including leap years. Each entry centres on a specific biblical promise, which Spurgeon treats as a 'cheque' drawn on the inexhaustible bank of divine faithfulness, inviting the reader to 'cash' it through faith and prayer. The devotional covers promises drawn from across the whole of Scripture, offering brief but richly pastoral meditations designed to strengthen trust in God's word. It remains one of Spurgeon's most beloved and widely circulated devotional works, valued by Scripture students for its combination of doctrinal substance and warm personal application. First published in 1888, it continues to be reprinted and used in personal and family devotions worldwide."
-          },
-          {
-            "title": "For the Love of God- A Daily Companion for Discovering the Riches of G",
-            "type": "Devotional",
-            "extension": ".graphe",
-            "path": "English/Devotionals/For the Love of God- A Daily Companion for Discovering the Riches of G.graphe"
           },
           {
             "title": "Golden Treasury for the Children of God- C H Bo - StudioGraphēEditions",
@@ -7483,12 +7311,6 @@
             "summary": "Modernised edition. Figures of Speech Used in the Bible by E. W. Bullinger (1898) is a monumental reference work cataloguing over 200 distinct rhetorical and literary figures of speech found throughout the biblical text. Bullinger systematically defines each figure of speech, traces its Greek or…"
           },
           {
-            "title": "HBD.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/HBD.dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "HPMCD - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -7613,12 +7435,6 @@
             "summary": "Modernised edition. People's Dictionary of the Bible by Edwin Wilbur Rice is a popular-level biblical reference work designed to make scriptural knowledge accessible to general readers and Sunday school teachers. It provides concise entries on biblical persons, places, customs, and theological…"
           },
           {
-            "title": "Perf.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Perf.dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "Scofield Reference Index - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -7653,12 +7469,6 @@
             "author": "Robert Baker Girdlestone",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Synonyms of the Old Testament by Robert Baker Girdlestone (1836–1923) is a classic lexical reference work that examines the principal Hebrew and Chaldee words of the Old Testament, grouping synonymous terms and tracing their distinctive shades of meaning as reflected in the…"
-          },
-          {
-            "title": "TWOT.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/TWOT.dictionary - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "The Companion Bible Appendixes - StudioOneEditions",
@@ -7775,12 +7585,6 @@
             "path": "English/Dictionaries/Word - StudioOneEditions.graphe",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Original edition. Word Studies OT, NT is a topical-devotional reference module covering key biblical terms and themes across both the Old and New Testaments. Entries are organised alphabetically by subject word or theme, drawing on classic English Bible translations (notably the American Standard…"
-          },
-          {
-            "title": "WordNet.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/WordNet.dictionary - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "en-ar.dictionary - StudioOneModernisedEditions",
@@ -7905,12 +7709,6 @@
             "summary": "This English–Ukrainian Dictionary is a comprehensive bilingual reference work providing Ukrainian equivalents for a large body of English vocabulary, including headwords, compound forms, and idiomatic expressions, each accompanied by IPA transcriptions. Originally compiled by Mykola Podvesko and published in Kyiv, it has long served as a standard reference for Ukrainian translators, students, and scholars working with English-language texts. The dictionary's coverage of affixed and compound entries (such as suffix-headed subentries) reflects the systematic lexicographical approach characteristic of Soviet-era Ukrainian academic lexicography. This modernised edition has been adapted to conform to contemporary Ukrainian orthographic standards. Its breadth of approximately 44,000 entries makes it a valuable tool for anyone engaged in English–Ukrainian translation or comparative linguistic study."
           },
           {
-            "title": "oxford.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/oxford.dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "yomu英和辞書",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -7921,18 +7719,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "English/Dictionaries/НБАРС.dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "牛津簡明.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/牛津簡明.dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "牛津簡明英漢詞典",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/牛津簡明英漢詞典.graphe"
           },
           {
             "title": "英汉词典",
@@ -7986,12 +7772,6 @@
             "extension": ".graphe",
             "path": "English/Lexicons/Strong's Exhaustive Concordance (Enhanced).graphe",
             "summary": "Strong's Exhaustive Concordance (Enhanced) combination of following materials: * Dictionary of Greek Words taken from Strong's Exhaustive Concordance * by James Strong, S.T.D., LL.D. * 1890 * A Concise Dictionary of the Words in the Hebrew Bible * with their Renderings in the King James Version *…"
-          },
-          {
-            "title": "The Greek-English Lexicon of the 'The Greek New Testament, Produced at",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "English/Lexicons/The Greek-English Lexicon of the 'The Greek New Testament, Produced at.graphe"
           },
           {
             "title": "The unabridged Brown-Driver-Briggs Hebrew and English Lexicon combined",
@@ -8840,24 +8620,6 @@
             "path": "English (United States)/Commentaries/New Catholic Bible - StudioOneModernisedEditions.graphe"
           },
           {
-            "title": "New Century Version, 2005 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New Century Version, 2005 - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "New English Translation, 2007 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New English Translation, 2007 - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "The Holy Bible, New International Versio - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/The Holy Bible, New International Versio - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "Wycliffe Bible, 2014 - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -8995,14 +8757,6 @@
             "extension": ".graphe",
             "path": "Fanti/Bibles/Mfantse Bible - StudioGraphēEditions [B].graphe"
           }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Bible mu Map Horow na Mfonyin",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Fanti/Dictionaries/Bible mu Map Horow na Mfonyin.graphe"
-          }
         ]
       }
     },
@@ -9050,14 +8804,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Filipino/Commentaries/Ang Biblia - Tagalog Bible, 2001 Revision - StudioGraphēEditions.graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Mga Mapaatmga Larawansa Biblia",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Filipino/Dictionaries/Mga Mapaatmga Larawansa Biblia.graphe"
           }
         ]
       }
@@ -9356,12 +9102,6 @@
             "summary": "La Bible Crampon is a French Catholic translation of the entire Bible completed by Abbé Augustin Crampon (1826–1894) and published posthumously, with the definitive edition appearing in 1923. Crampon was a French priest and Scripture scholar who devoted decades to producing a faithful yet readable French translation directly from the original Hebrew and Greek texts, in contrast to translations based on the Latin Vulgate. The 1923 edition, revised and completed by other scholars after Crampon's death, became widely used in French Catholic devotional and academic circles throughout the twentieth century. Its rendering of Genesis, as seen in the sample text, reflects precise attention to the Hebrew while maintaining clear French prose. The translation remains a landmark in French Catholic biblical scholarship and is now in the public domain."
           },
           {
-            "title": "La Bible Chouraqui",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "French/Bibles/La Bible Chouraqui.graphe"
-          },
-          {
             "title": "La Bible Martin",
             "type": "Bible",
             "extension": ".graphe",
@@ -9605,35 +9345,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Gaddi/Commentaries/Gaddi – गददी (Gaddi Bible Translation) - StudioGraphēEditions [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Gagauz",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Ени Бааланты гагауз дилиндӓ, 2006",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Gagauz/Bibles/Ени Бааланты гагауз дилиндӓ, 2006 [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Ени Бааланты гагауз дилиндӓ, 2006",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Gagauz/Commentaries/Ени Бааланты гагауз дилиндӓ, 2006 [C].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Ени Бааланты гагауз дилиндӓ, 2006",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Gagauz/Dictionaries/Ени Бааланты гагауз дилиндӓ, 2006 [D].graphe"
           }
         ]
       }
@@ -10014,12 +9725,6 @@
             "path": "German/Bibles/Jantzen NT.graphe"
           },
           {
-            "title": "Katholische Pattloch Bibel, 1980",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "German/Bibles/Katholische Pattloch Bibel, 1980.graphe"
-          },
-          {
             "title": "Kistemaker NT",
             "type": "Bible",
             "extension": ".graphe",
@@ -10099,12 +9804,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "German/Bibles/Münchener Neues Testament, 1998 [B].graphe"
-          },
-          {
-            "title": "Neues Leben Bibel",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "German/Bibles/Neues Leben Bibel [B].graphe"
           },
           {
             "title": "Neues Testament, Interlinearübersetzung",
@@ -10219,12 +9918,6 @@
             "summary": "The Gerlinger Studienbibel is a contemporary German-language study commentary attributed to J. Wieck; its name points to Gerlingen in Germany. This module contains 71 commentary entries rather than a continuous commentary on all of Scripture. Judging by the sample text, the entries open with personal anecdotes and everyday-life illustrations, in a pastoral, sermon-like style. The work is of value to German-speaking readers looking for accessible, devotional and practical reflection on selected biblical passages rather than technical exegesis."
           },
           {
-            "title": "JMA Studienbibel",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "German/Commentaries/JMA Studienbibel.graphe"
-          },
-          {
             "title": "Kingcomments. Bible Study and Topics. Author Ger de Koning",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10272,22 +9965,10 @@
             "path": "German/Commentaries/Münchener Neues Testament, 1998 [C].graphe"
           },
           {
-            "title": "Neues Leben Bibel",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "German/Commentaries/Neues Leben Bibel [C].graphe"
-          },
-          {
             "title": "Stuttgarter Kepplerbibel, 1986",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "German/Commentaries/Stuttgarter Kepplerbibel, 1986 [C].graphe"
-          },
-          {
-            "title": "WMacDonald",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "German/Commentaries/WMacDonald.graphe"
           },
           {
             "title": "ZION-Bibel (Stand- 2023-06-21)",
@@ -10564,12 +10245,6 @@
             "summary": "The Vamvas Bible is the translation of the Holy Scriptures into Katharevousa, the purist literary form of Modern Greek, prepared under the direction of the Greek cleric and scholar Neophytos Vamvas (1770–1855) with collaborators. This module holds the whole Bible, all 66 books of the Old and New Testaments, in polytonic Greek. The Old Testament was translated from the Hebrew text rather than from the Septuagint, and the New Testament from the traditional Greek text; the complete Bible was first issued in 1850 under the auspices of the British and Foreign Bible Society. Although it initially met opposition from Orthodox Church authorities, it became the standard Bible of Greek-speaking Protestants. It remains valued by students of Scripture for its formal, literal style and its closeness to the original-language wording."
           },
           {
-            "title": "Μετάφραση Σπύρου Φίλου, Modern Greek Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Greek/Bibles/Μετάφραση Σπύρου Φίλου, Modern Greek Bible.graphe"
-          },
-          {
             "title": "Νέα Δημοτική Μετάφραση",
             "type": "Bible",
             "extension": ".graphe",
@@ -10666,12 +10341,6 @@
       "language": "Gujarati ગુજરાતી",
       "categories": {
         "Bibles": [
-          {
-            "title": "Gujarati NT- Easy-To-Read Version, 2005",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Gujarati/Bibles/Gujarati NT- Easy-To-Read Version, 2005.graphe"
-          },
           {
             "title": "ગુજરાતી બાઇબલ",
             "type": "Bible",
@@ -10837,14 +10506,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Haitian Creole/Commentaries/Nouvo Testaman- Vèsyon Kreyòl Fasil [C].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Kat Jeografik ak Foto ki nan Bib la",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Haitian Creole/Dictionaries/Kat Jeografik ak Foto ki nan Bib la.graphe"
           }
         ]
       }
@@ -11022,12 +10683,6 @@
             "path": "Hindi/Bibles/Hindi Bible (BSI).graphe"
           },
           {
-            "title": "Hindi Bible (WBTC)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Hindi/Bibles/Hindi Bible (WBTC).graphe"
-          },
-          {
             "title": "Hindi Holy Bible",
             "type": "Bible",
             "extension": ".graphe",
@@ -11050,12 +10705,6 @@
           }
         ],
         "Commentaries": [
-          {
-            "title": "Hindi O.V. - Re-edited (BSI)",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Hindi/Commentaries/Hindi O.V. - Re-edited (BSI) [C].graphe"
-          },
           {
             "title": "Saral Hindi Bible",
             "type": "Commentary",
@@ -11103,12 +10752,6 @@
       "language": "Hmar",
       "categories": {
         "Bibles": [
-          {
-            "title": "Pathien Lekhabu Inthieng (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Hmar/Bibles/Pathien Lekhabu Inthieng (BSI) [B].graphe"
-          },
           {
             "title": "Pathien Lekhabu Inthieng - BSI",
             "type": "Bible",
@@ -11310,12 +10953,6 @@
             "path": "Hungarian/Bibles/Magyar Bibliatársulat új fordítású Bibliája [B].graphe"
           },
           {
-            "title": "Magyar Újfordítású Biblia",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Hungarian/Bibles/Magyar Újfordítású Biblia.graphe"
-          },
-          {
             "title": "Névtelen Biblia Strong's számokkal, morfológiai kódokkal, Jézus beszéd",
             "type": "Bible",
             "extension": ".graphe",
@@ -11393,12 +11030,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Hungarian/Commentaries/Magyar Bibliatársulat új fordítású Bibliája [C].graphe"
-          },
-          {
-            "title": "Magyarázó jegyzetek a Bibliához Evangéliumi Kiadó, 1993, Scofield",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Hungarian/Commentaries/Magyarázó jegyzetek a Bibliához Evangéliumi Kiadó, 1993, Scofield.graphe"
           }
         ],
         "Dictionaries": [
@@ -11453,12 +11084,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Hungarian/Dictionaries/Újszövetségi Fogalmak Szótára.graphe"
-          },
-          {
-            "title": "Újszövetségi bevezető",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Hungarian/Dictionaries/Újszövetségi bevezető.graphe"
           }
         ],
         "Lexicons": [
@@ -11489,19 +11114,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Hupla/Commentaries/Allah Wene Fano Wene Hupla Inane [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Hyam",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Mbyeny Jok Nom di ho Hyam Ham ma̱",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Hyam/Bibles/Mbyeny Jok Nom di ho Hyam Ham ma̱ [B].graphe"
           }
         ]
       }
@@ -11600,19 +11212,6 @@
       }
     },
     {
-      "language": "Igbo",
-      "categories": {
-        "Dictionaries": [
-          {
-            "title": "Map nile na Foto nile nke Bible",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Igbo/Dictionaries/Map nile na Foto nile nke Bible.graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Ignaciano",
       "categories": {
         "Bibles": [
@@ -11634,14 +11233,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Ilocano/Bibles/Ti Baro a Naimbag a Damag - New Good News Bible - StudioGraphēEditions.graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Dagiti Mapa ken Ladawan iti Biblia",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Ilocano/Dictionaries/Dagiti Mapa ken Ladawan iti Biblia.graphe"
           }
         ]
       }
@@ -11714,14 +11305,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Indonesian/Commentaries/Perjanjian Baru- Alkitab Mudah Dibaca [C].graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "Peta dan Foto Alkitab",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Indonesian/Dictionaries/Peta dan Foto Alkitab.graphe"
           }
         ]
       }
@@ -11828,12 +11411,6 @@
           }
         ],
         "Dictionaries": [
-          {
-            "title": "Cartine relative alla Bibbia",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Italian/Dictionaries/Cartine relative alla Bibbia.graphe"
-          },
           {
             "title": "Dizionario Italiano-Inglese",
             "type": "Dictionary",
@@ -12009,12 +11586,6 @@
             "path": "Japanese/Bibles/ラゲ訳聖書(ルビあり), Raguet-yaku, 1910.graphe"
           },
           {
-            "title": "リビングバイブル, Japanese Contemporary Bible, 1978",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Japanese/Bibles/リビングバイブル, Japanese Contemporary Bible, 1978 [B].graphe"
-          },
-          {
             "title": "前田護郎訳聖書, 1983",
             "type": "Bible",
             "extension": ".graphe",
@@ -12025,12 +11596,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Japanese/Bibles/口語訳聖書(ルビあり), Colloquial Japanese - Kougo-yaku, 1954-1955.graphe"
-          },
-          {
-            "title": "回復訳聖書, Recovery Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Japanese/Bibles/回復訳聖書, Recovery Version [B].graphe"
           },
           {
             "title": "塚本虎二訳聖書, 2011",
@@ -12062,12 +11627,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Japanese/Bibles/新改訳聖書 第三版, New Japanese Bible - Shinkai-yaku, 2003.graphe"
-          },
-          {
-            "title": "新改訳聖書 第二版, New Japanese Bible - Shinkai-yaku , 1973",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Japanese/Bibles/新改訳聖書 第二版, New Japanese Bible - Shinkai-yaku , 1973.graphe"
           },
           {
             "title": "新改訳聖書, New Japanese Bible - Shinkai-yaku, 1965",
@@ -12116,18 +11675,6 @@
             "path": "Japanese/Commentaries/リビングバイブル, Japanese Contemporary Bible, 1978 [C].graphe"
           },
           {
-            "title": "前田護郎訳聖書, 1983",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Japanese/Commentaries/前田護郎訳聖書, 1983 [C].graphe"
-          },
-          {
-            "title": "回復訳聖書, Recovery Version",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Japanese/Commentaries/回復訳聖書, Recovery Version [C].graphe"
-          },
-          {
             "title": "正之訳：グノーモン新約聖書註解（ベンゲル）",
             "type": "Commentary",
             "extension": ".graphe",
@@ -12142,12 +11689,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Japanese/Dictionaries/日本語（漢字） - 英語辞書.graphe"
-          },
-          {
-            "title": "聖書の地図写真",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Japanese/Dictionaries/聖書の地図写真.graphe"
           },
           {
             "title": "聖書地図 (JBS1956)",
@@ -12570,12 +12111,6 @@
             "path": "Kannada/Bibles/ಇಂಡಿಯನ್ ರಿವೈಜ್ಡ್ ವರ್ಸನ್ (IRV) - ಕನ್ನಡ - 2019 [B].graphe"
           },
           {
-            "title": "ಕ್ರೈಸ್ತರ ಧರ್ಮಗ್ರಂಥ, Kannada Bible- Easy-to-Read Version, 2007",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Kannada/Bibles/ಕ್ರೈಸ್ತರ ಧರ್ಮಗ್ರಂಥ, Kannada Bible- Easy-to-Read Version, 2007.graphe"
-          },
-          {
             "title": "ರೈಸ್ತರ ಧರ್ಮಗ್ರಂಥ, Kannada Bible",
             "type": "Bible",
             "extension": ".graphe",
@@ -12663,27 +12198,6 @@
             "type": "Module",
             "extension": ".graphe",
             "path": "English/Other/Карақалпақ тилиндеги Мухаддес Китап, 2016.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Karang",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Sal in a foyu ke nzak karaŋ",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Karang/Bibles/Sal in a foyu ke nzak karaŋ [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Sal in a foyu ke nzak karaŋ",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Karang/Commentaries/Sal in a foyu ke nzak karaŋ [C].graphe"
           }
         ]
       }
@@ -12832,12 +12346,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Kikuyu/Bibles/IBUKU RĨA ŨHORO ŨRĨA MWEGA, 2014 [B].graphe"
-          },
-          {
-            "title": "Kiugo Gĩtheru Kĩa Ngai, Kĩrĩkanĩro Kĩrĩa Gĩkũrũ Na Kĩrĩa Kĩerũ, 2013",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Kikuyu/Bibles/Kiugo Gĩtheru Kĩa Ngai, Kĩrĩkanĩro Kĩrĩa Gĩkũrũ Na Kĩrĩa Kĩerũ, 2013.graphe"
           }
         ],
         "Commentaries": [
@@ -13064,18 +12572,6 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Korean American Standard Revised",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/Korean American Standard Revised.graphe"
-          },
-          {
-            "title": "Korean American Standard Revised 4th Edition",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/Korean American Standard Revised 4th Edition.graphe"
-          },
-          {
             "title": "Korean Bible (American Standard Hangul)",
             "type": "Bible",
             "extension": ".graphe",
@@ -13090,36 +12586,12 @@
             "path": "Korean/Bibles/Korean CoTrans Bible.graphe"
           },
           {
-            "title": "Korean Easy Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/Korean Easy Bible.graphe"
-          },
-          {
-            "title": "Korean Hyeondaeeo Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/Korean Hyeondaeeo Bible.graphe"
-          },
-          {
-            "title": "Korean Modern Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/Korean Modern Bible.graphe"
-          },
-          {
             "title": "Korean Rentier Bible",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Korean/Bibles/Korean Rentier Bible.graphe",
             "publisher": "Korean Bible Society",
             "summary": "This module contains the whole Bible, all 66 books, in Korean. The filename's word \"Rentier\" matches no known translation, but the sample text identifies the work as the Korean Revised Version (개역한글판, 1961) in its mixed-script form, with Sino-Korean words glossed in Hanja in parentheses. Its wording, such as \"하나님의 신은 수면에 운행하시니라\" in Genesis 1:2 and the archaic \"가라사대\", is characteristic of that version and differs from the later New Korean Revised Version. The Korean Revised Version descends from the 1911 Korean Bible and its 1938 revision, and was for decades the standard Bible of Korean Protestant churches. The Hanja glosses help students clarify the meaning of Sino-Korean theological vocabulary."
-          },
-          {
-            "title": "개역개정, New Revised Korean Version, 1998",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/개역개정, New Revised Korean Version, 1998.graphe"
           },
           {
             "title": "개역한글",
@@ -13132,12 +12604,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Korean/Bibles/공동번역, Common Translation Bible, 1977.graphe"
-          },
-          {
-            "title": "새번역, Korean New Revised Standard Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/새번역, Korean New Revised Standard Version.graphe"
           },
           {
             "title": "성경 - Korean Bible, 2010",
@@ -13154,28 +12620,10 @@
             "path": "Korean/Bibles/성경전서 새번역 (New Korean Revised Standard Version) - StudioGraphēEditions.graphe"
           },
           {
-            "title": "아가페 쉬운 성경, Agape Easy Bible, 1994",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/아가페 쉬운 성경, Agape Easy Bible, 1994.graphe"
-          },
-          {
-            "title": "우리말사랑누리집, Korean Bible (Woorimal)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/우리말사랑누리집, Korean Bible (Woorimal).graphe"
-          },
-          {
             "title": "한글판 킹제임스, Korean King James Version, 1994",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Korean/Bibles/한글판 킹제임스, Korean King James Version, 1994.graphe"
-          },
-          {
-            "title": "현대어성경, Today's Korean Version, 1991",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Korean/Bibles/현대어성경, Today's Korean Version, 1991.graphe"
           }
         ],
         "Commentaries": [
@@ -13560,18 +13008,6 @@
             "author": "Pope Clement VIII",
             "publisher": "Typographia Apostolica Vaticana",
             "summary": "The Clementine Vulgate (Biblia Sacra Vulgatæ Editionis Sixti V Pontificis Maximi jussu recognita et Clementis VIII auctoritate edita) is the official Latin Bible of the Roman Catholic Church promulgated under Pope Clement VIII in 1592, a revision of the Latin Vulgate tradition deriving largely from Jerome's late fourth-century translation. It served as the standard Catholic biblical text for liturgy, theology and scholarship until the Nova Vulgata appeared in 1979. This module contains the complete Bible in Latin, with all 66 books of the Old and New Testaments together with five deuterocanonical or other books. For students of Scripture it gives direct access to the Latin text that shaped Western theology, the Douay-Rheims translation, and centuries of patristic and medieval exegesis."
-          },
-          {
-            "title": "Nova Vulgata",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Latin/Bibles/Nova Vulgata.graphe"
-          },
-          {
-            "title": "Nova Vulgata Bibliorum Sacrorum Editio (a Papa…) - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Latin/Bibles/Nova Vulgata Bibliorum Sacrorum Editio (a Papa - StudioGraphēEditions.graphe"
           }
         ],
         "Dictionaries": [
@@ -13749,27 +13185,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Lenje/Bibles/Baibo Busansulushi Bwa Libuku Ili [B].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Lingala",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Mokanda na Bomoi, Boyokani ya sika mpe banzembo",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Lingala/Bibles/Mokanda na Bomoi, Boyokani ya sika mpe banzembo [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Mokanda na Bomoi, Boyokani ya sika mpe banzembo",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Lingala/Commentaries/Mokanda na Bomoi, Boyokani ya sika mpe banzembo [C].graphe"
           }
         ]
       }
@@ -14222,27 +13637,6 @@
       }
     },
     {
-      "language": "Maithili",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "jivən səndesh",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Maithili/Bibles/jivən səndesh [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "jivən səndesh",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Maithili/Commentaries/jivən səndesh [C].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Majang",
       "categories": {
         "Bibles": [
@@ -14385,12 +13779,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Malayalam/Bibles/മലയാളം സത്യവേദപുസ്തകം 1910 പതിപ്പ് (പരിഷ്കരിച്ച ലിപിയിൽ) [B].graphe"
-          },
-          {
-            "title": "മലയാളബൈബിള്‍-നൂതനപരിഭാഷ",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Malayalam/Bibles/മലയാളബൈബിള്‍-നൂതനപരിഭാഷ [B].graphe"
           }
         ],
         "Commentaries": [
@@ -14578,12 +13966,6 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Marathi Bible- Easy to Read, 1998",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Marathi/Bibles/Marathi Bible- Easy to Read, 1998.graphe"
-          },
-          {
             "title": "मराठी बायबल",
             "type": "Bible",
             "extension": ".graphe",
@@ -14758,27 +14140,6 @@
       }
     },
     {
-      "language": "Medumba",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "NTSHOB NSI",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Medumba/Bibles/NTSHOB NSI [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "NTSHOB NSI",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Medumba/Commentaries/NTSHOB NSI [C].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Meru",
       "categories": {
         "Bibles": [
@@ -14807,19 +14168,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Meru/Commentaries/NTETO INJEGA CIA MURUNGU KIRI ANTU BONTHE CATHOLIC EDITION [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Mewari",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "नुवो नेम (मेवड़ी नया नियम)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Mewari/Bibles/नुवो नेम (मेवड़ी नया नियम) [B].graphe"
           }
         ]
       }
@@ -15020,19 +14368,6 @@
       }
     },
     {
-      "language": "Monsang Naga",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Ethar Ttongdeen NT (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Monsang Naga/Bibles/Ethar Ttongdeen NT (BSI) [B].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Mossi",
       "categories": {
         "Bibles": [
@@ -15100,19 +14435,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Mumuye/Bibles/Nyaa Shɔɔ Ɓɔɔ Laa a Ɓɛɛ.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Muong",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Tin Thốch Lènh cho mõl Mường 2020",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Muong/Bibles/Tin Thốch Lènh cho mõl Mường 2020 [B].graphe"
           }
         ]
       }
@@ -15426,12 +14748,6 @@
         ],
         "Commentaries": [
           {
-            "title": "Nepali Holy Bible- Easy-to-Read Version - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Nepali/Commentaries/Nepali Holy Bible- Easy-to-Read Version - StudioOneEditions [C].graphe"
-          },
-          {
             "title": "सरल नेपाली पवित्र बाइबल",
             "type": "Commentary",
             "extension": ".graphe",
@@ -15601,12 +14917,6 @@
       "language": "North Ndebele",
       "categories": {
         "Bibles": [
-          {
-            "title": "IBhayibhili Elingcwele 2006",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "North Ndebele/Bibles/IBhayibhili Elingcwele 2006.graphe"
-          },
           {
             "title": "iBhayibhili Elingcwele 1978",
             "type": "Bible",
@@ -15946,12 +15256,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Odia/Bibles/ଓଡିଆ ବାଇବେଲ [B].graphe"
-          },
-          {
-            "title": "ପବିତ୍ର ବାଇବଲ (Re-edited) - (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Odia/Bibles/ପବିତ୍ର ବାଇବଲ (Re-edited) - (BSI).graphe"
           }
         ],
         "Commentaries": [
@@ -16477,12 +15781,6 @@
             "path": "Polish/Bibles/Biblia Lubelska, 2006.graphe"
           },
           {
-            "title": "Biblia Paulistów",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Biblia Paulistów.graphe"
-          },
-          {
             "title": "Biblia Tysiąclecia IV",
             "type": "Bible",
             "extension": ".graphe",
@@ -16505,12 +15803,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Polish/Bibles/Biblia, to jest Pismo Święte Starego i Nowego Przymierza [B].graphe"
-          },
-          {
-            "title": "Brulion Tomasza ze Zbrudzewa, 1549",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Brulion Tomasza ze Zbrudzewa, 1549.graphe"
           },
           {
             "title": "Ewangelie dla badaczy",
@@ -16564,12 +15856,6 @@
             "path": "Polish/Bibles/Nowy Testament Kowalskiego, 1956.graphe"
           },
           {
-            "title": "Nowy Testament Popowski-Wojciechowski",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Nowy Testament Popowski-Wojciechowski.graphe"
-          },
-          {
             "title": "Nowy Testament Rakowski, 1606",
             "type": "Bible",
             "extension": ".graphe",
@@ -16591,12 +15877,6 @@
             "path": "Polish/Bibles/Nowy Testament na współczesny język polski, 1991.graphe"
           },
           {
-            "title": "Nowy Testament z Perspektywy Żydowskiej",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Nowy Testament z Perspektywy Żydowskiej.graphe"
-          },
-          {
             "title": "Pięcioksiąg Mojżesza – Rab. Józef Mieses",
             "type": "Bible",
             "extension": ".graphe",
@@ -16609,18 +15889,6 @@
             "path": "Polish/Bibles/Przekład Józefa Kruszyńskiego ST, 1939.graphe",
             "author": "Józef Kruszyński",
             "summary": "A Polish translation of the Old Testament by Father Józef Kruszyński (1877–1953), Catholic biblical scholar and rector of the Catholic University of Lublin. It was published in Lublin in 1937–1939 and was made directly from the Hebrew text rather than from the Latin Vulgate, one of the first modern Polish Catholic versions to do so. This module contains the Old Testament only, in 39 books, with no New Testament. Its fairly literal rendering, as in \"utwierdzenie\" for the firmament in Genesis 1, makes it useful for comparison with the Wujek Bible and later Polish translations such as the Millennium Bible."
-          },
-          {
-            "title": "Psalmy z Biblii Greckiej w przekładzie ks. Tronma, DATE",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Psalmy z Biblii Greckiej w przekładzie ks. Tronma, DATE.graphe"
-          },
-          {
-            "title": "Psałterz - F. Aszkenazy, 1927",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/Psałterz - F. Aszkenazy, 1927.graphe"
           },
           {
             "title": "Psałterz Dawidowy przekładania Jana Kochanowskiego, 1579",
@@ -16759,18 +16027,6 @@
             "path": "Portuguese/Bibles/Almeida Revista e Atualizada, 1959.graphe"
           },
           {
-            "title": "Biblia Almeida Século 21",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Biblia Almeida Século 21 [B].graphe"
-          },
-          {
-            "title": "Biblia Hebraica Sêfer",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Biblia Hebraica Sêfer.graphe"
-          },
-          {
             "title": "Biblia Peshita Completa Novo Testamento",
             "type": "Bible",
             "extension": ".graphe",
@@ -16784,24 +16040,12 @@
             "path": "Portuguese/Bibles/Biblia Viva, 2002.graphe"
           },
           {
-            "title": "Bíblia A Mensagem",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia A Mensagem.graphe"
-          },
-          {
             "title": "Bíblia Almeida Recebida, 2011",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Portuguese/Bibles/Bíblia Almeida Recebida, 2011.graphe",
             "author": "João Ferreira de Almeida",
             "summary": "The Almeida Recebida is a Portuguese Bible in the tradition of João Ferreira de Almeida's seventeenth-century translation, revised by a Brazilian volunteer project to conform to the traditional Received Text. Its New Testament follows the Textus Receptus and its Old Testament the Hebrew Masoretic Text, with readings from critical-text Almeida revisions brought back into line with those sources. The translation follows a formal-equivalence approach while keeping the classic Almeida style in modernised Portuguese spelling. This module contains the complete Bible, all 66 books, in the 2011 edition. It is useful to Portuguese-speaking students who want a freely distributed Almeida text aligned with the Reformation-era textual base."
-          },
-          {
-            "title": "Bíblia CNBB (Nova Capa), 2002",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia CNBB (Nova Capa), 2002.graphe"
           },
           {
             "title": "Bíblia King James 1611",
@@ -16828,28 +16072,10 @@
             "path": "Portuguese/Bibles/Bíblia Sagrada — Edição Pastoral, 1990.graphe"
           },
           {
-            "title": "Bíblia Sagrada, Nova Versão Transformadora",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia Sagrada, Nova Versão Transformadora [B].graphe"
-          },
-          {
-            "title": "Bíblia Sagrada, com números Strong",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia Sagrada, com números Strong.graphe"
-          },
-          {
             "title": "Bíblia de Estudo Pentecostal, 2009",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Portuguese/Bibles/Bíblia de Estudo Pentecostal, 2009 [B].graphe"
-          },
-          {
-            "title": "Bíblia de Jerusalem, 1981",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Bíblia de Jerusalem, 1981.graphe"
           },
           {
             "title": "Bíblia de João Ferreira de Almeida, Edição de 1819",
@@ -16867,22 +16093,10 @@
             "path": "Portuguese/Bibles/Corrigida Fiel, 1753-1995.graphe"
           },
           {
-            "title": "Difusora Bíblica Franciscanos Capuchinhos",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Difusora Bíblica Franciscanos Capuchinhos.graphe"
-          },
-          {
             "title": "Holy Bible- Easy-to-Read Translation",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Portuguese/Bibles/Holy Bible- Easy-to-Read Translation [B].graphe"
-          },
-          {
-            "title": "João Ferreira de Almeida (R. A.) com Strong",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/João Ferreira de Almeida (R. A.) com Strong.graphe"
           },
           {
             "title": "Novo Testamento Judaico",
@@ -16922,39 +16136,9 @@
             "author": "João Ferreira de Almeida",
             "publisher": "Viúva de J. V. Someren",
             "summary": "This module contains the four Gospels and the Acts of the Apostles (Matthew, Mark, Luke, John, Acts) from João Ferreira de Almeida's first Portuguese translation of the New Testament, first printed in Amsterdam in 1681. Almeida, a Portuguese Reformed minister serving in the Dutch East Indies, translated from the Greek Textus Receptus while consulting Latin, Spanish, Dutch and other versions. The text preserves seventeenth-century Portuguese orthography, including the long s and archaic spellings such as \"geraçaõ\" and \"Jeſu Chriſto\". It is the ancestor of the Almeida family of Portuguese Bibles (Corrigida, Atualizada and others), which remain the most widely used Protestant Bibles in the Portuguese-speaking world. For students of Scripture it gives direct access to the earliest form of that tradition and is useful for studying the history of Portuguese Bible translation and language."
-          },
-          {
-            "title": "Revista e Atualizada Interlinear",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Revista e Atualizada Interlinear.graphe"
-          },
-          {
-            "title": "Tradução O Livro em Português Comum",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Tradução O Livro em Português Comum.graphe"
-          },
-          {
-            "title": "Tradução de João Ferreira de Almeida (Versão Revista e Atualizada, grafia brasileira) com Strong",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Tradução de João Ferreira de Almeida (Versão Revista e Atualizada, gra.graphe"
           }
         ],
         "Commentaries": [
-          {
-            "title": "Apocalipse Versículo Por Versículo, 2005",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Apocalipse Versículo Por Versículo, 2005.graphe"
-          },
-          {
-            "title": "Biblia Almeida Século 21",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Biblia Almeida Século 21 [C].graphe"
-          },
           {
             "title": "Bíblia Livre - Nestle 1904",
             "type": "Commentary",
@@ -16968,64 +16152,10 @@
             "path": "Portuguese/Commentaries/Bíblia Livre - Textus Receptus [C].graphe"
           },
           {
-            "title": "Bíblia Sagrada, Nova Versão Transformadora",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Bíblia Sagrada, Nova Versão Transformadora [C].graphe"
-          },
-          {
-            "title": "Bíblia de Estudo LTT 2018",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Bíblia de Estudo LTT 2018 [C].graphe"
-          },
-          {
             "title": "Bíblia de Estudo Pentecostal, 2009",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Portuguese/Commentaries/Bíblia de Estudo Pentecostal, 2009 [C].graphe"
-          },
-          {
-            "title": "Bíblia de Estudo Pentencostal",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Bíblia de Estudo Pentencostal.graphe"
-          },
-          {
-            "title": "Comentario Champlin - Antigo e Novo Testamento",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentario Champlin - Antigo e Novo Testamento.graphe"
-          },
-          {
-            "title": "Comentário Biblia de Genebra",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário Biblia de Genebra.graphe"
-          },
-          {
-            "title": "Comentário Bíblico Beacon",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário Bíblico Beacon.graphe"
-          },
-          {
-            "title": "Comentário Bíblico Moody",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário Bíblico Moody.graphe"
-          },
-          {
-            "title": "Comentário Bíblico NVI - Antigo e Novo Testamento - F. F. Bruce",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário Bíblico NVI - Antigo e Novo Testamento - F. F. Bruce.graphe"
-          },
-          {
-            "title": "Comentário Bíblico Wesleyano",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário Bíblico Wesleyano.graphe"
           },
           {
             "title": "Comentário Bíblico de Matthew Henry (Novo Testamento)",
@@ -17034,47 +16164,11 @@
             "path": "Portuguese/Commentaries/Comentário Bíblico de Matthew Henry (Novo Testamento).graphe"
           },
           {
-            "title": "Comentário John Macarthur - NT",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário John Macarthur - NT.graphe"
-          },
-          {
-            "title": "Comentário da Biblia SHEDD",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário da Biblia SHEDD.graphe"
-          },
-          {
-            "title": "Comentário da Bíblia English Standard Version",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário da Bíblia English Standard Version.graphe"
-          },
-          {
-            "title": "Comentário da Bíblia de Estudo Almeida",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário da Bíblia de Estudo Almeida.graphe"
-          },
-          {
-            "title": "Comentário da Bíblia do Pregador Pentecostal",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário da Bíblia do Pregador Pentecostal.graphe"
-          },
-          {
             "title": "Comentário de Ellicott sobre toda a Bíblia",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Portuguese/Commentaries/Comentário de Ellicott sobre toda a Bíblia.graphe",
             "summary": "Charles John Ellicott (1819–1905) foi um teólogo, erudito bíblico e bispo da Igreja da Inglaterra. Seu ministério foi profundamente marcado por sua dedicação à exegese bíblica, à educação eclesiástica e à preservação da ortodoxia doutrinária anglicana durante um período de intenso debate teológico."
-          },
-          {
-            "title": "Comentário de Francis Davidson",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário de Francis Davidson.graphe"
           },
           {
             "title": "Comentário de Joseph Sutcliffe sobre o Antigo e o Novo Testamento",
@@ -17092,12 +16186,6 @@
             "path": "Portuguese/Commentaries/Comentário de Peter Pett sobre a Bíblia.graphe"
           },
           {
-            "title": "Comentário de Warren W. Wiersbe - Conciso",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário de Warren W. Wiersbe - Conciso.graphe"
-          },
-          {
             "title": "Comentário do Evangelho de João por John Gill",
             "type": "Commentary",
             "extension": ".graphe",
@@ -17106,23 +16194,11 @@
             "summary": "This module contains a Portuguese translation of John Gill's commentary on the Gospel of John, drawn from his Exposition of the New Testament, first published in London in 1746–1748. The file holds 200 commentary entries, beginning with the prologue of John 1 (\"In the beginning was the Word\"). Gill, an eighteenth-century English Particular Baptist pastor and theologian, comments verse by verse and phrase by phrase, with a strongly Calvinistic doctrinal emphasis on matters such as the eternity, distinct personality and deity of Christ. His exposition is noted for its extensive use of rabbinic and other ancient Jewish sources to illuminate the text. It remains useful to students of Scripture who want a detailed, doctrinally rich, classic Reformed Baptist reading of the Fourth Gospel."
           },
           {
-            "title": "Comentário do N.T. Barclay",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentário do N.T. Barclay.graphe"
-          },
-          {
             "title": "Comentários \"Horae Homileticae\" de Charles Simeon",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Portuguese/Commentaries/Comentários \"Horae Homileticae\" de Charles Simeon.graphe",
             "summary": "Os comentários Horae Homileticae de Charles Simeon são um comentário abrangente sobre toda a Bíblia, publicado em vários volumes, que oferece esboços de sermões e exposições scripturais para pregadores e leigos. A obra visa instruir sobre a composição de sermões e a aplicação da Bíblia à vida…"
-          },
-          {
-            "title": "Comentários da Bíblia Diario Viver",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Comentários da Bíblia Diario Viver.graphe"
           },
           {
             "title": "Comentários dos Evangelhos - John Charles Ryle - Traduzido via Google",
@@ -17143,18 +16219,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Portuguese/Commentaries/Holy Bible- Easy-to-Read Translation [C].graphe"
-          },
-          {
-            "title": "Lucas - O Evangelho em Carne e Osso - Flavio Gouvea de Oliveira",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Lucas - O Evangelho em Carne e Osso - Flavio Gouvea de Oliveira.graphe"
-          },
-          {
-            "title": "Manual de Duvidas Enigmas e Contradições Bíblicas",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Portuguese/Commentaries/Manual de Duvidas Enigmas e Contradições Bíblicas.graphe"
           },
           {
             "title": "Mensagem dos Profetas Menores",
@@ -17191,22 +16255,10 @@
         ],
         "Dictionaries": [
           {
-            "title": "Almeida Links",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Portuguese/Dictionaries/Almeida Links.graphe"
-          },
-          {
             "title": "Babylon Portuguese-English",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Portuguese/Dictionaries/Babylon Portuguese-English.graphe"
-          },
-          {
-            "title": "Bíblia de Estudo Pentecostal, 2009",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Portuguese/Dictionaries/Bíblia de Estudo Pentecostal, 2009 [D].graphe"
           },
           {
             "title": "Dicionario Portugues",
@@ -17219,12 +16271,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Portuguese/Dictionaries/Dicionário da Bíblia de Almeida.graphe"
-          },
-          {
-            "title": "Dicionário de Jesus e Evangelhos",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Portuguese/Dictionaries/Dicionário de Jesus e Evangelhos.graphe"
           },
           {
             "title": "Português Inglês dicionário",
@@ -17431,12 +16477,6 @@
             "path": "Quechua/Bibles/Mushog Testamento nisqa Kichwapi traducción - StudioGraphēEditions [B].graphe"
           },
           {
-            "title": "Quechua Ambo-Pasco New Testament",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Quechua/Bibles/Quechua Ambo-Pasco New Testament [B].graphe"
-          },
-          {
             "title": "Quechua Ayacucho Bible 1987",
             "type": "Bible",
             "extension": ".graphe",
@@ -17467,12 +16507,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Quechua/Commentaries/DIOSPA QHELQACHISQAN DEUTEROCANONICAL [C].graphe"
-          },
-          {
-            "title": "Quechua Ambo-Pasco New Testament",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Quechua/Commentaries/Quechua Ambo-Pasco New Testament [C].graphe"
           },
           {
             "title": "Quechua Ayacucho Bible 1987",
@@ -17532,27 +16566,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Rampi/Commentaries/Boo Mangkolehi- Suraꞌ Pewaliana hante Podandia Wolaꞌ [C].graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Ranglong",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Dankit Athar Le SAM (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Ranglong/Bibles/Dankit Athar Le SAM (BSI) [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Dankit Athar Le SAM (BSI)",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Ranglong/Commentaries/Dankit Athar Le SAM (BSI) [C].graphe"
           }
         ]
       }
@@ -18016,12 +17029,6 @@
             "path": "Romany/Bibles/I Biblija ki Arli romani čhib [B].graphe"
           },
           {
-            "title": "O Debleskro Lab 2024 (Sinte-Manouche)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Romany/Bibles/O Debleskro Lab 2024 (Sinte-Manouche) [B].graphe"
-          },
-          {
             "title": "Romski prevod Novog zaveta - Srbija",
             "type": "Bible",
             "extension": ".graphe",
@@ -18064,12 +17071,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Romany/Commentaries/I Biblija ki Arli romani čhib [C].graphe"
-          },
-          {
-            "title": "O Debleskro Lab 2024 (Sinte-Manouche)",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Romany/Commentaries/O Debleskro Lab 2024 (Sinte-Manouche) [C].graphe"
           },
           {
             "title": "Библия - Пэ Балтитко Романи чиб (Романэс) 2019",
@@ -18115,27 +17116,6 @@
       }
     },
     {
-      "language": "Rongmei Naga",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "NTHANMEI BAIBAL (Revised) - BSI",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Rongmei Naga/Bibles/NTHANMEI BAIBAL (Revised) - BSI [B].graphe"
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "NTHANMEI BAIBAL (Revised) - BSI",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Rongmei Naga/Commentaries/NTHANMEI BAIBAL (Revised) - BSI [C].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Rotokas",
       "categories": {
         "Bibles": [
@@ -18144,19 +17124,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Rotokas/Bibles/Airepa Vae Reo Ovoi.graphe"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Rukai",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Ngudradreadrekadhane Ka Sisiu 魯凱語聖經",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Rukai/Bibles/Ngudradreadrekadhane Ka Sisiu 魯凱語聖經 [B].graphe"
           }
         ]
       }
@@ -18275,12 +17242,6 @@
             "path": "Russian/Bibles/Библия. Уточненный синодальный перевод, 2012.graphe"
           },
           {
-            "title": "Восточный перевод, версия для Таджикистана, 2013",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Russian/Bibles/Восточный перевод, версия для Таджикистана, 2013 [B].graphe"
-          },
-          {
             "title": "Евангелия Лутковского",
             "type": "Bible",
             "extension": ".graphe",
@@ -18300,12 +17261,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Russian/Bibles/Еврейские Писания Макария - Новый Завет Кассиана.graphe"
-          },
-          {
-            "title": "Еврейский Новый Завет в переводе и комментариях Давида Стерна",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Russian/Bibles/Еврейский Новый Завет в переводе и комментариях Давида Стерна [B].graphe"
           },
           {
             "title": "Еврейский Новый Завет, 1989",
@@ -18376,12 +17331,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Russian/Bibles/Новый Завет \"Жемчужина\" [B].graphe"
-          },
-          {
-            "title": "Новый Завет (восстановленный перевод)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Russian/Bibles/Новый Завет (восстановленный перевод).graphe"
           },
           {
             "title": "Новый Завет Жуковского, 1895",
@@ -18577,12 +17526,6 @@
         ],
         "Commentaries": [
           {
-            "title": "Charles Rose Commentaries",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Charles Rose Commentaries.graphe"
-          },
-          {
             "title": "New Testament Epistles in the translation of Andre - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -18633,22 +17576,10 @@
             "path": "Russian/Commentaries/Библейские переводы Андрея Десницкого [C].graphe"
           },
           {
-            "title": "Библейский культурно-исторический комментарий",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Библейский культурно-исторический комментарий [C].graphe"
-          },
-          {
             "title": "Библейский культурно-исторический комментарий. НЗ, Кинер",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Russian/Commentaries/Библейский культурно-исторический комментарий. НЗ, Кинер.graphe"
-          },
-          {
-            "title": "Библейский справочник Геллея",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Библейский справочник Геллея.graphe"
           },
           {
             "title": "Библия (Синодальный перевод)",
@@ -18670,18 +17601,6 @@
             "path": "Russian/Commentaries/Библия Менге на русском [C].graphe",
             "author": "Hermann Menge",
             "summary": "This module contains the footnotes, not the Scripture text, of a Russian rendering of the German Bible translation by the classical philologist Hermann Menge (1841–1939), first published in Stuttgart in 1926. It holds 1,732 commentary rows, and the sample consists largely of brief cross-references to other passages (\"ср.\", i.e. \"compare\"). Menge's original notes also offer alternative renderings and short clarifications, reflecting his philologically careful approach. The book abbreviations preserve traces of the German original, for example \"1Мо\" for Genesis (1 Mose) and \"1Сам\" for 1 Samuel. The translator and edition of the Russian version are not identified in the module. The notes are useful to students who want to follow Menge's parallel passages alongside the companion translation text."
-          },
-          {
-            "title": "Библия говорит сегодня",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Библия говорит сегодня.graphe"
-          },
-          {
-            "title": "Библия для нашей жизни. Новый Завет, 1999",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Библия для нашей жизни. Новый Завет, 1999.graphe"
           },
           {
             "title": "Библия каноническая в русском переводе, 1990",
@@ -18709,29 +17628,11 @@
             "summary": "Святые Отцы и Учителя Церкви. Толкования."
           },
           {
-            "title": "Восточный перевод, версия для Таджикистана, 2013",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Восточный перевод, версия для Таджикистана, 2013 [C].graphe"
-          },
-          {
             "title": "Григорий Двоеслов свт. (ок. 540 — 604)",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Russian/Commentaries/Григорий Двоеслов свт. (ок. 540 — 604).graphe",
             "summary": "Святые Отцы и Учителя Церкви. Толкования."
-          },
-          {
-            "title": "Еврейский Новый Завет в переводе и комментариях Давида Стерна",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Еврейский Новый Завет в переводе и комментариях Давида Стерна [C].graphe"
-          },
-          {
-            "title": "Еврейский Новый Завет, 1989",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Еврейский Новый Завет, 1989 [C].graphe"
           },
           {
             "title": "Ефрем Сирин прп. (ок. 306 — 373)",
@@ -18797,12 +17698,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Russian/Commentaries/Комментарии Нового Завета Кулакова.graphe"
-          },
-          {
-            "title": "Комментарии для Нового русского перевода, 2010",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Комментарии для Нового русского перевода, 2010.graphe"
           },
           {
             "title": "Комментарии к Еврейскому Новому Завету",
@@ -18986,12 +17881,6 @@
             "author": "Various Church Fathers and Teachers of the Church; compiled by Ekzeget.ru",
             "publisher": "Экзегет.ру (Ekzeget.ru)",
             "summary": "A Russian-language compilation of patristic commentary drawn from the Orthodox exegetical website Ekzeget.ru, containing 14,166 commentary entries keyed to Scripture passages. Each entry is headed by the name of a Father or Teacher of the Church, such as the hieromartyr Irenaeus of Lyons or Saint Theophilus of Antioch, followed by an excerpt from his writings bearing on the passage. The sampled entries treat the creation account in Genesis, citing Moses and the opening verses on the earth, the darkness and the Spirit of God over the water. The collection works as a catena, setting several ancient voices side by side on the same text rather than offering a single author's exposition. It is useful to students who want to see how the early Church and the Eastern Orthodox tradition read Scripture."
-          },
-          {
-            "title": "Священное Писание, Восточный перевод, 2009",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Священное Писание, Восточный перевод, 2009 [C].graphe"
           },
           {
             "title": "Сергей Аверинцев- Евангелия. Книга Иова. Псалмы.",
@@ -19203,12 +18092,6 @@
             "path": "Russian/Dictionaries/Библейский атлас- (Цветные карты к Синодальному - StudioGraphēEditions.graphe"
           },
           {
-            "title": "Библейский культурно-исторический комментарий",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Библейский культурно-исторический комментарий [D].graphe"
-          },
-          {
             "title": "Библейский словарь Гёце",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -19227,18 +18110,6 @@
             "path": "Russian/Dictionaries/Библейский энциклопедический словарь. Э. Нюстрем. 1868. (изд. пересм..graphe",
             "author": "Erik Nyström",
             "summary": "This is the Russian edition of the Bible dictionary by the Swedish scholar and missionary Erik Nyström, first published in Swedish in 1868 as \"Biblisk ordbok\" and offered here in a revised and corrected Russian text. This module contains 2,718 dictionary entries covering biblical persons, places, peoples, customs, objects and theological terms, from Aaron onwards. Entries are concise, explain the meanings of Hebrew names, and point to supporting Scripture passages. The work takes a conservative, evangelical approach and has long been one of the most widely used single-volume Bible dictionaries among Russian-speaking Protestant readers. It serves students of Scripture as a quick reference for historical, geographical and cultural background."
-          },
-          {
-            "title": "Большой библейский словарь, Элуэлл У., Камфорт Ф., 2005",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Большой библейский словарь, Элуэлл У., Камфорт Ф., 2005.graphe"
-          },
-          {
-            "title": "Еврейский Новый Завет, 1989",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Еврейский Новый Завет, 1989 [D].graphe"
           },
           {
             "title": "Значение библейских имён",
@@ -19304,12 +18175,6 @@
             "extension": ".graphe",
             "path": "Russian/Dictionaries/Симфония Синодального перевода Библии.graphe",
             "summary": "В нашей симфонии насчитывается 49 856 слов, которые указывают более чем на 500 000 мест в Писании. Симфония построена на синодальном переводе Библии, в который включено 77 книг, 39 канонических книг Ветхого Завета, 27 книг Нового Завета и 11 второканонических книг. Библейская симфония берет свое…"
-          },
-          {
-            "title": "Симфония Тематическая (Zondervan)",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Russian/Dictionaries/Симфония Тематическая (Zondervan).graphe"
           },
           {
             "title": "Словарь Библейского Богословия. Брюссель",
@@ -19726,14 +18591,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Samoan/Bibles/O LE TUSI PAIA.graphe"
-          }
-        ],
-        "Dictionaries": [
-          {
-            "title": "O Faafanua ma Ata Faatusi Paia",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Samoan/Dictionaries/O Faafanua ma Ata Faatusi Paia.graphe"
           }
         ]
       }
@@ -20248,19 +19105,6 @@
       }
     },
     {
-      "language": "Simte",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Thuhun Thah (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Simte/Bibles/Thuhun Thah (BSI).graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Sindhi سنڌي",
       "categories": {
         "Bibles": [
@@ -20563,19 +19407,6 @@
       }
     },
     {
-      "language": "Southern Rengma Naga",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "KENSHÜN LESÜ Naga (S) CL Bible (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Southern Rengma Naga/Bibles/KENSHÜN LESÜ Naga (S) CL Bible (BSI).graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Southwest Gbaya",
       "categories": {
         "Bibles": [
@@ -20615,12 +19446,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Spanish/Bibles/Biblia Septuaginta al Español (LXX).graphe"
-          },
-          {
-            "title": "Biblia Textual IV edición | BTX IV",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Biblia Textual IV edición | BTX IV [B].graphe"
           },
           {
             "title": "Biblia Universidad de Jerusalem",
@@ -20719,18 +19544,6 @@
             "path": "Spanish/Bibles/Jünemann Septuaginta en español.graphe"
           },
           {
-            "title": "La Biblia Peshita",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/La Biblia Peshita.graphe"
-          },
-          {
-            "title": "La Biblia Textual",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/La Biblia Textual.graphe"
-          },
-          {
             "title": "La Biblia Textual 3a Edicion",
             "type": "Bible",
             "extension": ".graphe",
@@ -20741,12 +19554,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Spanish/Bibles/La Biblia del Oso, 1569.graphe"
-          },
-          {
-            "title": "La Santa Biblia Reina-Valera con números Strong, 1960",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/La Santa Biblia Reina-Valera con números Strong, 1960.graphe"
           },
           {
             "title": "La Torah",
@@ -20768,34 +19575,10 @@
             "path": "Spanish/Bibles/NA27 interlineal griego-español.graphe"
           },
           {
-            "title": "NT Traducción Contemporánea de la Biblia",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/NT Traducción Contemporánea de la Biblia [B].graphe"
-          },
-          {
-            "title": "Nueva Biblia de las Américas",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Nueva Biblia de las Américas [B].graphe"
-          },
-          {
             "title": "Nueva Reina Valera",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Spanish/Bibles/Nueva Reina Valera.graphe"
-          },
-          {
-            "title": "Nueva Versión Internacional (Castellano) 2017",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Nueva Versión Internacional (Castellano) 2017 [B].graphe"
-          },
-          {
-            "title": "Peshita (Nuevo Testamento)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Peshita (Nuevo Testamento).graphe"
           },
           {
             "title": "Reina Valera 1858 (Nuevo Testamento)",
@@ -20811,12 +19594,6 @@
             "author": "Casiodoro de Reina; Cipriano de Valera; revised by Lorenzo Lucena Pedrosa",
             "publisher": "Oxford University Press, for the Society for Promoting Christian Knowledge",
             "summary": "The Reina-Valera 1862 is a Spanish Bible containing all 66 books of the Old and New Testaments. It is a revision of the classic Protestant translation by Casiodoro de Reina (1569) as revised by Cipriano de Valera (1602). The revision is generally attributed to Lorenzo Lucena Pedrosa and was printed at the Oxford University Press for the Society for Promoting Christian Knowledge. It modernised spelling and some vocabulary while keeping much of the old Valera wording, such as \"desadornada y vacía\" and \"extendimiento\" in Genesis 1. It is useful to Scripture students as a witness to the nineteenth-century Reina-Valera text before the later 1865, 1909 and 1960 revisions."
-          },
-          {
-            "title": "Reina Valera Actualizada, 1989",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Reina Valera Actualizada, 1989.graphe"
           },
           {
             "title": "Reina Valera Antigua 1602",
@@ -20934,12 +19711,6 @@
             "path": "Spanish/Bibles/Versión Biblia Libre [B].graphe"
           },
           {
-            "title": "Versión Israelita Nazarena",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Spanish/Bibles/Versión Israelita Nazarena.graphe"
-          },
-          {
             "title": "Versión oficial de la Conferencia Episcopal Española. Edición Popular,",
             "type": "Bible",
             "extension": ".graphe",
@@ -20968,12 +19739,6 @@
             "path": "Spanish/Commentaries/BCS Biblia Comentada.graphe"
           },
           {
-            "title": "BDI La Biblia De Israel - Genesis",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/BDI La Biblia De Israel - Genesis.graphe"
-          },
-          {
             "title": "Biblia Lenguaje Básico",
             "type": "Commentary",
             "extension": ".graphe",
@@ -20986,18 +19751,6 @@
             "path": "Spanish/Commentaries/Biblia Reina Valera 1909 [C].graphe"
           },
           {
-            "title": "Biblia Textual IV edición | BTX IV",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Biblia Textual IV edición | BTX IV [C].graphe"
-          },
-          {
-            "title": "Biblia de Estudio Ryrie, 1991",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Biblia de Estudio Ryrie, 1991.graphe"
-          },
-          {
             "title": "Biblia del Oso 1573",
             "type": "Commentary",
             "extension": ".graphe",
@@ -21007,24 +19760,12 @@
             "summary": "This module contains the marginal notes and cross-references of the Biblia del Oso, not the Bible text itself, in 19,562 commentary rows. The Biblia del Oso was the first complete Spanish Bible translated from the original languages, prepared by the Spanish Reformer Casiodoro de Reina and first printed at Basel in 1569; this module is labelled with the date 1573. The notes are given in the original sixteenth-century Spanish orthography and consist of parallel Scripture references, including references to deuterocanonical books such as Ecclesiasticus, together with literal renderings of the Hebrew (marked \"Heb.\"), alternative translations, and brief explanatory glosses (marked \"Q. d.\", \"quiere decir\"). They show Reina's translation choices and exegetical reasoning, and are useful to students of the Spanish Bible's history and of the Reina-Valera tradition that descends from it."
           },
           {
-            "title": "Bosquejos expositivos de la Biblia - Warren W. Wiersbe",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Bosquejos expositivos de la Biblia - Warren W. Wiersbe.graphe"
-          },
-          {
             "title": "Comentario Al NT Por Partain – Reeves",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Spanish/Commentaries/Comentario Al NT Por Partain – Reeves.graphe",
             "author": "Wayne Partain; Bill H. Reeves",
             "summary": "A Spanish-language verse-by-verse commentary on the New Testament written by Wayne Partain and Bill H. Reeves, long-time evangelists among Spanish-speaking churches of Christ. This module contains 6,757 commentary entries and opens with Matthew's genealogy of Jesus, explaining it as proof that he was the Messiah descended from Abraham and David. The notes quote phrases of the text and explain them in plain language, with heavy cross-referencing to other passages of Scripture. The approach is conservative and expository, with attention to doctrinal and practical application. It is widely circulated in Spanish Bible software as a study aid for preachers, teachers and students of the New Testament."
-          },
-          {
-            "title": "Comentario Al Nuevo Testamento de William Barclay",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Al Nuevo Testamento de William Barclay.graphe"
           },
           {
             "title": "Comentario Al Texto Griego del Nuevo Testamento, A.T. Robertson",
@@ -21046,46 +19787,16 @@
             "summary": "Comentario Biblia Jünemann Septuaginta LXX es Catolica"
           },
           {
-            "title": "Comentario Bíblico Adventista",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Bíblico Adventista.graphe"
-          },
-          {
-            "title": "Comentario Bíblico Beacon",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Bíblico Beacon.graphe"
-          },
-          {
-            "title": "Comentario Bíblico Mundo Hispano",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Bíblico Mundo Hispano.graphe"
-          },
-          {
             "title": "Comentario Bíblico de Matthew Henry, 1999",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Spanish/Commentaries/Comentario Bíblico de Matthew Henry, 1999.graphe"
           },
           {
-            "title": "Comentario Bíblico de William MacDonald",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Bíblico de William MacDonald.graphe"
-          },
-          {
             "title": "Comentario Conferencia Episcopal Española 2011 (CEE2011)",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Spanish/Commentaries/Comentario Conferencia Episcopal Española 2011 (CEE2011).graphe"
-          },
-          {
-            "title": "Comentario Del Nuevo Testamento Versión Recobro",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario Del Nuevo Testamento Versión Recobro.graphe"
           },
           {
             "title": "Comentario Jamieson-Fausset-Brown",
@@ -21103,46 +19814,10 @@
             "path": "Spanish/Commentaries/Comentario al Nuevo Testamento, que presenta la nueva edición española.graphe"
           },
           {
-            "title": "Comentario biblia textual",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario biblia textual.graphe"
-          },
-          {
-            "title": "Comentario de la Biblia Plenitud",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentario de la Biblia Plenitud.graphe"
-          },
-          {
-            "title": "Comentarios de Elena G. White",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentarios de Elena G. White.graphe"
-          },
-          {
-            "title": "Comentarios de la Biblia del Diario Vivir",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Comentarios de la Biblia del Diario Vivir.graphe"
-          },
-          {
-            "title": "El Codigo Real - Nuevo Testamento Textual Hebraico, 2008",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/El Codigo Real - Nuevo Testamento Textual Hebraico, 2008.graphe"
-          },
-          {
             "title": "El Nuevo Testamento, Versión Biblia Libre",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Spanish/Commentaries/El Nuevo Testamento, Versión Biblia Libre [C].graphe"
-          },
-          {
-            "title": "Escrituras del Nombre Verdadero - Notas",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Escrituras del Nombre Verdadero - Notas.graphe"
           },
           {
             "title": "Introducción a la Reina-Valera 1960",
@@ -21157,12 +19832,6 @@
             "extension": ".graphe",
             "path": "Spanish/Commentaries/J. L. Flores - Estudios personales sobre Colosenses.graphe",
             "summary": "Estudios personales sobre Colosenses is a Spanish-language commentary by J. L. Flores on Paul's Epistle to the Colossians. The module contains 96 commentary entries that work through the letter passage by passage, beginning with the greeting from Paul and Timothy in Colossians 1:1. The author explains the meaning of names and key Greek terms (for example, the word for \"saints\" as \"set apart\") and supports his remarks with many cross-references to Acts, the Psalms and other Pauline epistles. Its approach is that of a personal, devotional-expository study rather than a technical critical commentary, making it useful to Spanish-speaking students and teachers wanting an accessible verse-level guide to Colossians."
-          },
-          {
-            "title": "La Biblia Textual 2a Edicion",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/La Biblia Textual 2a Edicion.graphe"
           },
           {
             "title": "La Biblia Textual 3a Edicion, 2010",
@@ -21193,42 +19862,12 @@
             "summary": "Los Evangelios Explicados is the Spanish translation of J.C. Ryle's Expository Thoughts on the Gospels, a devotional and expository commentary first published in English between 1856 and 1873. Ryle, the first Anglican Bishop of Liverpool, works through the Gospel text passage by passage, drawing out a few plain doctrinal and practical lessons from each section. His approach is evangelical, pastoral and deliberately simple, written for family reading, private devotion and sermon preparation rather than technical criticism. This module contains 406 commentary entries, beginning with the opening verses of Matthew. The work remains valued by students of Scripture for its clarity, warmth and direct application."
           },
           {
-            "title": "NT Traducción Contemporánea de la Biblia",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/NT Traducción Contemporánea de la Biblia [C].graphe"
-          },
-          {
             "title": "Notas Torres Amat",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Spanish/Commentaries/Notas Torres Amat.graphe",
             "author": "Félix Torres Amat",
             "summary": "This module contains the explanatory notes that accompany the Spanish Catholic Bible translation of Félix Torres Amat, Bishop of Astorga, which was made from the Latin Vulgate and first published in Madrid in 1823–1825. It holds 1026 commentary entries, and the sample begins with the creation account in Genesis. The notes are short and numbered, clarifying the sense of the text, sometimes pointing out what the Hebrew would literally say, and drawing out doctrinal and moral points from a traditional Catholic standpoint. They also give many cross-references to parallel passages, cited here with modern Spanish book abbreviations, which suggests the text follows a later printing of the notes. For students of Scripture the notes offer a compact view of classic Spanish-language Catholic exegesis linked to one of the most widely used Spanish Bibles of the nineteenth and twentieth centuries."
-          },
-          {
-            "title": "Nueva Biblia de las Américas",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Nueva Biblia de las Américas [C].graphe"
-          },
-          {
-            "title": "Nueva Versión Internacional (Castellano) 2017",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Nueva Versión Internacional (Castellano) 2017 [C].graphe"
-          },
-          {
-            "title": "Nueva Versión Internacional - Referencias y notas",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Nueva Versión Internacional - Referencias y notas.graphe"
-          },
-          {
-            "title": "Nuevo Comentario Bíblico Siglo Veintiuno",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Spanish/Commentaries/Nuevo Comentario Bíblico Siglo Veintiuno.graphe"
           },
           {
             "title": "Reina Valera 1995 - Notas",
@@ -21269,12 +19908,6 @@
             "path": "Spanish/Dictionaries/Babylon Spanish-English.graphe"
           },
           {
-            "title": "Comentario Biblico Siglo Ventiuno",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Comentario Biblico Siglo Ventiuno.graphe"
-          },
-          {
             "title": "Concordancia Biblica",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -21292,30 +19925,6 @@
             "extension": ".graphe",
             "path": "Spanish/Dictionaries/Diccionario Apologético.graphe",
             "summary": "Diccionario Apologético is a short Spanish-language apologetics dictionary of 47 entries, arranged alphabetically by topic. The visible entries (\"Abuso Sexual\", \"Acupuntura\") show that it treats contemporary moral, pastoral and spiritual questions, including alternative practices, from a Christian standpoint. Entries may open with an etymology and a brief definition before giving a pastoral and doctrinal assessment, and some cite modern statistics (for example, from 2002). The style and wording resemble the Catholic apologetics articles published online by corazones.org, though the module names no compiler or source, so this attribution is unconfirmed. It is useful to students as a brief topical guide for evaluating present-day issues in the light of Christian faith."
-          },
-          {
-            "title": "Diccionario Biblico Adventista",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario Biblico Adventista.graphe"
-          },
-          {
-            "title": "Diccionario Biblico de las Américas 2000 Indice de Topicos",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario Biblico de las Américas 2000 Indice de Topicos.graphe"
-          },
-          {
-            "title": "Diccionario Bíblico Arqueológico - Charles Pfeiffer",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario Bíblico Arqueológico - Charles Pfeiffer.graphe"
-          },
-          {
-            "title": "Diccionario Bíblico Holman",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario Bíblico Holman.graphe"
           },
           {
             "title": "Diccionario Enciclopédico Ibalpe 2004",
@@ -21337,23 +19946,11 @@
             "summary": "A Spanish-language dictionary of 146 short biographical entries on people of the Bible, arranged alphabetically and beginning with figures such as Aaron, Obadiah and Abraham. Each entry summarises the person's name and its meaning, family relationships, tribe or role, and the main events of their life as told in Scripture. The approach is concise and popular rather than technical, with occasional cross-references to related material. The compiler and original print source are not identified in the module. It gives Scripture students a quick reference for placing biblical characters in context."
           },
           {
-            "title": "Diccionario Nelson",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario Nelson.graphe"
-          },
-          {
             "title": "Diccionario Nombres Segun RV 1909",
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "Spanish/Dictionaries/Diccionario Nombres Segun RV 1909.graphe",
             "summary": "A Spanish-language dictionary of biblical proper names, with spellings keyed to the Reina-Valera 1909 revision of the Spanish Bible. The module contains 4,543 entries. Each entry gives the meaning or etymological sense of a name with an abbreviated Scripture book reference, and the definitions resemble the traditional name-meaning lists of the Hitchcock's Bible Names type. Some entries, such as those for Aaron and Jeremiah, add short biographical sketches, and some pair the English form of a name with its Spanish form. The compiler is not identified in the module; the work is useful to Spanish-speaking students who want the significance of personal and place names as they appear in the Reina-Valera text."
-          },
-          {
-            "title": "Diccionario bíblico. Mundo Hispano",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario bíblico. Mundo Hispano.graphe"
           },
           {
             "title": "Diccionario de Nombres Bíblicos Hitchcock",
@@ -21363,18 +19960,6 @@
             "author": "Roswell Dwight Hitchcock",
             "publisher": "A. J. Johnson",
             "summary": "This module is a Spanish-language edition of Hitchcock's Bible Names Dictionary, compiled by the American theologian Roswell D. Hitchcock and first published in 1869 as part of Hitchcock's New and Complete Analysis of the Holy Bible. It contains 1894 entries, each giving a brief meaning for a biblical proper name, whether of a person or a place. The glosses are short etymological renderings drawn from the Hebrew, Aramaic and Greek roots of the names, such as \"God is salvation\" or \"The Lord is perfect\". The work is valued as a quick reference for the significance of names in Scripture, though its nineteenth-century etymologies should be checked against modern lexicons."
-          },
-          {
-            "title": "Diccionario de Patrística",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario de Patrística.graphe"
-          },
-          {
-            "title": "Diccionario de la Real Academia Española",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Diccionario de la Real Academia Española.graphe"
           },
           {
             "title": "Diccionario de la evangelización - Juan Esquerda Bifet Católica",
@@ -21418,24 +20003,6 @@
             "summary": "This module holds 70 entries of Spanish devotional character studies of women in Scripture, arranged by name (for example Abigail and Hagar). The wording and format match the Spanish translation of Abraham Kuyper's \"Women of the Old Testament\" and \"Women of the New Testament\" (Dutch original \"Vrouwen uit de Heilige Schrift\"); this attribution rests on the sample text, since the file names no author. Each entry opens with a key verse and a suggested Scripture reading (\"Léase\"), followed by a short meditation on the woman's character, circumstances and spiritual significance. Kuyper writes from a Reformed pastoral perspective, drawing moral and theological lessons from each life. The work is useful to Scripture students for biographical study, teaching and devotional reading."
           },
           {
-            "title": "Nueva Concordancia Strong Exhaustiva",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Nueva Concordancia Strong Exhaustiva.graphe"
-          },
-          {
-            "title": "Nuevo Diccionario Biblico Alfonso Lockward",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Nuevo Diccionario Biblico Alfonso Lockward.graphe"
-          },
-          {
-            "title": "Nuevo Diccionario Bíblico Vila-Escuaín",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Spanish/Dictionaries/Nuevo Diccionario Bíblico Vila-Escuaín.graphe"
-          },
-          {
             "title": "Sinónimos y antónimos TIME LIFE",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -21470,29 +20037,11 @@
         ],
         "Lexicons": [
           {
-            "title": "Barclay Palabras Griegas del Nuevo Testamento",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Barclay Palabras Griegas del Nuevo Testamento.graphe"
-          },
-          {
             "title": "Compendio del Diccionario Teológico del Nuevo Testamento",
             "type": "Lexicon",
             "extension": ".graphe",
             "path": "Spanish/Lexicons/Compendio del Diccionario Teológico del Nuevo Testamento.graphe",
             "summary": "Gerhard Kittel y Gerhard Friedrich , editores en alemán Geoffrey W. Bromiley, traductor al inglés Compendio del Diccionario teológico Del Nuevo Testamento"
-          },
-          {
-            "title": "Diccionario Expositivo de Palabras del Antiguo Testamento Exhaustivo d",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario Expositivo de Palabras del Antiguo Testamento Exhaustivo d.graphe"
-          },
-          {
-            "title": "Diccionario Expositivo de Palabras del Nuevo Testamento Exhaustivo de",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario Expositivo de Palabras del Nuevo Testamento Exhaustivo de.graphe"
           },
           {
             "title": "Diccionario Strong ampliado en el ámbito filológico",
@@ -21503,40 +20052,10 @@
             "summary": "This is a Spanish-language edition of James Strong's dictionary of biblical words, expanded with additional philological data, and the module contains 16,289 dictionary entries keyed to Strong's numbers. Each entry gives the original-language lexeme, a transliteration, the grammatical category, the language (for example Hebrew or Aramaic), and Strong's definition in Spanish. Entries for Old Testament words also record the number of occurrences in the Biblia Hebraica Stuttgartensia (BHS). Cross-references link each entry to other standard reference systems, including Brown-Driver-Briggs (BDB) or OSHL, the Theological Wordbook of the Old Testament (TWOT), and Goodrick-Kohlenberger numbering. These additions let Spanish-speaking students move from a Strong's number to more detailed lexical tools when studying the original-language vocabulary of Scripture."
           },
           {
-            "title": "Diccionario Strong en Español",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario Strong en Español.graphe"
-          },
-          {
             "title": "Diccionario conciso Griego-Español del Nuevo Testamento de Elsa Tamez",
             "type": "Lexicon",
             "extension": ".graphe",
             "path": "Spanish/Lexicons/Diccionario conciso Griego-Español del Nuevo Testamento de Elsa Tamez.graphe"
-          },
-          {
-            "title": "Diccionario de hebreo bíblico de Moisés Chávez",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario de hebreo bíblico de Moisés Chávez.graphe"
-          },
-          {
-            "title": "Diccionario de idiomas bíblicos de James Swanson",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario de idiomas bíblicos de James Swanson.graphe"
-          },
-          {
-            "title": "Diccionario expositivo de palabras del Antiguo y Nuevo Testamento exha",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Diccionario expositivo de palabras del Antiguo y Nuevo Testamento exha.graphe"
-          },
-          {
-            "title": "Léxico Griego-Español del Nuevo Testamento de Alfred E. Tuggy",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Léxico Griego-Español del Nuevo Testamento de Alfred E. Tuggy.graphe"
           },
           {
             "title": "Multiléxico - Strong, BDB-Thayer, Vine, Swanson, Kittel, Chávez, Palab",
@@ -21550,12 +20069,6 @@
             "type": "Lexicon",
             "extension": ".graphe",
             "path": "Spanish/Lexicons/Multiléxico Strong-Chávez-Tuggy-Vine-Swanson.graphe"
-          },
-          {
-            "title": "Palabras Griegas del Nuevo Testamento de William Barclay",
-            "type": "Lexicon",
-            "extension": ".graphe",
-            "path": "Spanish/Lexicons/Palabras Griegas del Nuevo Testamento de William Barclay.graphe"
           }
         ],
         "Other": [
@@ -21636,12 +20149,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Swahili/Bibles/Biblia Habari Njema kwa Wakristo Wote - StudioGraphēEditions [B].graphe"
-          },
-          {
-            "title": "Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Swahili/Bibles/Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions.graphe"
           },
           {
             "title": "Biblia Habari Njema kwa Watu Wote (Yenye Vitabu…) - StudioGraphēEditions",
@@ -21821,12 +20328,6 @@
           }
         ],
         "Dictionaries": [
-          {
-            "title": "Bibliska kartor och fotografier",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Swedish/Dictionaries/Bibliska kartor och fotografier.graphe"
-          },
           {
             "title": "Svensk-engelskt lexikon",
             "type": "Dictionary",
@@ -22090,19 +20591,6 @@
       }
     },
     {
-      "language": "Tarao Naga",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Akthar Trongirhna (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tarao Naga/Bibles/Akthar Trongirhna (BSI) [B].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Tarifit",
       "categories": {
         "Bibles": [
@@ -22145,12 +20633,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Telugu/Bibles/తెలుగు బైబిల్ [B].graphe"
-          },
-          {
-            "title": "పరిశుద్ధ గ్రంథము, Telugu Bible- Easy-to-Read Version",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Telugu/Bibles/పరిశుద్ధ గ్రంథము, Telugu Bible- Easy-to-Read Version.graphe"
           }
         ],
         "Commentaries": [
@@ -22270,19 +20752,6 @@
       }
     },
     {
-      "language": "Thangal Naga",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Thukhun Thak NT (BSI)",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Thangal Naga/Bibles/Thukhun Thak NT (BSI) [B].graphe"
-          }
-        ]
-      }
-    },
-    {
       "language": "Tharaka",
       "categories": {
         "Bibles": [
@@ -22318,12 +20787,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Tibetan/Bibles/Tibetan Old Version Bible.graphe"
-          },
-          {
-            "title": "དམ་པའི་གསུང་རབ་བོད་འགྱུར་གསར་མ།",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tibetan/Bibles/དམ་པའི་གསུང་རབ་བོད་འགྱུར་གསར་མ། [B].graphe"
           }
         ],
         "Commentaries": [
@@ -22542,12 +21005,6 @@
       "language": "Tsonga",
       "categories": {
         "Bibles": [
-          {
-            "title": "Contemporary Tsonga Bible 2024",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tsonga/Bibles/Contemporary Tsonga Bible 2024.graphe"
-          },
           {
             "title": "Xitsonga",
             "type": "Bible",
@@ -23421,12 +21878,6 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Vietnamese/Bibles/Kinh Thánh.graphe"
-          },
-          {
-            "title": "Kinh Thánh Bản Dịch Mới, New Vietnamese Bible, 2002",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Vietnamese/Bibles/Kinh Thánh Bản Dịch Mới, New Vietnamese Bible, 2002.graphe"
           },
           {
             "title": "Kinh Thánh Tin Lành, 1934",
