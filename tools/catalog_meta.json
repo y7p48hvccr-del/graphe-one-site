@@ -3267,5 +3267,372 @@
   },
   "ZH TRADITIONAL/Cross-References/和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions.graphe": {
     "summary": "本模块为中文和合本圣经提供了一套综合的互参系统，将斯特朗经文汇编号系统整合其中，以便将中文文本与其基础的希伯来文和希腊文原文词汇相关联。完成于1919年的中文和合本至今仍是全球使用最广泛的中文新教圣经译本。互参（串珠，字面意思为\"串联的珍珠\"）功能将《旧约》和《新约》中相平行及主题相关的段落相互连接，便于系统性的圣经研究。斯特朗编号的加入使不懂圣经原文的读者能够通过词典和经文索引追溯原文术语。这一资源对于希望进行词汇研究并探索中文文本背后文本关联的中文圣经学生来说特别有价值。 This module provides a comprehensive cross-reference…"
+  },
+  "English (United States)/Bibles/New Heart English Bible (YHWH Sabaoth Edition).graphe": {
+    "author": "Wayne A. Mitchell",
+    "summary": "The New Heart English Bible is a modern English translation of the complete Christian Bible produced by Wayne A. Mitchell, aiming for clarity and accuracy in contemporary language while remaining faithful to the original Hebrew, Aramaic, and Greek texts. The 'YHWH Sabaoth Edition' is a specific variant that renders the divine name in its Hebrew form 'YHWH Sabaoth' (LORD of Hosts) rather than substituting a purely English equivalent, reflecting a commitment to preserving the sacred name in translation. The translation covers all 66 canonical books of the Old and New Testaments and is made available freely for wide distribution. It is valued by students of Scripture for its readable modern prose and its transparent approach to divine names. The project has been released under a permissive licence allowing free use, reproduction, and distribution."
+  },
+  "Latin/Dictionaries/Dictionnaire latin-français par G. Jeanneau.graphe": {
+    "author": "Gérard Jeanneau",
+    "summary": "A Latin–French dictionary compiled by the French classicist Gérard Jeanneau and published online, first on the Collège Verlaine (Académie de Lille) website and later at prima-elementa.fr. Entries give Latin headwords with their inflectional information (genitive endings, principal parts, gender), numbered French definitions, and often illustrative citations from classical authors such as Caesar and Cicero with French translations. It also covers proper names, peoples and places, including biblical names such as Aaron. This module contains 47,962 dictionary entries. It is useful to students reading the Latin Vulgate, the Church Fathers and other Latin theological texts through French."
+  },
+  "Original Languages/Dictionaries/Open Scriptures Hebrew Lexicon (ID & lexeme).graphe": {
+    "author": "Francis Brown, Samuel Rolles Driver, Charles Augustus Briggs",
+    "publisher": "Open Scriptures",
+    "summary": "The Open Scriptures Hebrew Lexicon is a digital lexicon of Biblical Hebrew and Aramaic prepared by the Open Scriptures project. It is based on the Brown-Driver-Briggs Hebrew and English Lexicon of the Old Testament (Clarendon Press, 1906). This module contains 20,821 dictionary entries keyed by ID and Hebrew lexeme. Entries give English definitions together with etymological notes, cognates from Assyrian, Arabic and Aramaic, grammatical classification, and citations of Old Testament usage. Following the BDB tradition of arranging words under their roots, it remains a standard reference tool for students doing exegetical and philological work on the Hebrew Scriptures."
+  },
+  "Portuguese/Lexicons/Strong-PT Dicionários BDB-Thayer-TVM.graphe": {
+    "author": "James Strong",
+    "summary": "This is a Portuguese-language Hebrew, Aramaic and Greek lexicon keyed to Strong's numbers. Its Old Testament definitions derive from the Brown-Driver-Briggs lexicon and its New Testament definitions from Thayer's Greek-English Lexicon. Entries give the original-language word, transliteration, etymological derivation, cross-references to Kittel's Theological Dictionary of the New Testament (TDNT), part of speech, and numbered senses in Portuguese. The module also includes TVM (tense, voice, mood) entries explaining verb morphology codes. It contains 14,691 dictionary entries and 11,700 cognate Strong-number rows. The wording matches the Strong lexicon published in Portuguese by the Sociedade Bíblica do Brasil, although the module itself carries no attribution, so the edition and rights given here are inferred from that match."
+  },
+  "Russian/Lexicons/Словарь Стронга, русский перевод. Источник- проект \"Цитата из Библии\".graphe": {
+    "author": "James Strong",
+    "summary": "This module is a Russian translation of the Hebrew and Greek dictionaries that James Strong compiled for his Exhaustive Concordance (1890), in which each original-language word of Scripture is keyed to a Strong's number. It contains 14,513 dictionary entries, 11,700 cognate Strong-number links, 5,012 morphology indications and 146 morphology topics. Entries give Russian glosses for the Hebrew and Greek headwords, and the Greek entries sampled are supplemented with material from Dvoretsky's Ancient Greek-Russian Dictionary, including citations of classical authors such as Herodotus and Xenophon. The morphology data explain tense, voice and mood codes and cross-refer to further Strong's numbers. The text comes from the \"Цитата из Библии\" (Bible Quote) project and is distributed with the permission of Timothy Ha, giving Russian-speaking students access to original-language word study without knowledge of Hebrew or Greek."
+  },
+  "Spanish/Commentaries/Comentario Al Texto Griego del Nuevo Testamento, A.T. Robertson.graphe": {
+    "author": "Archibald Thomas Robertson",
+    "publisher": "Editorial CLIE",
+    "summary": "This is the Spanish edition of A. T. Robertson's \"Word Pictures in the New Testament\" (originally published in English in 1930–1933), issued by Editorial CLIE as a one-volume condensation of the six-volume work. Robertson, a leading Greek grammarian of his era, comments on the New Testament by picking out significant Greek words and phrases and explaining their grammar, syntax, etymology and shades of meaning. Each Greek term is given with a transliteration and explained in Spanish, so readers without formal Greek training can follow the nuances of the original text. This module contains 7193 commentary entries, beginning with the Gospel of Matthew. It is a standard reference for pastors, students and teachers doing exegetical study of the Greek New Testament."
+  },
+  "Ancient Greek/Bibles/Brenton Greek Septuagint – μετάφραση των εβδομήκοντα.graphe": {
+    "summary": "Brenton Greek Septuagint – μετάφραση των εβδομήκοντα This work is in the PUBLIC DOMAIN. It is not copyrighted. You may not claim a copyright on this work. Koine Greek — Ελληνιστική Κοινή"
+  },
+  "Ancient Greek/Bibles/New Testament Patriarchial Text.graphe": {
+    "summary": "Hellenic Bible Society, 2003"
+  },
+  "Ancient Greek/Bibles/Novum Testamentum Graece - StudioGraphēEditions.graphe": {
+    "author": "Robert Estienne (Robertus Stephanus)",
+    "publisher": "Robert Estienne",
+    "summary": "Produced in Paris in 1550 by the French printer-scholar Robert Estienne (Latinized as Robertus Stephanus), this critical edition of the Greek New Testament stands as one of the most historically influential printed Greek texts of the Christian scriptures. Estienne's 1550 edition introduced the…"
+  },
+  "Ancient Greek/Bibles/Papyrus 47 (P. Chester Beatty III) [B].graphe": {
+    "summary": "Content: Rev. 9:10-11:3, 11:5-16:15, 16:17-17:2 Publication: Kenyon, Frederic G., The Chester Beatty Biblical Papyri: Fasciculus III/1, Pauline Epistles and Revelation, Text, Emery Walker: London, England, 1934. OCLC 1097140."
+  },
+  "Ancient Greek/Bibles/Papyrus 66 (P. Bodmer II) [B].graphe": {
+    "summary": "Content: John 1:1-6:11, 6:35-14:27, 14:29-15:26, 16:2-7, 16:10-20:20, 20:22-21:9, 21:12, 17 omitting John 5:4, 7:53-8:11, 16:15, {17:16} Publication: [1-72] Martin, Victor, Papyrus Bodmer II: Evangile de Jean, 1-14, Bibliotheca Bodmeriana: Cologny, Schweiz, 1956. OCLC 3024593."
+  },
+  "Ancient Greek/Bibles/Papyrus 72 (P. Bodmer VII, VIII) [B].graphe": {
+    "summary": "Content: 1Pet.-2Pet., Jude Publication: Testuz, Michael, Papyrus Bodmer VII–IX: L'Epitre de Jude, Les deux Epitres de Pierre, Les Psaumes 33 et 34, Bibliotheca Bodmeriana: Cologny, Schweiz, 1959. OCLC 8030637."
+  },
+  "Ancient Greek/Bibles/The Greek New Testament According to the Byzant - StudioGraphēEditions.graphe": {
+    "author": "Maurice A. Robinson",
+    "summary": "(Matt.-Rev. omitting Luke 17:36, Acts 8:37, 15:34, 24:7 ) Published in 2005, this edition presents the Greek New Testament reconstructed according to the Byzantine text-type, which reflects the manuscript tradition dominant in the Eastern Orthodox church and represented by the vast majority of…"
+  },
+  "Ancient Greek/Commentaries/Papyrus 47 (P. Chester Beatty III) [C].graphe": {
+    "summary": "Content: Rev. 9:10-11:3, 11:5-16:15, 16:17-17:2 Publication: Kenyon, Frederic G., The Chester Beatty Biblical Papyri: Fasciculus III/1, Pauline Epistles and Revelation, Text, Emery Walker: London, England, 1934. OCLC 1097140."
+  },
+  "Ancient Greek/Commentaries/Papyrus 66 (P. Bodmer II) [C].graphe": {
+    "summary": "Content: John 1:1-6:11, 6:35-14:27, 14:29-15:26, 16:2-7, 16:10-20:20, 20:22-21:9, 21:12, 17 omitting John 5:4, 7:53-8:11, 16:15, {17:16} Publication: [1-72] Martin, Victor, Papyrus Bodmer II: Evangile de Jean, 1-14, Bibliotheca Bodmeriana: Cologny, Schweiz, 1956. OCLC 3024593."
+  },
+  "Ancient Greek/Commentaries/Papyrus 72 (P. Bodmer VII, VIII) [C].graphe": {
+    "summary": "Content: 1Pet.-2Pet., Jude Publication: Testuz, Michael, Papyrus Bodmer VII–IX: L'Epitre de Jude, Les deux Epitres de Pierre, Les Psaumes 33 et 34, Bibliotheca Bodmeriana: Cologny, Schweiz, 1959. OCLC 8030637."
+  },
+  "Armenian/Bibles/Western Armenian New Testament 1853.graphe": {
+    "summary": "Western Armenian New Testament 1853 Bible Society in Lebanon Armenian (Western) — հայերէն (Արեւմտահայերէն)"
+  },
+  "Armenian/Bibles/Արարատ Աստվածաշունչ Արևելահայերեն.graphe": {
+    "summary": "Աստվածաշունչ Արարատ 1910 ՀԱԸ"
+  },
+  "Armenian/Bibles/Արարատյան Թարգմանություն մասնիկներով [B].graphe": {
+    "summary": "Eastern Armenian Bible - ARARAT, Հայաստանի Աստվածաշնչային ընկերություն, 1910."
+  },
+  "Armenian/Bibles/Գրաբար Աստվածաշունչ (1895) [B].graphe": {
+    "summary": "Classical Armenian Bible (1895 edition) – Գրաբար Աստվածաշունչ (1895) Հայաստանի Աստվածաշնչային Ընկերություն, 2018 Bible Society of Armenia, 2018 Classical Armenian — հայերէն"
+  },
+  "Armenian/Commentaries/Գրաբար Աստվածաշունչ (1895) [C].graphe": {
+    "summary": "Classical Armenian Bible (1895 edition) – Գրաբար Աստվածաշունչ (1895) Հայաստանի Աստվածաշնչային Ընկերություն, 2018 Bible Society of Armenia, 2018 Classical Armenian — հայերէն"
+  },
+  "Bengali/Bibles/পবিত্র বাইবেল (কেরী ভার্সন) - StudioOneEditions.graphe": {
+    "author": "William Carey",
+    "publisher": "Bangladesh Bible Society",
+    "summary": "কেরী ভার্সন হল খ্রিস্টধর্মীয় বাইবেলের একটি ঐতিহাসিক বাংলা অনুবাদ, যা উনিশ শতকের প্রথম দিকে সেরামপুরে মিশনারি-পণ্ডিত উইলিয়াম কেরি এবং তার সহকর্মীদের অগ্রগামী কাজের উপর প্রতিষ্ঠিত। এটি শাস্ত্রগুলিকে একটি শাস্ত্রীয় বাংলা শৈলীতে উপস্থাপন করে যা বাংলা খ্রিস্টীয় সাহিত্য এবং বাংলা ও বাংলাদেশ জুড়ে…"
+  },
+  "Bengali/Bibles/পবিত্র বাইবেল (বাংলা পুরাতন সংস্করণ) - StudioOneEditions [B].graphe": {
+    "publisher": "Bible Society of India",
+    "summary": "বাংলা পুরাতন সংস্করণ (ও.ভি.) বাইবেল হল পবিত্র শাস্ত্রের একটি ক্লাসিক বাংলা অনুবাদ যা বাইবেল সোসাইটি অফ ইন্ডিয়া দ্বারা প্রকাশিত। এটি ঐতিহ্যবাহী বাংলা সাহিত্যিক শৈলী অনুসরণ করে, প্রাচীন সম্মানসূচক ক্রিয়াপদ এবং ১৯ শতকের বাংলা বাইবেল অনুবাদের বৈশিষ্ট্যসম্পন্ন শব্দভাণ্ডার ব্যবহার করে। এই পাঠ্যটি ভারত…"
+  },
+  "Biblical Hebrew/Bibles/Delitzsch's Hebrew New Testament 1877, 1998 (consonants).graphe": {
+    "summary": "Delitzsch's Hebrew New Testament (DHNT) Delitzsch, Franz (1813-1890) Leipzig, Ackermann, edition of 1877, published 1937. Public Domain. ספרי הברית החדשה נעתקים מלשון יון ללשון עברית על ידי החכם פראפעסאר פראנץ דעליטש ז\"ל אל הקורא סדר ספרי הברית החדשה"
+  },
+  "Biblical Hebrew/Bibles/Delitzsch's Hebrew New Testament 1877, 1998 (with vowels).graphe": {
+    "summary": "Delitzsch's Hebrew New Testament (DHNT) Delitzsch, Franz (1813-1890) Leipzig, Ackermann, edition of 1877, published 1937. Public Domain ספרי הברית החדשה נעתקים מלשון יון ללשון עברית על ידי החכם פראפעסאר פראנץ דעליטש ז\"ל אל הקורא סדר ספרי הברית החדשה"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (consonants with Strong's numbers).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (consonants).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (morphological with vowels and accents).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (morphological with vowels, accents and St.graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels and Strong's numbers).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2 12 Aug 2017 Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels and accents).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels).graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Biblical Hebrew/Bibles/Westminster Leningrad Codex (with vowels, accents and Strong's numbers.graphe": {
+    "summary": "Westminster Leningrad Codex [4.20]‬ Produced by the J. Alan Groves Center for Advanced Biblical Research‬ 12 Aug 2017, Build number: 25.2"
+  },
+  "Burmese/Bibles/Judson Bible.graphe": {
+    "summary": "Judson Bible © 1933 McGuire revision (public domain) Bible Society of Myanmar"
+  },
+  "Cantonese/Bibles/Shìng-King 1915 (Kwóng-Tung Wâ) [B].graphe": {
+    "summary": "Romanised Cantonese Colloquial Bible 1915 – Shìng-King 1915 (Kwóng-Tung Wâ) Historical text first published in 1915, maintained by the British and Foreign Bible Society. British & Foreign Bible Society Chinese, Yue — Hoa"
+  },
+  "Cantonese/Commentaries/Shìng-King 1915 (Kwóng-Tung Wâ) [C].graphe": {
+    "summary": "Romanised Cantonese Colloquial Bible 1915 – Shìng-King 1915 (Kwóng-Tung Wâ) Historical text first published in 1915, maintained by the British and Foreign Bible Society. British & Foreign Bible Society Chinese, Yue — Hoa"
+  },
+  "English (United States)/Bibles/American Standard Version - StudioOneEditions.graphe": {
+    "publisher": "Thomas Nelson & Sons",
+    "summary": "The American Standard Version (ASV) of 1901 is a major revision of the Revised Version (1881–1885), itself a revision of the King James Version, undertaken by American scholars who sought to incorporate their preferred renderings that had been relegated to appendices in the British edition. It is…"
+  },
+  "English (United States)/Bibles/American Standard Version 1901 (with Strong's numbers).graphe": {
+    "summary": "The American Standard Version was published in 1901 and is in the public domain in the United States. Applying Strong's to the text was done as part of the \"Cross Word Project\" and is copyright Wade Maxfield and released by him for any purpose."
+  },
+  "English (United States)/Bibles/Berean Standard Bible.graphe": {
+    "summary": "The Holy Bible, Berean Standard Bible, BSB 2016, 2020, 2023 by Bible Hub"
+  },
+  "English (United States)/Bibles/Open English Bible - StudioOneEditions.graphe": {
+    "author": "Russell Allen",
+    "publisher": "Open English Bible Project",
+    "summary": "The Open English Bible (OEB) is a modern English Bible translation project aimed at producing a complete, freely available translation of the Christian scriptures under a Creative Commons licence. It builds substantially on the earlier Twentieth Century New Testament and the work of scholar Ferrar…"
+  },
+  "English (United States)/Bibles/Open English Bible, 2016 (US spelling).graphe": {
+    "summary": "Release 2016.1 (NT, Psalms and some OT books) This is release 2016.1 (June 1, 2016) of the Open English Bible. This version uses US spelling (for example, “color”)."
+  },
+  "English (United States)/Bibles/Revised Version with Apocrypha - StudioOneEditions.graphe": {
+    "publisher": "British and Foreign Bible Society",
+    "summary": "The Revised Version (RV) is a late nineteenth-century English translation of the Bible produced by a joint committee of British and American scholars, with the New Testament published in 1881, the Old Testament in 1885, and the Apocrypha in 1895. It was undertaken to correct perceived errors and…"
+  },
+  "English (United States)/Bibles/Septuagint in American English - StudioOneEditions.graphe": {
+    "summary": "The Septuagint in American English (2012) is an English translation of the Greek Septuagint (LXX), the ancient Jewish-Greek translation of the Hebrew scriptures used widely in the early Christian church. This edition renders the Septuagint into contemporary American English, making it accessible to…"
+  },
+  "English (United States)/Bibles/Septuagint in British and International English - StudioOneEditions.graphe": {
+    "author": "Lancelot C. L. Brenton",
+    "publisher": "Samuel Bagster and Sons",
+    "summary": "This module presents Sir Lancelot C. L. Brenton's celebrated 1851 English translation of the Septuagint (LXX), the ancient Greek translation of the Hebrew Old Testament, together with the Apocrypha/Deuterocanonical books, updated into British and International English spelling and idiom for a 2012…"
+  },
+  "English (United States)/Bibles/Updated Brenton English Septuagint.graphe": {
+    "summary": "Spelling and formatting update of the Brenton English Septuagint with Apocrypha Original work was by Sir Lancelot C. L. Brenton in 1851. CC0 Public Domain dedication on language updates by Adam Boyd in 2020."
+  },
+  "English (United States)/Bibles/World English Bible - StudioOneEditions.graphe": {
+    "author": "Michael Paul Johnson",
+    "publisher": "eBible.org",
+    "summary": "The World English Bible (WEB) is a public domain translation of the Bible into modern American English, produced as an update of the American Standard Version of 1901. It was initiated and overseen by Michael Paul Johnson and is freely available without copyright restrictions, making it widely used…"
+  },
+  "English (United States)/Bibles/Young's Literal Translation 3rd Revision 1898.graphe": {
+    "summary": "Young's Literal Translation 3rd Revision 1898 maintained by the British and Foreign Bible Society English"
+  },
+  "English/Commentaries/Berean Standard Bible Footnotes and Cros - StudioOneModernisedEditions.graphe": {
+    "publisher": "Bible Hub",
+    "summary": "The Berean Standard Bible (BSB) Footnotes and Cross-References module contains the full apparatus of translational and textual notes accompanying the BSB text, including alternative renderings, manuscript variant notations, and canonical cross-references. The 2025 edition reflects ongoing…"
+  },
+  "English/Commentaries/Introductory Lectures on the Books of Kings - StudioOneEditions.graphe": {
+    "author": "William Kelly",
+    "publisher": "Bible Truth Publishers",
+    "summary": "William Kelly's Introductory Lectures on the Books of Kings is an expository commentary delivered as a series of lectures covering the historical and prophetic significance of 1 and 2 Kings. Kelly, a leading Plymouth Brethren scholar of the nineteenth century, interprets the narrative of Israel's…"
+  },
+  "English/Commentaries/KJV Marginal Notes - StudioOneModernisedEditions.graphe": {
+    "author": "KJV Bible Translators",
+    "publisher": "Robert Barker",
+    "summary": "The KJV Marginal Notes are the original annotations provided by the translators of the 1611 King James Version, printed in the margins of the text. They include alternative renderings introduced by 'Or,' and literal Hebrew or Greek glosses introduced by 'Heb.' or 'Gr.', offering insight into the…"
+  },
+  "English/Commentaries/New Heart English Bible.graphe": {
+    "summary": "The New Heart English Bible (NHEB) is adapted from the World English Bible, public domain. For the Old Testament the MTH (public domain, 2015-2021) was used, and for the New Testament the MGNT (public domain, 2019-2021). Both are edited by Wayne A. Mitchell."
+  },
+  "English/Commentaries/Open English Bible, 2016 (Commonwealth spelling).graphe": {
+    "summary": "Release 2016.1 (NT, Psalms and some OT books) This is release 2016.1 (June 1, 2016) of the Open English Bible. This version uses Commonwealth spelling (for example, ‘colour’)."
+  },
+  "English/Commentaries/Restored Holy Bible, 13.0.graphe": {
+    "summary": "RESTORED HOLY BIBLE abbreviation: RHB 2012-2021 Public domain: Webster(1833) and Manuel Vanhee (update 15 Sept 2021)"
+  },
+  "English/Commentaries/Revised Version with Apocrypha, 1895.graphe": {
+    "summary": "Revised Version with Apocrypha 1895 maintained by the British and Foreign Bible Society"
+  },
+  "English/Commentaries/Septuagint in British-International English 2012.graphe": {
+    "summary": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (British/International English) This is a translation of the Old Testament and Apocrypha/Deuterocanon from Hebrew to Greek to 19th Century British English…"
+  },
+  "English/Dictionaries/Buck - StudioOneEditions.graphe": {
+    "author": "Charles Buck",
+    "publisher": "William Baynes",
+    "summary": "Buck's Theological Dictionary, first published in 1802 by the English Nonconformist minister Charles Buck, is a comprehensive alphabetical reference work covering theological terms, doctrines, ecclesiastical history, religious denominations, and biblical topics. The work was widely used by clergy…"
+  },
+  "English/Dictionaries/Buck - StudioOneModernEditions.graphe": {
+    "author": "Charles Buck",
+    "publisher": "William Baynes",
+    "summary": "Buck's Theological Dictionary, first published in 1802 by the English Nonconformist minister Charles Buck, is a comprehensive alphabetical reference work covering theological terms, doctrines, ecclesiastical history, religious denominations, and biblical topics. The work was widely used by clergy…"
+  },
+  "English/Other/京委本圣经 - StudioOneEditions.graphe": {
+    "author": "Peking Committee of Protestant Missionaries",
+    "publisher": "British and Foreign Bible Society / American Bible Society",
+    "summary": "《京委本聖經》是由1899年在北京工作的新教傳教士跨宗派委員會完成的聖經中文譯本。它屬於文言文聖經譯本傳統，以較早的《委辦譯本》為基礎，代表了西方傳教會為製作標準化文言文譯本的重大合作努力，旨在使受過教育的中文讀者能夠閱讀。該譯本由主要的西方聖經公會贊助，是十九世紀新教傳教士聖經學術工作在中國的重要成就。本模組提供與1899年版本相關的交叉參考工具，將舊約和新約全書中的平行段落和相關段落連接起來。它仍然是新教傳教團與古典中文文學文化互動的重要歷史見證。 The Peking Committee Bible (京委本聖經) is a Chinese translation of the…"
+  },
+  "English/Other/北京委员会圣经 - StudioOneEditions.graphe": {
+    "author": "Peking Committee on Bible Translation",
+    "publisher": "British and Foreign Bible Society / American Bible Society",
+    "summary": "《京委本圣经》是1899年由在北京工作的新教传教士跨宗派委员会完成的中文圣经译本。该译本采用官话进行翻译，代表了使圣经易于被中国各地官话使用者理解的重大里程碑。这一译本是来自各个新教传道会的传教士们的合作成果，有时被称为\"官话和合本\"的前身或北京官话版本。这一交叉参考模块提供了与1899年版本相关的圣经交叉参考，是中文圣经文本研究者的导航工具。作为十九世纪的学术性传教士译本，它对中国圣经翻译史的研究具有重大的历史价值。 The Peking Committee Bible (京委本圣经) is a Chinese translation of the Bible completed in…"
+  },
+  "Esperanto/Bibles/La Sankta Biblio 1926 (Esperanto Londona Biblio) [B].graphe": {
+    "summary": "Esperanto Bible 1926 – La Sankta Biblio 1926 (Esperanto Londona Biblio) Brita Kaj Alilanda Biblia Societo (British and Foreign Bible Society) British & Foreign Bible Society Esperanto"
+  },
+  "Esperanto/Commentaries/La Sankta Biblio 1926 (Esperanto Londona Biblio) [C].graphe": {
+    "summary": "Esperanto Bible 1926 – La Sankta Biblio 1926 (Esperanto Londona Biblio) Brita Kaj Alilanda Biblia Societo (British and Foreign Bible Society) British & Foreign Bible Society Esperanto"
+  },
+  "Filipino/Bibles/Ang Dating Biblia, 1905.graphe": {
+    "summary": "Ang Biblia Philippine Bible Society (1905) Tagalog — Filipino"
+  },
+  "French/Bibles/Bible J.N. Darby [B].graphe": {
+    "summary": "Bible J.N. Darby Texte libre de droits Bibles et Publications Chrétiennes French — Français"
+  },
+  "French/Bibles/Traduction J. N. Darby, 1881 [B].graphe": {
+    "summary": "La Sainte Bible Traduction J. N. Darby Texte biblique, alinéas et notes de traduction, conformes à l'édition imprimée Module JND v. 1.12 (2025-08-27)"
+  },
+  "French/Commentaries/Bible J.N. Darby [C].graphe": {
+    "summary": "Bible J.N. Darby Texte libre de droits Bibles et Publications Chrétiennes French — Français"
+  },
+  "Italian/Bibles/Versione Diodati Riveduta.graphe": {
+    "summary": "Versione Diodati Riveduta Public domain Bible Society in Italy Italian — Italiano"
+  },
+  "Japanese/Bibles/ラゲ訳聖書(ルビあり), Raguet-yaku, 1910.graphe": {
+    "summary": "エミール・ラゲ（Emile Raguet）というカトリックの神父が翻訳して1910年に出版した新約聖書。カトリックでは長らく標準訳であるかのように用いられてきました。底本はラテン語のヴルガタ聖書と言われていますし、実際にヴルガタ独特の訳し方をしているところはそのようになっています。 たとえば ルカ16:22 - 23 は 口語訳：[22]…金持も死んで葬られた。[23]そして 黄泉にいて 苦しみながら、… バルバロ(旧)：[22]…金持ちも死んでほうむられた。[23] 死人の国へ 行ったかれは、苦しみの中から… ラゲ：[22]…富豪も亦死して 地獄に 葬られしが、[23]苦痛の中に在りて……"
+  },
+  "Japanese/Bibles/文語訳-明治訳聖書(ルビあり), Classical Japanese - Bungo-yaku-Meiji-yaku, 1953.graphe": {
+    "summary": "ヘボン、S・ブラウンらによる翻訳委員会社中(翻訳委員会)訳の明治訳新約聖書、通称「(明治)元訳」です。今入手できる文語訳である文語(日R)は、旧約聖書のみが明治訳であり、新約聖書は大正改訳です。しかし多くのプロテスタント教会の礼拝で唱えられている主の祈りは明治訳だったりするなど、明治訳新約聖書を読む必要は今でもあります。 このデータは新約聖書だけでなく旧約聖書も入っていますが、旧約聖書については文語(日R)とまったく同じです。…"
+  },
+  "Latin/Bibles/Biblia Sacra juxta Vulgatam Clementinam.graphe": {
+    "summary": "The Bishops' Conference of England and Wales gives its approval to the publication of Biblia Sacra juxta Vulgatam Clementinam. Published with approbation. CBCEW, 9th January 2006. The Clementine Text Project was an effort between 2002 and 2005 to create a free online text version of the Clementine…"
+  },
+  "Latvian/Bibles/Glika Bībele 8. izdevums [B].graphe": {
+    "summary": "Latvian Gluck 8th edition - Glika Bībele 8. izdevums © Latvijas Bībeles Savienība (Latvian Bible Union) Public Domain"
+  },
+  "Latvian/Commentaries/Glika Bībele 8. izdevums [C].graphe": {
+    "summary": "Latvian Gluck 8th edition - Glika Bībele 8. izdevums © Latvijas Bībeles Savienība (Latvian Bible Union) Public Domain"
+  },
+  "Lithuanian/Bibles/The Holy Bible, King James Version - StudioGraphēEditions.graphe": {
+    "publisher": "Robert Barker",
+    "summary": "Karaliaus Jokūbo versija (KJV), vadinama ir Autorizuota versija, yra anglų kalba atliektas krikščioniškosios Biblijos vertimas, užsakytas 1604 metais ir pirmą kartą paskelbtas 1611 metais karaliaus Jokūbo I iš Anglijos paspaudžiamas. Jį sukūrė 47 moksliniai, dirbę su hebrajiškais, aramėjiškais ir…"
+  },
+  "Malay/Bibles/Kitab Alkudus- Injil Isa Almasih 1866 (Keasberry).graphe": {
+    "summary": "Keasberry High Malay New Testament 1866 – Kitab Alkudus: Injil Isa Almasih 1866 (Keasberry) maintained by the British and Foreign Bible Society British & Foreign Bible Society Malay — Bahasa Melayu"
+  },
+  "Malayalam/Bibles/മലയാളം സത്യവേദപുസ്തകം 1910 പതിപ്പ് (പരിഷ്കരിച്ച ലിപിയിൽ) [B].graphe": {
+    "summary": "Malayalam Sathyavedapusthakam 1910 Edition (Revised Orthography) – മലയാളം സത്യവേദപുസ്തകം 1910 പതിപ്പ് (പരിഷ്കരിച്ച ലിപിയിൽ) Public Domain digitized and updated to the contemporary orthography by The Free Bible Foundation (courtesy of Bible Society of India, and BFBS). Wycliffe Bible Translators…"
+  },
+  "Malayalam/Commentaries/മലയാളം സത്യവേദപുസ്തകം 1910 പതിപ്പ് (പരിഷ്കരിച്ച ലിപിയിൽ) [C].graphe": {
+    "summary": "Malayalam Sathyavedapusthakam 1910 Edition (Revised Orthography) – മലയാളം സത്യവേദപുസ്തകം 1910 പതിപ്പ് (പരിഷ്കരിച്ച ലിപിയിൽ) Public Domain digitized and updated to the contemporary orthography by The Free Bible Foundation (courtesy of Bible Society of India, and BFBS). Wycliffe Bible Translators…"
+  },
+  "Portuguese/Commentaries/Primeira Tradução da Bíblia de Almeida - StudioOneEditions.graphe": {
+    "author": "João Ferreira de Almeida",
+    "summary": "Este módulo contém a primeira tradução portuguesa da Bíblia por João Ferreira de Almeida, originalmente publicada em 1681 e compreendendo apenas o Novo Testamento, já que a tradução completa do Antigo Testamento não foi concluída durante a vida de Almeida. Almeida foi um ministro reformado…"
+  },
+  "Russian/Bibles/Библия (Синодальный перевод) [B].graphe": {
+    "summary": "БИБЛИЯ Книги Священного Писания Ветхого и Нового Завета Канонические в русском переводе Текст является общественным достоянием и не содержит изменений, позднее внесённых в Синодальный перевод Российским библейским обществом. В модуле RST+ используется система нумерации слов по Лексикону Джеймса…"
+  },
+  "Russian/Bibles/Библия. Книги Священного Писания Ветхого и Нового Завета. Канонические.graphe": {
+    "summary": "БИБЛИЯ Книги Священного Писания Ветхого и Нового Завета Канонические в русском переводе Данный электронный вариант Синодального перевода сверяется с печатным изданием Библии, опубликованным в 1990 году Всесоюзным советом евангельских христиан-баптистов (которое, в свою очередь, является…"
+  },
+  "Russian/Bibles/Переводъ Россійскаго Библейскаго Общества (1820-1825 гг.).graphe": {
+    "summary": "Опытъ переложенія на русскій языкъ Священныхъ Книгъ Ветхаго Завѣта Россійскаго Библейскаго Общества (съ масоретскаго и текста LXX). [Подъ редакціей прот. Герасима Павскаго] Опытъ переложенія на русскій языкъ священныхъ книгъ Новаго Завѣта Россійскаго Библейскаго Общества. Переводъ Восьмикнижія…"
+  },
+  "Russian/Bibles/Переводъ проф. В. А. Левисона († 1869 г.) — проф. Д. А. Хвольсона († 1.graphe": {
+    "summary": "Опытъ переложенія на русскій языкъ Священныхъ Книгъ Ветхаго Завѣта проф. В. А. Левисона — проф. Д. А. Хвольсона (съ масоретскаго текста). (Изданы Обществомъ распространенія Библіи въ Британіи и въ другихъ странахъ.) Э тотъ переводъ былъ начатъ, по порученію Лондонскаго Библейскаго Общества, бывшимъ…"
+  },
+  "Russian/Bibles/Тора, Вадим.graphe": {
+    "summary": "Лондон: Trubner Co. Вадим (Василий Иванович Кельсиев), 1860"
+  },
+  "Russian/Commentaries/Библия (Синодальный перевод) [C].graphe": {
+    "summary": "БИБЛИЯ Книги Священного Писания Ветхого и Нового Завета Канонические в русском переводе Модуль соответствует тексту первого издания Синодальной Библии 1873 года. В ходе истории текст переиздавали в 1926 году Иван Степанович Проханов, в 1947 году American Bible Society (Американское Библейское…"
+  },
+  "Russian/Commentaries/Библия каноническая в русском переводе, 1990.graphe": {
+    "summary": "БИБЛИЯ Книги Священного Писания Ветхого и Нового Завета Канонические в русском переводе Модуль соответствует тексту первого издания Синодальной Библии 1873 года. В ходе истории текст переиздавали в 1926 году Иван Степанович Проханов, в 1947 году American Bible Society (Американское Библейское…"
+  },
+  "Spanish/Bibles/Biblia Reina Valera 1909 [B].graphe": {
+    "summary": "Biblia Reina Valera 1909 Reina-Valera 1909 - Dominio público. Fue realizada por Sociedades Bíblicas Unidas y publicada por primera vez en 1909. United Bible Societies Spanish — Español (América Latina)"
+  },
+  "Spanish/Bibles/La Biblia del Oso, 1569.graphe": {
+    "summary": "La Biblia del Oso 1569 Casiodoro de Reina © Versión de Dominio Público."
+  },
+  "Spanish/Bibles/Reina Valera 1858 (Nuevo Testamento).graphe": {
+    "summary": "Reina Valera 1858 (Solo Nuevo Testamento) Copyright © Public domain"
+  },
+  "Spanish/Bibles/Reina Valera Antigua 1602.graphe": {
+    "summary": "Reina Valera Antigua 1602 Copyright © Public domain"
+  },
+  "Spanish/Bibles/Reina-Valera 1909.graphe": {
+    "summary": "LA SANTA BIBLIA ANTIGUO Y NUEVO TESTAMENTO This is a new module, corresponds to the Reina-Valera Bible of 1909, was carefully revised with the versions of 1953 and 1993 of the SBU (United Bible Societies). The text belongs to the version of the SBBE (British and Foreign Bible Society) and SBA…"
+  },
+  "Spanish/Commentaries/Biblia Reina Valera 1909 [C].graphe": {
+    "summary": "Biblia Reina Valera 1909 Reina-Valera 1909 - Dominio público. Fue realizada por Sociedades Bíblicas Unidas y publicada por primera vez en 1909. United Bible Societies Spanish — Español (América Latina)"
+  },
+  "Swahili/Bibles/Agano Jipya la Bwana na Mwokozi Wetu Yesu Krist - StudioGraphēEditions.graphe": {
+    "author": "British and Foreign Bible Society",
+    "publisher": "British and Foreign Bible Society",
+    "summary": "A revised Swahili New Testament edition prepared for the Zanzibar dialect and published in 1921 under the auspices of the British and Foreign Bible Society, representing a landmark effort in the translation and dissemination of Christian scripture along the East African coast and its surrounding…"
+  },
+  "Tamil/Bibles/கத்தோலிக்க பரிசுத்த வேதாகமம் 1973 - Tamil Catholic Holy Bible 1973.graphe": {
+    "summary": "Common Name: கத்தோலிக்க பரிசுத்த வேதாகமம் 1973 - Tamil Catholic Holy Bible 1973 Short Name: TCL1995 Long Name: கத்தோலிக்க பரிசுத்த வேதாகமம் திருத்திய பதிப்பு 1973 - கத்தோலிக்க வேதம் - Tamil Catholic Holy Bible - Tamil Catholic Bible - 1973 Long English Name: Tamil Catholic Holy Bible Revised…"
+  },
+  "Tamil/Bibles/பரிசுத்த வேதாகமம் 2017 - Tamil Holy Bible 2017 - Old Version - O.V.graphe": {
+    "summary": "Common Name: பரிசுத்த வேதாகமம் 2017 - Tamil Holy Bible 2017 - Old Version - O.V Short Name: TOV2017 Long Name: பரிசுத்த வேதாகமம் பழைய திருப்புதல், ஐக்கிய திருப்புதல், பாவர் மொழிப்பெயர்ப்பு Long English Name: Tamil Bible Old Version, Union Version, Bower Version, OV version Published Year: 1871…"
+  },
+  "Tswana/Bibles/Bibela ea Boitsépho 1890 (Sechuana Tlhaping - Moffatt Bible) [B].graphe": {
+    "summary": "Sechuana Tlhaping Moffatt Bible 1890 – Bibela ea Boitsépho 1890 (Sechuana Tlhaping - Moffatt Bible) this is a historical text maintained by the British and Foreign Bible Society British & Foreign Bible Society Tswana — Setswana"
+  },
+  "Tswana/Commentaries/Bibela ea Boitsépho 1890 (Sechuana Tlhaping - Moffatt Bible) [C].graphe": {
+    "summary": "Sechuana Tlhaping Moffatt Bible 1890 – Bibela ea Boitsépho 1890 (Sechuana Tlhaping - Moffatt Bible) this is a historical text maintained by the British and Foreign Bible Society British & Foreign Bible Society Tswana — Setswana"
+  },
+  "Ukrainian/Bibles/Біблія, Куліш.graphe": {
+    "summary": "Святе Письмо Старого і Нового Завіту Британское и зарубежное библейское общество Пантелеймон Александрович Кулиш, Іван Семенович Нечуй-Левицький, Иван Павлович Пулюй, 1903"
+  },
+  "Vietnamese/Bibles/Kinh Thánh.graphe": {
+    "summary": "Vietnamese Bible (1934) – Kinh Thánh PUBLIC DOMAIN Vietnamese — tiếng Việt"
+  },
+  "Welsh/Bibles/Cyfieithiad Briscoe 1853-94 (Test. Newydd a rhannau o'r Hen Dest.) [B].graphe": {
+    "summary": "Welsh Translation by Thomas Briscoe 1894 (New Testament, Job, Psalms, Proverbs and Isaiah, and selections from Genesis and Exodus) – Cyfieithiad Briscoe 1853-94 (Test. Newydd a rhannau o'r Hen Dest.) Cyfieithiad Briscoe 1894. Cynhyrchwyd y casgliad digidol hwn gan Gymdeithas y Beibl yn 2020-21.…"
+  },
+  "Welsh/Bibles/Testament Newydd gyda Nodiadau 1894-1915 (William Edwards) [B].graphe": {
+    "summary": "New Testament with Notes by William Edwards 1915 – Testament Newydd gyda Nodiadau 1894-1915 (William Edwards) Cyfieithiad Newydd o'r Testament Newydd gyda Nodiadau gan Dr William Edwards. Cyhoeddwyd mewn 4 cyfrol 1894-1915. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "Welsh/Bibles/Y Beibl Cyssegr-lan 1588 (William Morgan) - Argraffiad gwreiddiol [B].graphe": {
+    "summary": "William Morgan Bible 1588 original edition – Y Beibl Cyssegr-lan 1588 (William Morgan) - Argraffiad gwreiddiol Y Beibl Cyssegr-lan. Cyhoeddwyd gyntaf yn 1588, a’i ddigideiddio i Gymdeithas y Beibl yn 2023. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "Welsh/Bibles/Yr Oraclau Bywiol - Testament Newydd 1842 (John Williams) [B].graphe": {
+    "summary": "Yr Oraclau Bywiol - Welsh New Testament by John Williams 1842 – Yr Oraclau Bywiol - Testament Newydd 1842 (John Williams) Yr Oraclau Bywiol gan John Williams 1842. Cafodd y testun ei ddigideiddio gan Gymdeithas y Beibl yn 2021. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "Welsh/Commentaries/Cyfieithiad Briscoe 1853-94 (Test. Newydd a rhannau o'r Hen Dest.) [C].graphe": {
+    "summary": "Welsh Translation by Thomas Briscoe 1894 (New Testament, Job, Psalms, Proverbs and Isaiah, and selections from Genesis and Exodus) – Cyfieithiad Briscoe 1853-94 (Test. Newydd a rhannau o'r Hen Dest.) Cyfieithiad Briscoe 1894. Cynhyrchwyd y casgliad digidol hwn gan Gymdeithas y Beibl yn 2020-21.…"
+  },
+  "Welsh/Commentaries/Testament Newydd gyda Nodiadau 1894-1915 (William Edwards) [C].graphe": {
+    "summary": "New Testament with Notes by William Edwards 1915 – Testament Newydd gyda Nodiadau 1894-1915 (William Edwards) Cyfieithiad Newydd o'r Testament Newydd gyda Nodiadau gan Dr William Edwards. Cyhoeddwyd mewn 4 cyfrol 1894-1915. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "Welsh/Commentaries/Y Beibl Cyssegr-lan 1588 (William Morgan) - Argraffiad gwreiddiol [C].graphe": {
+    "summary": "William Morgan Bible 1588 original edition – Y Beibl Cyssegr-lan 1588 (William Morgan) - Argraffiad gwreiddiol Y Beibl Cyssegr-lan. Cyhoeddwyd gyntaf yn 1588, a’i ddigideiddio i Gymdeithas y Beibl yn 2023. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "Welsh/Commentaries/Yr Oraclau Bywiol - Testament Newydd 1842 (John Williams) [C].graphe": {
+    "summary": "Yr Oraclau Bywiol - Welsh New Testament by John Williams 1842 – Yr Oraclau Bywiol - Testament Newydd 1842 (John Williams) Yr Oraclau Bywiol gan John Williams 1842. Cafodd y testun ei ddigideiddio gan Gymdeithas y Beibl yn 2021. British & Foreign Bible Society Welsh, Galés — Cymraeg"
+  },
+  "ZH CLASSICAL/Bibles/深文理和合本 - High Wenli Union Version, 1923.graphe": {
+    "summary": "《深文理和合本》 文理和合本新約全書於1906年出版，新舊約全書於1919年出版。隨後新約略加修訂，潤飾譯文，庶使文筆能追及舊約。修訂新約後的新舊約全書，於1923年出版，至1934年印行最後一版。本頁所載者為修訂版。 新約書中引用舊約經文，於1919年版官話和合本中註明出處，文理和合本則未註出，在此按官話和合本加註，用英文字母及阿拉伯數字，以示原書本無是註。另文理和合本亦無國語和合本於外加字句旁加小點之例。"
+  },
+  "ZH SIMPLIFIED/Bibles/Chinese Union Version - Simplified Enhanced (简体中文和合本圣经增强版).graphe": {
+    "summary": "耶稣的话语是红字(完成)；并且新约引用旧约的经文是斜体字（待升级）。加上段落标题（待升级）。参考了以下印刷版圣经：更新版研读本圣经（2012）、英中拼音圣经（2006）、小红本圣经以及其他中英文电子圣经。 主要修订了一些繁体字转换为简体字时的错误；修订了标点符号；修订了在圣经中明显为女性的”他“为”她“；补充了一些错漏的字；通过比对阅读，搜索方式更改。2018.1.11 雅歌增加了小标题。 因为万有都是本于他，倚靠他，归于他。愿荣耀归给他，直到永远。阿们！ (罗马书 11:36)"
+  },
+  "ZH SIMPLIFIED/Bibles/北京官话译本, 1878 [B].graphe": {
+    "summary": "《北京官话译本》 1861年，大英圣书公会决定将《圣经》翻译成北京地区普遍使用的汉语。该项目最初由以下几个人开始：美国圣公会（American Episcopal Church Mission）的施约瑟（Samuel Isaac Joseph Schereschewsky；1831-1906）；伦敦传道会（London Mission Society）的艾约瑟（Joseph Edkins；1823-1905）；美国长老会（American Presbyterian Mission）的丁韪良（William Alexander Parsons…"
+  },
+  "ZH SIMPLIFIED/Commentaries/深文理和合本（高文理和合本） - StudioOneEditions.graphe": {
+    "publisher": "British and Foreign Bible Society / American Bible Society",
+    "summary": "深文理和合本是1919年完成、1923年出版的中文圣经译本，采用文言文（即中文的正式文学语言，用于学术和官方文献）进行翻译。这部译本由新教传教士组成的跨宗派委员会制作，是更广泛的和合本项目的一部分，该项目还产生了至今仍被广泛使用的国语和合本。深文理版本针对习惯于古典文学风格的受过教育的中文读者，与同时期制作的较为通俗的国语版和浅文理版本形成对比。该交叉参考模块将旧约经文与其新约引用和主题对应关联起来，保留了该译本所特有的古典汉语圣经词汇。虽然在日常使用中已被国语和合本取代，但深文理圣经仍然是二十世纪初传教士翻译方法论和古典汉语圣经学研究的重要见证。 The High Wenli Union…"
+  },
+  "ZH TRADITIONAL/Bibles/北京官話譯本, 1878 [B].graphe": {
+    "summary": "《北京官話譯本》 1861年，大英聖書公會決定將《聖經》翻譯成北京地區普遍使用的漢語。該項目最初由以下幾個人開始：美國聖公會（American Episcopal Church Mission）的施約瑟（Samuel Isaac Joseph Schereschewsky；1831-1906）；倫敦傳道會（London Mission Society）的艾約瑟（Joseph Edkins；1823-1905）；美國長老會（American Presbyterian Mission）的丁韙良（William Alexander Parsons…"
   }
 }
