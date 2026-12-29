@@ -2448,5 +2448,824 @@
     "author": "William Charles Cadman",
     "publisher": "British and Foreign Bible Society",
     "summary": "This is the classic Vietnamese Protestant Bible, commonly known as the 1934 Traditional Version (Bản Truyền Thống), containing the whole Bible in all 66 books of the Old and New Testaments. It was translated under the auspices of the Christian and Missionary Alliance and the British and Foreign Bible Society by a team led by William C. Cadman, with Grace Cadman, John D. Olsen and the Vietnamese scholar Phan Khôi, whose literary skill shaped its style. The complete Bible first appeared in the mid-1920s, and the text is widely circulated under the 1934 date. Its formal, dignified language uses older Vietnamese vocabulary and follows a fairly literal translation approach. It remains the standard Bible of most Vietnamese Protestant churches and is a key reference for studying Vietnamese biblical and theological terminology."
+  },
+  "Ancient Greek/Bibles/Analytic Septuagint with embedded Strong's Numbers and morphology.graphe": {
+    "summary": "Аналитическая Септуагинта, Ветхий Завет с лексиконом Стронга; акцентами и морфологией (вар. κυριος)"
+  },
+  "Ancient Greek/Bibles/Analytic Septuagint with embedded Strong's Numbers, morphology and wit.graphe": {
+    "summary": "Аналитическая Септуагинта, Ветхий Завет с лексиконом Стронга, морфологические формы (вар. יהוה)"
+  },
+  "Ancient Greek/Bibles/Analytic Septuagint with embedded Strong's Numbers, morphology, accent.graphe": {
+    "summary": "Аналитическая Септуагинта, Ветхий Завет с лексиконом Стронга; акцентами и морфологией (вар. יהוה)"
+  },
+  "Ancient Greek/Bibles/Berean Greek Bible (BGB) [B].graphe": {
+    "summary": "The Berean Greek Bible (BGB) and NT Berean Interlinear Bible (BIB)"
+  },
+  "Ancient Greek/Bibles/Codex Alexandrinus, designated by A or 02 [B].graphe": {
+    "summary": "Content: Matt. 25:6-28:20, Mark-Luke, John 1:1-6:50, 8:52-21:25, Acts, Jas.-Jude, Rom.-1Cor., 2Cor. 1:1-4:13, 12:7-13:13 Gal.-2Thes., Heb., 1Tim.-Phlm., Rev. omitting Mark 15:28, Luke 17:36, 22:43-44, 23:17, {John 5:12}, Acts 8:37, 15:34, 24:7, 28:29, Rom. 11:12, 16:24, 1Cor. 6:3-6, 9:2, 16:19…"
+  },
+  "Ancient Greek/Bibles/Codex Bezae Cantabrigensis, designated by D or 05 [B].graphe": {
+    "summary": "Content: Matt. 1:20-3:7, 3:16-6:20, 9:2-27:2, 27:12-28:20, John 1:1-16, 3:26-18:13, 20:13-21:25, Luke, Mark 1:1-16:15, Acts 1:1-8:29, 10:14-21:2, 21:10-16, 21:18-22:10, 22:20-29 omitting Matt. 5:20, 30, 9:34, 21:44, 23:14, Mark 15:28, Luke 3:30, 5:39, 11:32, 36, 12:21, 19:25, 33, 22:20, 24:12, 40…"
+  },
+  "Ancient Greek/Bibles/Codex Borgianus, designated by T or 029 [B].graphe": {
+    "summary": "Content: Luke 6:18-26, 18:2-9, 18:10-16, 32-42, 18:42-19:8, 21:33-38, 21:36, 22:1-3, 22:20-23:20, 24:25-27, 29-31, John 1:24-32, 3:10-17, 4:52-5:7, 6:28-67, 7:6-8:31 omitting Luke 22:43-44, 23:17, John 5:4, 7:53-8:11 Publication: [1-2,5-6,15-18] Amelineau, M.E., Notice des Manuscrits Coptes de la…"
+  },
+  "Ancient Greek/Bibles/Codex Ephraemi Rescriptus, designated by C or 04 [B].graphe": {
+    "summary": "Content: Matt. 1:2-5:15, 7:5-17:26, 18:28-22:01, 22:03-20, 23:17-24:10, 24:45-25:30, 26:22-27:11, 27:47-28:14, Mark 1:17-6:31, 8:5-12:29, 13:19-16:20, Luke 1:2-2:5, 2:42-3:21, 4:25-6:4, 6:37-7:16, 8:28-12:3, 19:42-20:27, 21:21-22:19, 23:25-24:7, 24:45-53, John 1:3-40, 3:33-5:16, 6:38-7:3…"
+  },
+  "Ancient Greek/Bibles/Codex Sinaiticus, designated by ℵ or 01 [B].graphe": {
+    "summary": "Content: Matt.-John, Rom.-2Thes., Heb., 1Tim.-Phlm, Acts, Jas.-Rev. omitting Matt. {12:47}, 16:3, 17:21, 18:11, 23:14, 24:35, Mark 1:33, 7:16, 9:44, 46, 10:36, 11:26, 15:28, 47, 16:9-20, Luke 10:32, {17:35}, 17:36, John 5:4, 7:53-8:11, 9:38, 16:15, {19:20}, 20:6, {21:25}, Acts {2:21}, 8:37, 15:24…"
+  },
+  "Ancient Greek/Bibles/Codex Vaticanus, designated by B or 03 [B].graphe": {
+    "summary": "Content: Matt.-Acts, Jas.-Jude, Rom.-2Thes., Heb. 1:1-9:14 omitting Matt. 12:47, 16:3, 17:21, 18:11, 23:14, Mark 7:16, 9:44, 46, 11:26, 15:28, 16:9-20, Luke 17:36, 22:43-44, 23:17, John 5:4, 7:53-8:11, Acts 8:37, 15:34, 24:7, 28:29, Rom. 16:24, 1Pet. 5:3 Publication: Vercellone, Caroli, et al.…"
+  },
+  "Ancient Greek/Bibles/Codex Washingtonianus, designated by W or 032 [B].graphe": {
+    "summary": "Content: Matt., John 1:1-14:15, 16:7-21:25, Luke, Mark 1:1-15:12, 15:38-16:20 omitting Matt. 4:20-21, Mark 1:43, 9:44, 46, 10:48, 11:26, Luke 3:24-38, 17:36, 19:25, 22:43-44, John 5:4, 12, 7:53-8:11, 9:38 Publication: Sanders, Henry A., Facsimile of the Washington Manuscript of the Four Gospels in…"
+  },
+  "Ancient Greek/Bibles/Greek New Testament- 1881 - StudioGraphēEditions.graphe": {
+    "author": "Brooke Foss Westcott and Fenton John Anthony Hort",
+    "publisher": "Macmillan and Co.",
+    "summary": "Ἐκδοσις κριτικὴ σημαντικὴ τοῦ Ἑλληνικοῦ Καινῆς Διαθήκης, πρῶτον ἐκδοθεῖσα ἔτει χιλιοστῷ ὀκτακοσιοστῷ ὀγδοηκοστῷ πρώτῳ, ἀποτελοῦσα τὴν κορυφὴν δεκαετιῶν ἐρευνῶν κριτικῶν περὶ κειμένου, ὑπὸ δυοῖν λογίοιν Καμβριδγίων οἳ συστηματικῶς τὰς μαρτυρίας τῶν χειρογράφων ἐξέτασαν ἵνα τὴν ἀρχαϊοτάτην…"
+  },
+  "Ancient Greek/Bibles/KOINE GREEK BIBLE- Septuagint, New Testament, Apocrypha.graphe": {
+    "summary": "Compiled by John Barach, M.Div. This book is a compilation of three major works in the Koine Greek language: the Septuagint, New Testament, and Apocrypha."
+  },
+  "Ancient Greek/Bibles/King James Textus Receptus - StudioGraphēEditions.graphe": {
+    "author": "Alan Bunning",
+    "publisher": "Alan Bunning",
+    "summary": "King James Textus Receptus is a critical reconstruction of the Greek New Testament text underlying the King James Version, covering Matthew through Revelation. Compiled and edited by Alan Bunning and published independently through his Center for New Testament Restoration in Lafayette, Indiana, the…"
+  },
+  "Ancient Greek/Bibles/Papyrus 115 (P. Oxy. 4499) [B].graphe": {
+    "summary": "Content: Rev. 2:1-3, 13-15, 27-29, 3:10-12, 5:8-9, 6:5-6, 8:3-8, 11-9:5, 9:7-16, 9:18-10:4, 10:8-11:5, 11:8-15, 11:18-12:5, 12:8-10, 12:12-17, 13:1-3, 13:6-16, 13:18-14:3, 14:5-7, 10-11, 14-15, 14:18-15:1, 15:4-7 Publication: Chappa, J., The Oxyrhynchus Papyri, vol. 66, no. 4499, Egypt Exploration…"
+  },
+  "Ancient Greek/Bibles/Papyrus 45 (P. Chester Beatty I) [B].graphe": {
+    "summary": "Content: Matt. 20:24-32, 21:13-19, 25:41-26:39, Mark 4:33-5:2, 5:16-26, 5:38-6:3, 6:15-25, 36-50, 7:3-15, 7:25-8:1, 8:10-26, 8:34-9:9, 9:18-31, 11:27-12:1, 12:5-8, 13-19, 24-28, Luke 6:31-41, 6:45-7:7, 9:26-41, 9:45-10:1, 10:6-22, 10:26-11:1, 11:6-26, 28-46, 11:50-12:13, 12:18-37, 12:42-13:1…"
+  },
+  "Ancient Greek/Bibles/Papyrus 46 (P. Chester Beatty II) [B].graphe": {
+    "summary": "Content: Rom. 5:17-6:14, 8:15-25, 27-35, 8:37-9:23, 10:1-11:22, 11:24-33, 11:35-16:23, Heb. 1:1-9:16, 9:18-10:20, 22-30, 10:32-13:25, 1Cor. 1:1-9:2, 9:3-15:15, 15:17-16:23, 2Cor. 1:1-2:1, 2:3-3:3, 3:5-11:10, 11:12-21, 11:23-13:13, Eph., Gal. 1:1-8, 1:10-2:21, 3:2-29, 4:2-17, 4:20-6:8, 6:10-6:18…"
+  },
+  "Ancient Greek/Bibles/Papyrus 75 (P. Bodmer XIV, XV; Hanna Papyrus 1) [B].graphe": {
+    "summary": "Content: Luke 3:18-22, 3:33-4:2, 4:34-5:10, 5:37-6:4, 6:10-7:32, 7:35-39, 41-43, 7:46-9:2, 9:4-17:15, 17:19-18:18, 22:4-23:16, 23:18-24:53, John 11:45, 48-57, 12:3-13:10, 14:8-15:10 omitting Luke 17:36, 22:43-44, John 4:37, 5:4, 7:53-8:11, 9:38 Publication: Kasser, Rudolf and Victor Martin, Papyrus…"
+  },
+  "Ancient Greek/Bibles/Septuagint OT and Westcott-Hort NT with embedded Strong's Numbers and.graphe": {
+    "summary": "Аналитическая Септуагинта, Ветхий Завет с лексиконом Стронга, морфологические формы (вар. κυριος) • Греческий Новый Завет в редакции Весткотта и Хорта (1881)"
+  },
+  "Ancient Greek/Bibles/Swete's Septuagint w- apocrypha.graphe": {
+    "summary": "The Old Testament in Greek, according to the Septuagint by Swete, Henry Barclay, 1835-1917 THE OLD TESTAMENT IN GREEK ACCORDING TO THE SEPTUAGINT edited by HENRY BARCLAY SWETE D.D. VOL. I - GENESIS–IV KINGS - Fourth Edition, 1909 - Reprinted 1925 VOL. II - I CRONICLES–TOBIT - Third Edition, 1907…"
+  },
+  "Ancient Greek/Bibles/Swete's Septuagint w- critical apparatus [B].graphe": {
+    "summary": "The Old Testament in Greek, according to the Septuagint by Swete, Henry Barclay, 1835-1917 THE OLD TESTAMENT IN GREEK ACCORDING TO THE SEPTUAGINT edited by HENRY BARCLAY SWETE D.D. VOL. I - GENESIS–IV KINGS - Fourth Edition, 1909 - Reprinted 1925 VOL. II - I CRONICLES–TOBIT - Third Edition, 1907…"
+  },
+  "Ancient Greek/Bibles/Text-Critical Greek New Testament [B].graphe": {
+    "summary": "Text-Critical Greek New Testament Public Domain Koine Greek — Ελληνιστική Κοινή"
+  },
+  "Ancient Greek/Bibles/Textus Receptus 1598 Beza.graphe": {
+    "summary": "Theodore Beza - Greek New Testament with Strong numbers (1598)"
+  },
+  "Ancient Greek/Bibles/Textus Receptus 1894 Scrivener.graphe": {
+    "summary": "Scrivener's 1894 Textus Receptus Edited by Wade Balzer"
+  },
+  "Ancient Greek/Bibles/The New Testament in the Original Greek - StudioGraphēEditions.graphe": {
+    "author": "Brooke Foss Westcott and Fenton John Anthony Hort",
+    "publisher": "Macmillan and Co.",
+    "summary": "(Περιεχόμενο: Ματθ.-Αποκ. παραλείποντας Ματθ. 12:47, 16:3, 17:21, 18:11, 23:14, Μάρκ 7:16, 9:44, 46, 11:26, 15:28, 16:9-20, Λουκ 17:36, 22:20, 43-44, 23:17, 24:12, 40, Ιωάν 5:4, 7:53-8:11, Πράξ 8:37, 15:34, 24:7, 28:29, Ρωμ. 16:24) Δημοσιευμένη το 1881 (με την κριτική εισαγωγή και το παράρτημα να…"
+  },
+  "Ancient Greek/Bibles/The New Testament in the Original Greek..graphe": {
+    "summary": "The New Testament in the Original Greek The Text Revised by Brook Foss Westcott D.D. and Fenton John Anthony Hort D.D. Cambridge and London Macmillan and Co. 1881"
+  },
+  "Ancient Greek/Bibles/Tregelles’s Greek New Testament.graphe": {
+    "summary": "The Greek New Testament Edited from Ancient Authorities, with their Various Readings in Full, and the Latin Version of Jerome, by Samuel Prideaux Tregelles, LL.D. London. Samuel Bagster and Sons: Paternoster Row. C. J. Stewart: King William Street, West Strand. 1857–1879. Transcription of TNT and…"
+  },
+  "Ancient Greek/Commentaries/Berean Greek Bible (BGB) [C].graphe": {
+    "summary": "The Berean Greek Bible (BGB) and NT Berean Interlinear Bible (BIB)"
+  },
+  "Ancient Greek/Commentaries/Codex Alexandrinus, designated by A or 02 [C].graphe": {
+    "summary": "Content: Matt. 25:6-28:20, Mark-Luke, John 1:1-6:50, 8:52-21:25, Acts, Jas.-Jude, Rom.-1Cor., 2Cor. 1:1-4:13, 12:7-13:13 Gal.-2Thes., Heb., 1Tim.-Phlm., Rev. omitting Mark 15:28, Luke 17:36, 22:43-44, 23:17, {John 5:12}, Acts 8:37, 15:34, 24:7, 28:29, Rom. 11:12, 16:24, 1Cor. 6:3-6, 9:2, 16:19…"
+  },
+  "Ancient Greek/Commentaries/Codex Bezae Cantabrigensis, designated by D or 05 [C].graphe": {
+    "summary": "Content: Matt. 1:20-3:7, 3:16-6:20, 9:2-27:2, 27:12-28:20, John 1:1-16, 3:26-18:13, 20:13-21:25, Luke, Mark 1:1-16:15, Acts 1:1-8:29, 10:14-21:2, 21:10-16, 21:18-22:10, 22:20-29 omitting Matt. 5:20, 30, 9:34, 21:44, 23:14, Mark 15:28, Luke 3:30, 5:39, 11:32, 36, 12:21, 19:25, 33, 22:20, 24:12, 40…"
+  },
+  "Ancient Greek/Commentaries/Codex Borgianus, designated by T or 029 [C].graphe": {
+    "summary": "Content: Luke 6:18-26, 18:2-9, 18:10-16, 32-42, 18:42-19:8, 21:33-38, 21:36, 22:1-3, 22:20-23:20, 24:25-27, 29-31, John 1:24-32, 3:10-17, 4:52-5:7, 6:28-67, 7:6-8:31 omitting Luke 22:43-44, 23:17, John 5:4, 7:53-8:11 Publication: [1-2,5-6,15-18] Amelineau, M.E., Notice des Manuscrits Coptes de la…"
+  },
+  "Ancient Greek/Commentaries/Codex Ephraemi Rescriptus, designated by C or 04 [C].graphe": {
+    "summary": "Content: Matt. 1:2-5:15, 7:5-17:26, 18:28-22:01, 22:03-20, 23:17-24:10, 24:45-25:30, 26:22-27:11, 27:47-28:14, Mark 1:17-6:31, 8:5-12:29, 13:19-16:20, Luke 1:2-2:5, 2:42-3:21, 4:25-6:4, 6:37-7:16, 8:28-12:3, 19:42-20:27, 21:21-22:19, 23:25-24:7, 24:45-53, John 1:3-40, 3:33-5:16, 6:38-7:3…"
+  },
+  "Ancient Greek/Commentaries/Codex Sinaiticus, designated by ℵ or 01 [C].graphe": {
+    "summary": "Content: Matt.-John, Rom.-2Thes., Heb., 1Tim.-Phlm, Acts, Jas.-Rev. omitting Matt. {12:47}, 16:3, 17:21, 18:11, 23:14, 24:35, Mark 1:33, 7:16, 9:44, 46, 10:36, 11:26, 15:28, 47, 16:9-20, Luke 10:32, {17:35}, 17:36, John 5:4, 7:53-8:11, 9:38, 16:15, {19:20}, 20:6, {21:25}, Acts {2:21}, 8:37, 15:24…"
+  },
+  "Ancient Greek/Commentaries/Codex Vaticanus, designated by B or 03 [C].graphe": {
+    "summary": "Content: Matt.-Acts, Jas.-Jude, Rom.-2Thes., Heb. 1:1-9:14 omitting Matt. 12:47, 16:3, 17:21, 18:11, 23:14, Mark 7:16, 9:44, 46, 11:26, 15:28, 16:9-20, Luke 17:36, 22:43-44, 23:17, John 5:4, 7:53-8:11, Acts 8:37, 15:34, 24:7, 28:29, Rom. 16:24, 1Pet. 5:3 Publication: Vercellone, Caroli, et al.…"
+  },
+  "Ancient Greek/Commentaries/Codex Washingtonianus, designated by W or 032 [C].graphe": {
+    "summary": "Content: Matt., John 1:1-14:15, 16:7-21:25, Luke, Mark 1:1-15:12, 15:38-16:20 omitting Matt. 4:20-21, Mark 1:43, 9:44, 46, 10:48, 11:26, Luke 3:24-38, 17:36, 19:25, 22:43-44, John 5:4, 12, 7:53-8:11, 9:38 Publication: Sanders, Henry A., Facsimile of the Washington Manuscript of the Four Gospels in…"
+  },
+  "Ancient Greek/Commentaries/Papyrus 115 (P. Oxy. 4499) [C].graphe": {
+    "summary": "Content: Rev. 2:1-3, 13-15, 27-29, 3:10-12, 5:8-9, 6:5-6, 8:3-8, 11-9:5, 9:7-16, 9:18-10:4, 10:8-11:5, 11:8-15, 11:18-12:5, 12:8-10, 12:12-17, 13:1-3, 13:6-16, 13:18-14:3, 14:5-7, 10-11, 14-15, 14:18-15:1, 15:4-7 Publication: Chappa, J., The Oxyrhynchus Papyri, vol. 66, no. 4499, Egypt Exploration…"
+  },
+  "Ancient Greek/Commentaries/Papyrus 45 (P. Chester Beatty I) [C].graphe": {
+    "summary": "Content: Matt. 20:24-32, 21:13-19, 25:41-26:39, Mark 4:33-5:2, 5:16-26, 5:38-6:3, 6:15-25, 36-50, 7:3-15, 7:25-8:1, 8:10-26, 8:34-9:9, 9:18-31, 11:27-12:1, 12:5-8, 13-19, 24-28, Luke 6:31-41, 6:45-7:7, 9:26-41, 9:45-10:1, 10:6-22, 10:26-11:1, 11:6-26, 28-46, 11:50-12:13, 12:18-37, 12:42-13:1…"
+  },
+  "Ancient Greek/Commentaries/Papyrus 46 (P. Chester Beatty II) [C].graphe": {
+    "summary": "Content: Rom. 5:17-6:14, 8:15-25, 27-35, 8:37-9:23, 10:1-11:22, 11:24-33, 11:35-16:23, Heb. 1:1-9:16, 9:18-10:20, 22-30, 10:32-13:25, 1Cor. 1:1-9:2, 9:3-15:15, 15:17-16:23, 2Cor. 1:1-2:1, 2:3-3:3, 3:5-11:10, 11:12-21, 11:23-13:13, Eph., Gal. 1:1-8, 1:10-2:21, 3:2-29, 4:2-17, 4:20-6:8, 6:10-6:18…"
+  },
+  "Ancient Greek/Commentaries/Papyrus 75 (P. Bodmer XIV, XV; Hanna Papyrus 1) [C].graphe": {
+    "summary": "Content: Luke 3:18-22, 3:33-4:2, 4:34-5:10, 5:37-6:4, 6:10-7:32, 7:35-39, 41-43, 7:46-9:2, 9:4-17:15, 17:19-18:18, 22:4-23:16, 23:18-24:53, John 11:45, 48-57, 12:3-13:10, 14:8-15:10 omitting Luke 17:36, 22:43-44, John 4:37, 5:4, 7:53-8:11, 9:38 Publication: Kasser, Rudolf and Victor Martin, Papyrus…"
+  },
+  "Ancient Greek/Commentaries/Swete's Septuagint w- critical apparatus [C].graphe": {
+    "summary": "The Old Testament in Greek, according to the Septuagint by Swete, Henry Barclay, 1835-1917 THE OLD TESTAMENT IN GREEK ACCORDING TO THE SEPTUAGINT edited by HENRY BARCLAY SWETE D.D. VOL. I - GENESIS–IV KINGS - Fourth Edition, 1909 - Reprinted 1925 VOL. II - I CRONICLES–TOBIT - Third Edition, 1907…"
+  },
+  "Ancient Greek/Commentaries/Text-Critical Greek New Testament [C].graphe": {
+    "summary": "Text-Critical Greek New Testament Public Domain Koine Greek — Ελληνιστική Κοινή"
+  },
+  "Ancient Greek/Dictionaries/An Intermediate Greek-English Lexicon - Henry George Liddell-Robert Sc.graphe": {
+    "summary": "A Greek-English Lexicon - Abridged (Liddell, Scott, Jones), best known as Middle Liddell/Scott - MLSJ."
+  },
+  "Ancient Greek/Dictionaries/Georg Autenrieth, A Homeric Dictionary.graphe": {
+    "summary": "Georg Autenrieth. A Homeric Dictionary for Schools and Colleges. New York. Harper and Brothers. 1891. Georg Autenrieth , director of the Gymnasium at Zweibrucken, compiled the Worterbuch zu den Homer-ischen Gedichten, which was published by Teubner in 1873. This is the well established dictionary…"
+  },
+  "Ancient Greek/Dictionaries/Греческо-русскій словарь, составленный А. Д. Вейсманомъ, 1899.graphe": {
+    "summary": "Греческо-русскій словарь, составленный А. Д. Вейсманомъ, бывшимъ ординарнымъ профессоромъ Императорскаго С.-Петербургскаго Историко-Филологическаго института. Издание пятое. Словарь удостоенъ Большой Петровской преміи. Цѣна 3 р. 20 к. С.-Петербургъ. Изданіе автора. 1899."
+  },
+  "Ancient Greek/Dictionaries/Симфония греческих словарных форм.graphe": {
+    "summary": "Словарь построен в виде отдельных словарных статей, расположенных в строго алфавитном порядке. После словарной статьи приведен перечень морфологических модификаций встречающихся в текстах Ветхого и Нового Завета. Все представленные варианты словарных форм являются ссылками на соответствующие…"
+  },
+  "Ancient Greek/Other/Αρχαίες ελληνικές μορφές λέξεων - StudioOneEditions.graphe": {
+    "summary": "Οι Αρχαίες Ελληνικές Μορφές Λέξεων είναι ένα μορφολογικό ευρετήριο λέξεων που καλύπτει τις ελληνικές λεξικές και κλιτές μορφές που βρίσκονται σε αρχαία ελληνικά κείμενα, πιθανότατα συσχετισμένες με τη Νέα Διαθήκη ή τη Septuagint. Χρησιμεύει ως εργαλείο αναφοράς που επιτρέπει στους χρήστες…"
+  },
+  "Arabic/Commentaries/الكنز الجليل في تفسير الإنجيل.graphe": {
+    "summary": "الكنز الجليل في تفسير الإنجيل للدكتور. وليم إدي السّنن القويم في تفسير أسفار العهد القديم للقس. وليم مارش"
+  },
+  "Armenian/Bibles/ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ՄԱՏԵԱՆ ՀԻՆ ԵՒ ՆՈՐ ԿՏԱԿԱՐԱՆԱՑ, հ. Յովհաննու Զօհրապեան վա.graphe": {
+    "summary": "ԱՍՏՈՒԱԾԱՇՈՒՆՉ ՄԱՏԵԱՆ ՀԻՆ ԵՒ ՆՈՐ ԿՏԱԿԱՐԱՆԱՑԸՍՏ ՃՇԳՐԻՏ ԹԱՐԳՄԱՆՈՒԹԵԱՆ ՆԱԽՆԵԱՑ ՄԵՐՈՑ` ՚Ի ՀԵԼԼԵՆԱԿԱՆՆ ՀԱՒԱՏԱՐՄԱԳՈՅՆ ԲՆԱԳՐԷ ՚Ի ՀԱՅԿԱԿԱՆՍ ԲԱՐԲԱՌ։ Նորոգապէս ՚ի լոյս ընծայեալ յընտրելագոյն գրչագիր գաղԳործարան Սրբոյն Ղազարուափարէ, համեմատութեամբ այլեւայլ օրինակաց, հանդերձ կարեւոր ծանօթութեամբք բնաբանին։…"
+  },
+  "Armenian/Commentaries/Աստուածաշունչ Մատեան Հին եւ Նոր Կտակարանաց - StudioOneEditions.graphe": {
+    "author": "Յովհաննու Զօհրապեան (Johannes Zohrab)",
+    "publisher": "Սրբոյն Ղազարու Տպարան (Tipografia Armena di San Lazzaro / Mechitarist Press, Venice)",
+    "summary": "Այս մոդուլը պարունակում է դասական հայկական Աստուածաշունչի հրատարակությունը, որը պատրաստել է մեխիտարիստ մեծաբան Յովհաննէս Զօհրապետրոսյան (Յովհաննէս Զօհրապեան) և հրատարակվել է Վենետիկի Սան Լազարո հայկական վանքում 1805 թվականին: Այն ներկայացնում է հին հայկական Ձեր Տիրոջ Խոսքերը՝ հայտնի որպես Արարատ…"
+  },
+  "Biblical Hebrew/Bibles/Delitzsch's Hebrew New Testament, 1885 (consonants).graphe": {
+    "summary": "Delitzsch's Hebrew New Testament (DHNT) Franz Delitzsch, 1885 Public Domain"
+  },
+  "Biblical Hebrew/Bibles/Delitzsch's Hebrew New Testament, 1885 (with vowels).graphe": {
+    "summary": "Delitzsch's Hebrew New Testament (DHNT) Franz Delitzsch, 1885 Public Domain"
+  },
+  "Biblical Hebrew/Bibles/Подстрочная Еврейская Библия.graphe": {
+    "summary": "Подстрочная Еврейская Библия на русском языке представляет Ленинградский Кодекс с огласовками и знаками интонации. В модуле IHBT+ используется система нумерации слов по Лексикону Джеймса Стронга . Транслитерация набрана кириллицей, с ударениями в словах. Подстрочный перевод Самуэля Ким. Этот модуль…"
+  },
+  "Biblical Hebrew/Dictionaries/Еврейскій и Халдейскій этимологическій словарь к книгамъ Ветхаго Завет.graphe": {
+    "summary": "Еврейскій и Халдейскій этимологическій словарь к книгамъ Ветхаго Завета составилъ Инспекторъ Виленскаго Еврейскаго Учительскаго Института, Р. Н. Штейнбергъ Томъ I. Еврейско-русскій. Вильна. Въ типографіи Л. Л. Манца, на Квасномъ переулкѣ, въ д. Киссина № 1195/6. 1878. Дозволено цензурою.— 10 марта…"
+  },
+  "Church Slavonic/Bibles/Псалтирь на церковнославянском с ударениями (гражданский шрифт).graphe": {
+    "summary": "Псалтирь на церковнославянском с ударениями (гражданский шрифт) для заучивания наизусть"
+  },
+  "Church Slavonic/Bibles/Церковнославянская Библия издания 1900 - StudioGraphēEditions.graphe": {
+    "author": "Священный Синод Русской Православной Церкви",
+    "publisher": "Синодальная типография",
+    "summary": "The Church Slavonic Bible of the 1900 edition represents an authoritative Synodal text of Holy Scripture in Church Slavonic, tracing back to the Elizabeth Bible of 1751 and its subsequent revised reprints. The text is based on the Greek Septuagint for the Old Testament and on the Greek New…"
+  },
+  "Church Slavonic/Dictionaries/Лексис Лаврентія Зизанія, 1085-1081.graphe": {
+    "summary": "Лексис, Сирѣчь реченїя, Въкратъцѣ събранъны и из словенскаго языка на простый рускій діалектъ истолъкованы»; видання 1596 р., м.Вільно. Автор: Лаврентій Зизаній (Зизаній-Тустановський)"
+  },
+  "Church Slavonic/Dictionaries/Синонїма славеноросскаѧ.graphe": {
+    "summary": "«Синонїма Славеноросскаѧ» - анонімний рукописний словник з другої пол. 17 століття ділової української мови (з латинізмами, ц.-слов'янізмами й численними полонізмами та кальками з них), з помилками переписаний з невідомого ориґіналу й оправлений з «Граматикою» М. Смотрицького (1619) кол. бібліотеки…"
+  },
+  "Czech/Bibles/Bible kralická, 1579 (NZ).graphe": {
+    "summary": "Jednota bratrská, 1579 (Nový zákon)"
+  },
+  "Czech/Bibles/Dr. Jan Ladislav Sýkora (NZ - 1922).graphe": {
+    "summary": "Dr. Jan Ladislav Sýkora (1922) - Nový zákon"
+  },
+  "Czech/Lexicons/Řecko-český slovník prof. Tichého.graphe": {
+    "summary": "Řecko-český slovník prof. Tichého. Strongovými čísly osadil Martin Volný. Slova, která se nachází v řeckém Textu Receptu, a která ve slovníku chyběla, doplnil Libor Diviš. Součástí tohoto modulu je i morfologie řeckého textu v češtině (přeložil Libor Diviš)."
+  },
+  "English (United States)/Bibles/Brenton Septuagint Translation - StudioOneEditions.graphe": {
+    "author": "Sir Lancelot Charles Lee Brenton",
+    "publisher": "Samuel Bagster and Sons",
+    "summary": "The Brenton Septuagint Translation is Sir Lancelot Charles Lee Brenton's landmark English rendering of the Greek Septuagint (LXX), first published in 1851 by Samuel Bagster and Sons in London. Brenton worked from the Codex Vaticanus as his primary textual base, producing a literal, scholarly…"
+  },
+  "English (United States)/Bibles/Crossword Project King James Version (with embedded Strong's numbers).graphe": {
+    "summary": "This is version 1.0 of the cKJV, the updated language version of the KJV for the Crossword Project. In addition, many Strong's number errors were fixed, but it is expected that about half of the errors originally in the KJV files received still exists."
+  },
+  "English (United States)/Bibles/James Murdock Translation of the Peshitta, 1851.graphe": {
+    "summary": "The New Testament, A Literal Translation from the Syriac Peshito Version James Murdock, 1851"
+  },
+  "English (United States)/Bibles/King James Bible 1611- Pure Cambridge Edition, ca 1900.graphe": {
+    "summary": "The Authorized King James Version 1611: Pure Cambridge Edition, ca 1900 Formatted with embedded Strong's Numbers, Red letter edition"
+  },
+  "English (United States)/Bibles/King James Version - StudioOneEditions.graphe": {
+    "publisher": "Cambridge University Press",
+    "summary": "The King James Version (KJV), also known as the Authorized Version, is the landmark English translation of the Christian Bible commissioned by King James I of England and first published in 1611. Produced by approximately 47 scholars working from the best available Hebrew and Greek manuscripts of…"
+  },
+  "English (United States)/Bibles/King James' Version with cross references, 1914.graphe": {
+    "summary": "Free, King James' version with 49,775 cross references from A. J. Holman Company's Holman Home Bible, 1914"
+  },
+  "English (United States)/Bibles/New Heart English Bible (NHEB) - StudioGraphēEditions.graphe": {
+    "author": "Wayne A. Mitchell",
+    "summary": "The New Heart English Bible (NHEB) is a modern English translation of the Holy Scriptures produced as a revision and updating of the World English Bible (WEB), itself derived from the American Standard Version of 1901. Wayne A. Mitchell undertook the translation with the goal of producing a…"
+  },
+  "English (United States)/Bibles/New Heart English Bible - StudioOneEditions.graphe": {
+    "author": "Wayne A. Mitchell",
+    "summary": "The New Heart English Bible is a modern English translation of the Holy Scriptures produced by Wayne A. Mitchell, designed to be clear, accurate, and readable for contemporary audiences. It draws on the best available Hebrew, Aramaic, and Greek source texts and aims to render the meaning faithfully…"
+  },
+  "English (United States)/Bibles/Septuagint with Apocrypha- Greek and English - StudioOneEditions.graphe": {
+    "author": "Lancelot C. L. Brenton",
+    "publisher": "Samuel Bagster & Sons",
+    "summary": "The Brenton Septuagint Translation is the landmark English translation of the Septuagint (LXX) — the ancient Greek translation of the Hebrew Old Testament — produced by Sir Lancelot Charles Lee Brenton and first published in 1844 (with the definitive edition appearing in 1851 and reissued by Samuel…"
+  },
+  "English (United States)/Bibles/The 1599 Geneva Bible - StudioGraphēEditions.graphe": {
+    "author": "Dr. Marshall Foster",
+    "publisher": "Tolle Lege Press",
+    "summary": "A facsimile reprint of the 1599 edition of the Geneva Bible, one of the most historically significant English translations of Scripture produced during the Reformation era. Originally translated by Protestant scholars exiled in Geneva under the influence of John Calvin and Theodore Beza, it was the…"
+  },
+  "English (United States)/Bibles/The Living Oracles New Testament - StudioOneEditions.graphe": {
+    "author": "Alexander Campbell",
+    "publisher": "Henry Fall",
+    "summary": "The Living Oracles is Alexander Campbell's 1826 translation of the New Testament, drawing primarily on the prior work of George Campbell, James Macknight, and Philip Doddridge, with additional notes and revisions by Alexander Campbell himself. Produced within the Restoration Movement context, it…"
+  },
+  "English (United States)/Bibles/The Septuagint with Apocrypha- Greek and English - StudioOneEditions.graphe": {
+    "author": "Sir Lancelot C. L. Brenton",
+    "publisher": "Samuel Bagster and Sons",
+    "summary": "Sir Lancelot Charles Lee Brenton's 1851 English translation of the Septuagint (LXX) is the most widely used English rendering of the Greek Old Testament, including the Apocrypha. Brenton worked from the Codex Vaticanus and produced a parallel Greek-English edition, with the English translation…"
+  },
+  "English (United States)/Bibles/Thomson LXX & NT, 1808.graphe": {
+    "summary": "The Holy Bible, containing the Old and New Covenant, commonly called the Old and New Testament: translated from the Greek. By Charles Thomson, Late Secretary to the Congress of the United States. Philadelphia: Printed by Jain Aitken, no. 71, North Third Street. 1808 Charles Thomson (1729-1824) made…"
+  },
+  "English (United States)/Bibles/Tyndale Bible.graphe": {
+    "summary": "William Tyndale, 1522"
+  },
+  "English (United States)/Bibles/World English Bible (with Strong's numbers).graphe": {
+    "summary": "cWEB is the Crossword Project version of the World English Bible. Several glaring and undisputable errors in the text have been corrected (incorrect numbers, missing words, especially the Old Testament, and a few corrections in the New Testament). The error corrections do not affect doctrine or…"
+  },
+  "English (United States)/Bibles/World English Bible British Edition - StudioOneEditions.graphe": {
+    "author": "Michael Paul Johnson",
+    "publisher": "eBible.org",
+    "summary": "The World English Bible British Edition (WEBBE) is a public domain translation of the Holy Bible produced under the editorship of Michael Paul Johnson, representing a revision of the American Standard Version of 1901 updated into modern English. It follows the same textual base and translation…"
+  },
+  "English (United States)/Bibles/Young's Literal Translation.graphe": {
+    "summary": "Robert Young, 1898"
+  },
+  "English/Bibles/World Messianic Bible British Edition - StudioOneEditions.graphe": {
+    "publisher": "eBible.org",
+    "summary": "The World Messianic Bible British Edition (WMBBE) is an update of the World English Bible adapted to use British spelling conventions, produced under the auspices of eBible.org. It is a modern, freely distributable translation of the Holy Bible into English, based on the American Standard Version…"
+  },
+  "English/Commentaries/1599 Geneva Bible.graphe": {
+    "author": "Dr. Marshall Foster",
+    "publisher": "Tolle Lege Press",
+    "summary": "A facsimile reprint of the 1599 edition of the Geneva Bible, one of the most historically significant English translations of Scripture, originally produced by Protestant reformers exiled in Geneva under the editorial leadership of scholars such as William Whittingham, Miles Coverdale, and John…"
+  },
+  "English/Commentaries/An Interpretation of the English Bible - StudioOneEditions.graphe": {
+    "author": "Benajah Harvey Carroll",
+    "publisher": "Broadman Press",
+    "summary": "An Interpretation of the English Bible is a monumental 17-volume expository commentary by B. H. Carroll (1843–1914), founder of Southwestern Baptist Theological Seminary, compiled from his decades of Bible teaching and lectures. Carroll approaches Scripture with a reverent Baptist theological…"
+  },
+  "English/Commentaries/Annotations upon the Holy Bible - StudioOneEditions.graphe": {
+    "author": "Matthew Poole",
+    "publisher": "Thomas Parkhurst",
+    "summary": "Matthew Poole's Annotations upon the Holy Bible, commonly known as his Commentary on the Holy Bible, is a condensed three-volume Scripture commentary compiled from Poole's own extensive Latin synopsis of theologians and completed posthumously by fellow Nonconformist ministers after his death in…"
+  },
+  "English/Commentaries/Barnes' Notes on the New Testament - StudioOneModernisedEditions.graphe": {
+    "author": "Albert Barnes",
+    "publisher": "Blackie & Son",
+    "summary": "Barnes' Notes on the New Testament is a widely used 19th-century evangelical commentary written by Albert Barnes, a Presbyterian minister. The work provides verse-by-verse exposition of the entire New Testament, written in accessible prose aimed at both clergy and lay readers. Barnes draws on Greek…"
+  },
+  "English/Commentaries/Brenton Septuagint Translation.graphe": {
+    "summary": "Translation of the Greek Septuagint into English by Sir Lancelot Charles Lee Brenton Published in 1851, and now in the Public Domain."
+  },
+  "English/Commentaries/Commentary on the Bible - StudioOneEditions.graphe": {
+    "author": "Leslie M. Grant",
+    "summary": "Leslie M. Grant's Commentary on the Bible is a verse-by-verse expository work written from a Plymouth Brethren theological perspective, covering the entirety of Scripture. Grant approaches the biblical text with a strong emphasis on typology, dispensational distinctions, and the spiritual…"
+  },
+  "English/Commentaries/Commentary on the Gospel of Luke - StudioOneModernisedEditions.graphe": {
+    "author": "Frédéric Louis Godet",
+    "publisher": "T & T Clark",
+    "summary": "Frédéric Louis Godet's Commentary on the Gospel of Luke is a thorough exegetical work by the distinguished Swiss Reformed theologian, originally written in French and widely translated into English. The commentary is celebrated for its philological precision, careful grammatical analysis of the…"
+  },
+  "English/Commentaries/Commentary on the New Testament - StudioOneModernisedEditions.graphe": {
+    "author": "William Baxter Godbey",
+    "publisher": "God's Revivalist Office",
+    "summary": "William Baxter Godbey (1833–1920) was a Methodist holiness evangelist and biblical scholar who produced a multi-volume commentary on the entire New Testament, working through the books in an unconventional reverse order beginning with Revelation. His commentary is noted for its use of the Greek…"
+  },
+  "English/Commentaries/Commentary on the Psalms - StudioOneModernisedEditions.graphe": {
+    "author": "Ernst Wilhelm Hengstenberg",
+    "publisher": "T. & T. Clark",
+    "summary": "Hengstenberg's Commentary on the Psalms is a monumental Reformed-orthodox exegetical work by the German theologian Ernst Wilhelm Hengstenberg (1802–1869), originally published in German and translated into English by T. & T. Clark in their Foreign Theological Library series. The work is noted for…"
+  },
+  "English/Commentaries/Concise Bible Commentary - StudioOneEditions.graphe": {
+    "author": "James Martin Gray",
+    "publisher": "Hendrickson Publishers",
+    "summary": "James Martin Gray's Concise Bible Commentary is a survey-style commentary covering every book of the Bible in a question-and-answer format, designed to guide readers through the key teachings and structure of Scripture in a clear, accessible manner. Originally written by Gray, a prominent Bible…"
+  },
+  "English/Commentaries/Ezekiel and the Book of His Prophecy- An - StudioOneModernisedEditions.graphe": {
+    "author": "Patrick Fairbairn",
+    "publisher": "T. & T. Clark",
+    "summary": "Patrick Fairbairn's 'Ezekiel and the Book of His Prophecy' is a thorough exegetical and expository commentary on the book of Ezekiel, first published in Edinburgh in the nineteenth century. Fairbairn, Principal of the Free Church College in Glasgow and renowned author of 'The Typology of…"
+  },
+  "English/Commentaries/Horae Hebraicae et Talmudicae (Exercitat - StudioOneModernisedEditions.graphe": {
+    "author": "John Lightfoot",
+    "publisher": "Robert Scot, Thomas Basset, Richard Chiswell, and Richard Bentley",
+    "summary": "Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') by John Lightfoot (1602–1675) is a monumental scholarly commentary drawing extensively on rabbinic, Talmudic, and Jewish literary sources to illuminate the New Testament. The work on Matthew, addressed to the students of Catharine Hall…"
+  },
+  "English/Commentaries/Keil and Delitzsch Commentary on the Old - StudioOneModernisedEditions.graphe": {
+    "author": "Carl Friedrich Keil and Franz Delitzsch",
+    "publisher": "T. & T. Clark",
+    "summary": "The Keil and Delitzsch Commentary on the Old Testament is a monumental 19th-century German Lutheran scholarly commentary covering every book of the Old Testament, originally published in German and translated into English by T. & T. Clark of Edinburgh. Carl Friedrich Keil and Franz Delitzsch…"
+  },
+  "English/Commentaries/Keil and Delitzsch Commentary on the Old Testament - StudioOneEditions.graphe": {
+    "author": "Carl Friedrich Keil and Franz Delitzsch",
+    "publisher": "Hendrickson Publishers",
+    "summary": "The Keil and Delitzsch Commentary on the Old Testament is a monumental 10-volume exegetical work originally composed in German in the nineteenth century and translated into English, covering every book of the Hebrew Old Testament with rigorous philological and theological analysis. Keil and…"
+  },
+  "English/Commentaries/Matthew Henry's Commentary on the Whole - StudioOneModernisedEditions.graphe": {
+    "author": "Matthew Henry",
+    "publisher": "Fleming H. Revell Company",
+    "summary": "Matthew Henry's Commentary on the Whole Bible is a comprehensive verse-by-verse expository commentary completed in 1710, covering the entire Old and New Testaments with devotional depth and practical application. Henry, a Nonconformist minister, is celebrated for his rich, accessible prose that…"
+  },
+  "English/Commentaries/Matthew Henry's Concise Commentary on th - StudioOneModernisedEditions.graphe": {
+    "author": "Matthew Henry",
+    "publisher": "Religious Tract Society",
+    "summary": "Matthew Henry's Concise Commentary on the Whole Bible is an abridgement of Matthew Henry's celebrated six-volume complete commentary, condensed into a single volume for broader popular use. Originally prepared by various editors drawing on Henry's fuller work, it provides brief but devotionally…"
+  },
+  "English/Commentaries/Notes on Scripture - StudioOneModernisedEditions.graphe": {
+    "author": "Jonathan Edwards",
+    "publisher": "Yale University Press",
+    "summary": "Jonathan Edwards' Notes on Scripture is a collection of detailed exegetical observations compiled by the eminent 18th-century Puritan theologian and philosopher throughout his ministry. The work engages closely with the Hebrew and Greek texts, offering typological, covenantal, and philological…"
+  },
+  "English/Commentaries/Notes on the Bible - StudioOneModernisedEditions.graphe": {
+    "author": "Jonathan Edwards",
+    "summary": "Jonathan Edwards' Notes on the Bible comprises the exegetical and explanatory annotations compiled by the eminent 18th-century American Puritan theologian Jonathan Edwards (1703–1758) across his lifetime of Scripture study. The work offers brief but theologically rich comments on selected passages…"
+  },
+  "English/Commentaries/The Book of Ruth - StudioOneModernisedEditions.graphe": {
+    "author": "Hamilton Smith",
+    "summary": "Hamilton Smith's commentary on the Book of Ruth is a devotional and expository study that traces the spiritual themes of the book through three movements: Ruth as the Stranger (chapter 1), Ruth as the Gleaner (chapter 2), and Ruth as the Bride (chapters 3–4). Smith, a Brethren writer active in the…"
+  },
+  "English/Commentaries/The Expositor's Bible - StudioOneModernisedEditions.graphe": {
+    "author": "W. Robertson Nicoll (ed.)",
+    "publisher": "Hodder & Stoughton",
+    "summary": "The Expositor's Bible is a major Victorian-era multivolume commentary series edited by W. Robertson Nicoll, featuring contributions from leading British scholars of the late 19th and early 20th centuries. Each volume covers a book or section of Scripture with a blend of theological depth, literary…"
+  },
+  "English/Commentaries/The Expositor's Greek Testament - StudioOneEditions.graphe": {
+    "author": "William Robertson Nicoll",
+    "publisher": "Hodder & Stoughton",
+    "summary": "The Expositor's Greek Testament is a landmark five-volume scholarly commentary edited by W. Robertson Nicoll, first published between 1897 and 1910, bringing together leading British and American New Testament scholars of the era. Each book of the New Testament receives a critical introduction, a…"
+  },
+  "English/Commentaries/The Great Texts of the Bible - StudioOneModernisedEditions.graphe": {
+    "author": "James Hastings",
+    "publisher": "T&T Clark",
+    "summary": "The Great Texts of the Bible is a multi-volume expository and homiletical commentary edited by James Hastings, published between 1910 and 1915. It organises its treatment around key Scripture passages, providing theological exposition, illustrative material, and practical application for preachers…"
+  },
+  "English/Commentaries/The Preacher's Complete Homiletical Commentary.graphe": {
+    "summary": "The Preacher's Complete Homiletical Commentary, by Joseph Exell, William Jones, George Barlow, W. Frank Scott, and others, was published in 37 volumes as a sermon preparation and study resource, 1892"
+  },
+  "English/Commentaries/Wesley's Notes on the Bible - StudioOneModernisedEditions.graphe": {
+    "author": "John Wesley",
+    "publisher": "Wesleyan Methodist Book Room",
+    "summary": "Wesley's Notes on the Bible is John Wesley's concise verse-by-verse commentary covering the entire Scripture, originally published as 'Explanatory Notes upon the Old Testament' (1765) and 'Explanatory Notes upon the New Testament' (1755). Written for the edification of ordinary believers rather…"
+  },
+  "English/Cross-References/Scofield Reference Bible.graphe": {
+    "summary": "The Scofield Reference Bible - The Holy Bible / Containing the Old and New Testaments / Authorized Version / With a New System of Corrected Topical References to all the Greater Themes of Scripture, with Annotations, Revised Marginal Renderings, Summaries, Definitions, and Index To which are added…"
+  },
+  "English/Devotionals/Daily Bible Illustrations- John Kitto - Evening - StudioGraphēEditions.graphe": {
+    "author": "John Kitto",
+    "publisher": "Oliphant and Sons",
+    "summary": "Daily Bible Illustrations: Evening Series by John Kitto offers devotional and expository commentary on Scripture arranged for nightly reading throughout the year, complementing the companion Morning Series. Kitto draws extensively on Eastern customs, geography, archaeology, and manners to…"
+  },
+  "English/Devotionals/Daily Bible Illustrations- Morning Series - StudioGraphēEditions.graphe": {
+    "author": "John Kitto",
+    "publisher": "William Oliphant and Sons",
+    "summary": "Being Original Readings for a Year on Subjects Connected with Sacred History, Biography, Geography, Antiquities, and Literature. John Kitto's Daily Bible Illustrations is the devotional and scholarly series designed to enrich the reader's engagement with Scripture through historical, geographical…"
+  },
+  "English/Devotionals/Evening by Evening - StudioGraphēEditions.graphe": {
+    "author": "Charles Haddon Spurgeon",
+    "publisher": "Passmore and Alabaster",
+    "summary": "Evening by Evening is a devotional collection of nightly readings drawn from Scripture, composed by the Victorian Baptist preacher Charles Haddon Spurgeon as a companion volume to his earlier Morning by Morning. Each entry pairs a biblical text with an extended meditation designed to close the day…"
+  },
+  "English/Devotionals/Golden Treasury for the Children of God- C H Bo - StudioGraphēEditions.graphe": {
+    "author": "Carl Heinrich von Bogatzky",
+    "publisher": "J. Nisbet & Co.",
+    "summary": "Carl Heinrich von Bogatzky (1690–1774) was a German Pietist writer whose devotional compilation became one of the most widely circulated daily Bible reading guides in Protestant Europe and Britain. Originally published in German as 'Güldenes Schatzkästlein der Kinder Gottes' in 1718, the work…"
+  },
+  "English/Devotionals/Interpreter (Year 2), Spurgeon.graphe": {
+    "summary": "The Interpreter: Spurgeon's Devotional Bible, Charles Haddon Spurgeon"
+  },
+  "English/Devotionals/Morning by Morning- by Charles Haddon Spurgeon - StudioGraphēEditions.graphe": {
+    "author": "Charles Haddon Spurgeon",
+    "publisher": "Passmore and Alabaster",
+    "summary": "Morning by Morning is a collection of 365 daily devotional readings drawn from the biblical text, written by the celebrated Victorian Baptist preacher Charles Haddon Spurgeon and first published in 1865. Each entry meditates on a short Scripture passage, offering evangelical exposition, pastoral…"
+  },
+  "English/Devotionals/The Bent-Knee Time- Samuel Dickey Gordon - StudioGraphēEditions.graphe": {
+    "author": "Samuel Dickey Gordon",
+    "publisher": "Fleming H. Revell Company",
+    "summary": "Samuel Dickey Gordon's devotional volume focuses on the discipline and theology of prayer, presenting it as the foundational act of Christian communion with God. Drawing on Gordon's characteristic plain-spoken evangelical piety, the book explores how kneeling before God — the 'bent-knee time' —…"
+  },
+  "English/Devotionals/The Continual Burnt Offering- (Daily Meditation - StudioGraphēEditions.graphe": {
+    "author": "Henry Allan Ironside",
+    "publisher": "Loizeaux Brothers",
+    "summary": "A devotional commentary providing a meditation for each day of the year drawn from selected biblical texts spanning both the Old and New Testaments. Reflecting Ironside's characteristic Plymouth Brethren evangelical theology, the meditations emphasize the centrality of Christ in all of Scripture…"
+  },
+  "English/Devotionals/The Gospels Illustrated - StudioGraphēEditions.graphe": {
+    "author": "Favell Lee Mortimer",
+    "publisher": "Religious Tract Society",
+    "summary": "Favell Lee Mortimer's devotional commentary on the four Gospels offers a harmonised, narrative-driven exposition aimed at readers seeking spiritual edification alongside biblical understanding. Written in an accessible yet theologically grounded style, it reflects the evangelical Anglican piety…"
+  },
+  "English/Devotionals/Year Book of the Church and Sunday School (J. R - StudioGraphēEditions.graphe": {
+    "author": "James Russell Miller",
+    "publisher": "Thomas Y. Crowell & Co.",
+    "summary": "A devotional annual compiled by the prolific American Presbyterian pastor and writer J. R. Miller, designed to provide daily spiritual readings and meditations drawn from biblical themes for use in personal piety, family worship, and Sunday school settings. Miller's characteristic approach blends…"
+  },
+  "English/Dictionaries/ATSBD - StudioOneEditions.graphe": {
+    "publisher": "American Tract Society",
+    "summary": "The American Tract Society Bible Dictionary is a nineteenth-century evangelical biblical reference work published under the auspices of the American Tract Society, one of the most influential religious publishing organisations in antebellum America. It presents alphabetically arranged entries…"
+  },
+  "English/Dictionaries/ATSBD - StudioOneModernEditions.graphe": {
+    "publisher": "American Tract Society",
+    "summary": "The American Tract Society Bible Dictionary is a nineteenth-century evangelical biblical reference work published under the auspices of the American Tract Society, one of the most influential religious publishing organisations in antebellum America. It presents alphabetically arranged entries…"
+  },
+  "English/Dictionaries/DAC - StudioOneEditions.graphe": {
+    "author": "James Hastings",
+    "publisher": "T. & T. Clark",
+    "summary": "The Dictionary of the Apostolic Church, edited by James Hastings, is a comprehensive two-volume reference work covering the history, theology, persons, and institutions of the early Christian church as reflected in the Acts of the Apostles and the Epistles. It follows the model of Hastings' earlier…"
+  },
+  "English/Dictionaries/DAC - StudioOneModernEditions.graphe": {
+    "author": "James Hastings",
+    "publisher": "T. & T. Clark",
+    "summary": "The Dictionary of the Apostolic Church, edited by James Hastings, is a comprehensive two-volume reference work covering the history, theology, persons, and institutions of the early Christian church as reflected in the Acts of the Apostles and the Epistles. It follows the model of Hastings' earlier…"
+  },
+  "English/Dictionaries/DCG - StudioOneEditions.graphe": {
+    "author": "James Hastings",
+    "publisher": "T&T Clark",
+    "summary": "The Dictionary of Christ and the Gospels, edited by James Hastings and first published in two volumes in 1906–1908, is a comprehensive scholarly reference work covering every person, place, event, concept, and theological theme found in the four Gospels and related to the person of Jesus Christ. It…"
+  },
+  "English/Dictionaries/DCG - StudioOneModernEditions.graphe": {
+    "author": "James Hastings",
+    "publisher": "T&T Clark",
+    "summary": "The Dictionary of Christ and the Gospels, edited by James Hastings and first published in two volumes in 1906–1908, is a comprehensive scholarly reference work covering every person, place, event, concept, and theological theme found in the four Gospels and related to the person of Jesus Christ. It…"
+  },
+  "English/Dictionaries/DPBN - StudioOneEditions.graphe": {
+    "author": "J.B. Jackson",
+    "publisher": "Loizeaux Brothers",
+    "summary": "The Dictionary of Proper Bible Names by J.B. Jackson is a compact reference work that provides etymological meanings and interpretations for the proper names found throughout the Bible. Each entry lists the name with its phonetic pronunciation, followed by a concise rendering of its Hebrew or Greek…"
+  },
+  "English/Dictionaries/Faus - StudioOneEditions.graphe": {
+    "author": "Andrew Robert Fausset",
+    "publisher": "Funk & Wagnalls",
+    "summary": "Fausset's Bible Dictionary, originally published in the nineteenth century by Andrew Robert Fausset, is a comprehensive alphabetical reference work covering persons, places, objects, and theological themes found throughout the Old and New Testaments. It draws on the scholarship of its era to…"
+  },
+  "English/Dictionaries/Faus - StudioOneModernEditions.graphe": {
+    "author": "Andrew Robert Fausset",
+    "publisher": "Funk & Wagnalls",
+    "summary": "Fausset's Bible Dictionary, originally published in the nineteenth century by Andrew Robert Fausset, is a comprehensive alphabetical reference work covering persons, places, objects, and theological themes found throughout the Old and New Testaments. It draws on the scholarship of its era to…"
+  },
+  "English/Dictionaries/HPMCD - StudioOneEditions.graphe": {
+    "author": "Robert Hawker",
+    "summary": "Hawker's Poor Man's Concordance and Dictionary is a devotional biblical reference work by the Calvinist Anglican minister Robert Hawker (1753–1827), written to make Scripture study accessible to ordinary readers. The work combines concordance-style word listings with dictionary-style expositions…"
+  },
+  "English/Dictionaries/HPMCD - StudioOneModernEditions.graphe": {
+    "author": "Robert Hawker",
+    "summary": "Hawker's Poor Man's Concordance and Dictionary is a devotional biblical reference work by the Calvinist Anglican minister Robert Hawker (1753–1827), written to make Scripture study accessible to ordinary readers. The work combines concordance-style word listings with dictionary-style expositions…"
+  },
+  "English/Dictionaries/PCBL - StudioOneEditions.graphe": {
+    "author": "John Kitto",
+    "summary": "The Popular Cyclopedia of Biblical Literature is an abridged and popularised version of John Kitto's larger Cyclopaedia of Biblical Literature, condensed for a wider readership and published in the mid-nineteenth century. It covers persons, places, customs, natural history, and theological topics…"
+  },
+  "English/Dictionaries/PCBL - StudioOneModernEditions.graphe": {
+    "author": "John Kitto",
+    "summary": "The Popular Cyclopedia of Biblical Literature is an abridged and popularised version of John Kitto's larger Cyclopaedia of Biblical Literature, condensed for a wider readership and published in the mid-nineteenth century. It covers persons, places, customs, natural history, and theological topics…"
+  },
+  "English/Dictionaries/WD1 - StudioOneEditions.graphe": {
+    "author": "Noah Webster",
+    "publisher": "S. Converse",
+    "summary": "Webster's Dictionary of 1828, formally titled 'An American Dictionary of the English Language,' is Noah Webster's landmark lexicographical work and the first major dictionary to focus on American English. It contains definitions of approximately 70,000 words, many of which had never appeared in any…"
+  },
+  "English/Dictionaries/WD1 - StudioOneModernEditions.graphe": {
+    "author": "Noah Webster",
+    "publisher": "S. Converse",
+    "summary": "Webster's Dictionary of 1828, formally titled 'An American Dictionary of the English Language,' is Noah Webster's landmark lexicographical work and the first major dictionary to focus on American English. It contains definitions of approximately 70,000 words, many of which had never appeared in any…"
+  },
+  "English/Dictionaries/en-be - StudioOneEditions.graphe": {
+    "summary": "An English–Belarusian bilingual dictionary of 10,866 entries, giving Belarusian equivalents for English words. The author and the original publication have not yet been identified."
+  },
+  "English/Dictionaries/en-fr - StudioOneEditions.graphe": {
+    "summary": "This bilingual English-French dictionary module provides word-for-word translations between English and French, covering a broad general vocabulary useful for Bible study, translation comparison, and cross-linguistic reference. It enables users of Bible software to look up French equivalents of…"
+  },
+  "English/Dictionaries/en-hu - StudioOneEditions.graphe": {
+    "summary": "The Angol-Magyar Szótár (English-Hungarian Dictionary) is a bilingual general and biblical dictionary providing Hungarian equivalents for English words and expressions. Designed for use within Bible software environments, it assists Hungarian-speaking users in interpreting English-language source…"
+  },
+  "English/Dictionaries/en-lv - StudioOneEditions.graphe": {
+    "summary": "An English-Latvian bilingual dictionary providing word-for-word translations and definitions from English into Latvian. Such reference works serve as essential tools for language learners, translators, and scholars working with Latvian-language Biblical and theological texts. The module enables…"
+  },
+  "English/Dictionaries/en-ru - StudioOneEditions.graphe": {
+    "author": "Лукин",
+    "summary": "This is an English-Russian dictionary of New Testament terminology compiled by Lukin, designed to assist Russian-speaking students and scholars of the Bible in understanding English-language theological and biblical vocabulary. The dictionary provides Russian equivalents and explanations for…"
+  },
+  "English/Dictionaries/en-ru-M - StudioOneEditions.graphe": {
+    "author": "Мюллер, Владимир Карлович",
+    "summary": "The Müller English-Russian Dictionary (Англо-Русский словарь В. К. Мюллера) is one of the most widely used and authoritative English-Russian bilingual dictionaries in the Russian-speaking world, containing approximately 66,000 headwords with translations, usage examples, and idiomatic phrases.…"
+  },
+  "English/Dictionaries/en-ru-M2 - StudioOneEditions.graphe": {
+    "author": "Владимир Карлович Мюллер",
+    "summary": "The Müller English-Russian Dictionary (Англо-Русский словарь В. К. Мюллера) is one of the most widely used and authoritative English-Russian bilingual dictionaries in the Russian-speaking world, containing approximately 66,000 headwords with phonetic transcriptions, grammatical notes, and Russian…"
+  },
+  "English/Dictionaries/en-sr - StudioOneEditions.graphe": {
+    "summary": "This module is an English-to-Serbian bilingual dictionary providing Serbian equivalents and translations for English words and phrases. The text sample confirms its bilingual nature, showing English source terms rendered into Serbian (e.g., 'mermer' for marble, 'mars' for March, 'jagodicna kost'…"
+  },
+  "English/Dictionaries/en-tg - StudioOneEditions.graphe": {
+    "summary": "An English–Tajik bilingual dictionary of 4,047 entries, giving Tajik equivalents for English words. The author and the original publication have not yet been identified."
+  },
+  "English/Lexicons/Gesenius' Hebrew and Chaldee Lexicon to the Old Testament Scriptures c.graphe": {
+    "summary": "The intention behind this module was to arrange Gesenius' Lexicon by Strong's numbers. Gesenius'…"
+  },
+  "English/Lexicons/Strong's Exhaustive Concordance (Enhanced).graphe": {
+    "summary": "Strong's Exhaustive Concordance (Enhanced) combination of following materials: * Dictionary of Greek Words taken from Strong's Exhaustive Concordance * by James Strong, S.T.D., LL.D. * 1890 * A Concise Dictionary of the Words in the Hebrew Bible * with their Renderings in the King James Version *…"
+  },
+  "English/Lexicons/The unabridged Brown-Driver-Briggs Hebrew and English Lexicon combined.graphe": {
+    "summary": "In this module, the unabridged Brown-Driver-Briggs Hebrew and English Lexicon (BDB Lexicon) is…"
+  },
+  "English/Reading Plans/A Calendar for Daily Readings of the Word of God - StudioOneEditions.graphe": {
+    "author": "Robert Murray M'Cheyne",
+    "summary": "Originally devised by Robert Murray M'Cheyne in 1842 for his congregation at St Peter's Church in Dundee, Scotland, this reading plan guides participants through the entire Bible once and the New Testament and Psalms twice within a single calendar year. The plan divides each day's reading into four…"
+  },
+  "English/Reading Plans/Pentateuch and History of Israel - StudioOneEditions.graphe": {
+    "summary": "The Pentateuch and History of Israel reading plan is a structured Scripture reading schedule designed to guide readers systematically through the first five books of the Bible (Genesis through Deuteronomy) and the subsequent historical books that narrate Israel's story from the conquest of Canaan…"
+  },
+  "Esperanto/Bibles/La Sankta Biblio, sen Ĉapelo.graphe": {
+    "summary": "Zamenhof, 1915, Formatita, Ruĝa literoj"
+  },
+  "Esperanto/Bibles/La Sankta Biblio.graphe": {
+    "summary": "Zamenhof, 1915, Formatita, Ruĝa literoj"
+  },
+  "French/Bibles/Bible de Genève, 1669.graphe": {
+    "summary": "La Sainte Bible qui contient le Vieux et le Nouveau Testament Edition nouvelle, faite sur la version de Genêve 1669"
+  },
+  "French/Bibles/La Bible Martin.graphe": {
+    "summary": "la SAINTE BIBLE qui contient vieux et Le Nouveau Testament David Martin, 1744"
+  },
+  "French/Bibles/La Bible de Sacy (Bible de Mons).graphe": {
+    "summary": "LA SAINTE BIBLE contenant L'ancien Et Le Nouveau Testament traduite sur la vulgate par le Maistre de Sacy l'Ancien Testament de cette édition comprend tous les livres qui se trouvent dans le texte hébreu. (Bible de Mons) Louis-Isaac Lemaistre de Sacy, 1822"
+  },
+  "French/Bibles/La Sainte Bible Ostervald.graphe": {
+    "summary": "BIBLE OSTERVALD DE 1877"
+  },
+  "French/Dictionaries/Dictionnaire de La Bible par Jean Augustin Bost (1849).graphe": {
+    "summary": "Dictionnaire de La Bible ou Concordances Raisonnees Des Saintes Ecritures par Jean Augustin Bost Paris, 1849"
+  },
+  "French/Dictionaries/GBDM1 - StudioOneEditions.graphe": {
+    "author": "David Martin",
+    "summary": "The Glossaire de la Bible by David Martin is an eighteenth-century French reference work providing concise definitions of biblical terms drawn from Hebrew, Greek, and ecclesiastical vocabulary. Published posthumously in 1744, it accompanies Martin's celebrated French Protestant Bible translation…"
+  },
+  "French/Dictionaries/Un Dictionnaire biblique française - 1849 - StudioGraphēEditions.graphe": {
+    "author": "Jean Augustin Bost",
+    "publisher": "Librairie de Marc Ducloux, Paris",
+    "summary": "Un dictionnaire biblique complet en langue française publié pour la première fois à Paris en 1849, offrant des concordances raisonnées et des explications systématiques des termes scripturaires, des noms, des lieux et des concepts théologiques tirés de l'Ancien et du Nouveau Testaments. Jean…"
+  },
+  "French/Dictionaries/Новый французско-русский словарь.graphe": {
+    "summary": "Nouveau dictionnaire francais-russe Владимир Гак, Клавдия Ганшина"
+  },
+  "German/Bibles/Allioli-Arndt Bibel, 1914, alte Ps-Nr., deutsch [B].graphe": {
+    "summary": "Titel des Buches: Die Heilige Schrift des Alten und Neuen Testamentes Mit dem Urtexte der Vulgata übersetzt und mit erklärenden Anmerkungen versehen von Augustin Arndt S. J. Mit Approbation des Heiligen Apostolischen Stuhles und Empfehlungen der hochwürdigen Herren Erzbischöfe und Bischöfe von…"
+  },
+  "German/Bibles/Darby Unrevidierte Elberfelder.graphe": {
+    "summary": "German Unrevised Elberfelder Bible – Darby Unrevidierte Elberfelder PUBLIC DOMAIN eBible.org German — Deutsch"
+  },
+  "German/Bibles/De Wette.graphe": {
+    "summary": "Dr. Wilhelm Martin Leberecht de Wette, 1858"
+  },
+  "German/Bibles/Elberfelder 1905.graphe": {
+    "summary": "Elberfelder 1905 German Darby Unrevidierte Elberfelder (1905) German — Deutsch"
+  },
+  "German/Bibles/Kistemaker NT.graphe": {
+    "summary": "Johann Hyacinth Kistemake, 1825"
+  },
+  "German/Bibles/Luther Bibel, Wittenberg 1545, Letzte Hand mit Apokryphen [B].graphe": {
+    "summary": "Biblia. Das Ist, Die Gantze Heilige Schrifft, Deudsch Auffs New Zugericht, Wittenberg 1545 Denn man mus nicht die buchstaben inn der lateinischen sprachen fragen / wie man sol Deutsch reden / wie diese esel thun / sondern / man mus die mutter im hause / die kinder auff der gassen / den gemeinen man…"
+  },
+  "German/Bibles/Textbibel von Kautzsch und Weizsäcker.graphe": {
+    "summary": "The Holy Bible in German, translation by Kautzsch und Weizsäcker 1906 – Textbibel von Kautzsch und Weizsäcker PUBLIC DOMAIN . Published in 1906. eBible.org German — Deutsch"
+  },
+  "German/Commentaries/Carl Heinrich Riegers Kommentar.graphe": {
+    "summary": "Betrachtungen über das Neue Testament, die Psalmen und die zwölf kleinen Propheten, Carl Heinrich Rieger, 1833"
+  },
+  "Hungarian/Bibles/Szent István Társulati Biblia (katolikus).graphe": {
+    "summary": "A Szent István Társulat Szentírás-Bizottságának fordítása, új bevezetőkkel és magyarázatokkal; sajtó alá rendezte Rózsa Huba."
+  },
+  "Hungarian/Commentaries/Gaebelein OT Kommentár.graphe": {
+    "summary": "Arno Clemens Gaebelein"
+  },
+  "Hungarian/Lexicons/Görög-magyar újszövetségi szótár.graphe": {
+    "summary": "A Görög-magyar újszövetségi szótár az Esztergomi Hittudományi Főiskolán fejlesztett Görög Újszövetségi Szószedet egyik modulja A benne lévő rövidítések föloldása a weboldalon található meg. A szótár fő forrásai: - Szabó Mária görög-magyar szószedete (vö. BÚG - 870 szó) -…"
+  },
+  "Italian/Dictionaries/Новый большой итальянско-русский словарь.graphe": {
+    "summary": "Nuovo grande dizionario italiano-russo Герман Федорович Зорько"
+  },
+  "Latin/Dictionaries/Charlton T. Lewis, An Elementary Latin Dictionary.graphe": {
+    "summary": "Lewis, Charlton, T. An Elementary Latin Dictionary New York, Cincinnati, and Chicago American Book Company 1890"
+  },
+  "Latin/Dictionaries/Charlton T. Lewis, Charles Short, A Latin Dictionary.graphe": {
+    "summary": "A Latin Dictionary. Founded on Andrews' edition of Freund's Latin dictionary, revised, enlarged, and in great part rewritten by Charlton T. Lewis, Ph.D. and Charles Short, LL.D. Oxford. Clarendon Press. 1879"
+  },
+  "Latin/Dictionaries/Lexicon Latino-Anglicum - StudioGraphēEditions.graphe": {
+    "author": "Charlton T. Lewis, Charles Short",
+    "publisher": "Oxford University Press",
+    "summary": "Lexicon Latino-Anglicum momenti fundamentalis ad studia classica et ecclesiastica, definitiones exhaustivas, formas grammaticas, et citationes illustrativas ex auctoribus Latinis variis per periodos classicas et antiquitatis serae collectas praebens. Olim a Charlton T. Lewis et Charles Short…"
+  },
+  "Lithuanian/Bibles/Šventasis Raštas - StudioGraphēEditions.graphe": {
+    "author": "Antanas Rubšys and Česlovas Kavaliauskas",
+    "publisher": "Lietuvos Vyskupų Konferencija",
+    "summary": "Antano Rubšio ir Česlovo Kavaliausko bendradarbiavimu sukurtas pilnas krikščioniškasis Biblija, apimantis deuterokanonines knygas, kurias priima Katalikų Bažnyčia. Rubšys, žymus lietuvių biblistas, atnešė platų Senojo Testamento tyrimų žinojimą, o Kavaliauskas prikėlė savo filologinį ir teologinį…"
+  },
+  "Lithuanian/Bibles/Šventasis Raštas- Senasis ir Naujasis Testament - StudioGraphēEditions.graphe": {
+    "author": "Antanas Rubšys and Česlovas Kavaliauskas",
+    "publisher": "Lietuvos Vyskupų Konferencija",
+    "summary": "Antano Rubšio ir Česlovo Kavaliausko vertimas į lietuvių kalbą – Senojo ir Naujojo Testamentų knygos, be Deuterokanoninių knygų. Žymus Lietuvos biblistas Rubšys ir žymus teologas bei kalbininkas Kavaliauskas bendradarbiavo kurdami vertimą, pagrįstą originaliais hebrajų ir graikų kalbų tekstais…"
+  },
+  "Original Languages/Bibles/Bible in original languages with Strong's numbers, morphology.graphe": {
+    "summary": "Old Testament - Westminster Leningrad Codex; New Testament - Westcott-Hort Greek New Testament; all with Strong's Numbers"
+  },
+  "Polish/Bibles/Biblia Brzeska, 1563.graphe": {
+    "summary": "Biblia Brzeska 1563 r., transkrypcja typu ‘B’."
+  },
+  "Polish/Bibles/Biblia Gdańska, 1632.graphe": {
+    "summary": "Przekład Biblii na język polski dokonany wspólnie przez braci czeskich i kalwinistów. W Gdańsku ukazuje się drukiem pełne wydanie Biblii Gdańskiej: \"BIBLIA SWIĘTA: To jest, KSIĘGI STAREGO Y NOWEGO PRZYMIERZA Z Zydowskiego y Greckiego Języka na Polski pilnie y wiernie przetłumaczone. Cum Gratia et…"
+  },
+  "Polish/Bibles/Tora i Psalmy Izaaka Cylkowa, 1895.graphe": {
+    "summary": "tłomaczył i podług najlepszych źródeł objaśnił Dr. J. Cylkow."
+  },
+  "Polish/Commentaries/Tłumaczenie toruńskie Nowego Testamentu oraz Ksiąg - StudioOneEditions.graphe": {
+    "summary": "Tłumaczenie toruńskie (Przekład toruński) to polski naukowy projekt tłumaczenia Biblii obejmujący Nowy Testament, Księgi Mądrości, Pięcioksiąg Megilot i Proroków Mniejszych. Tłumaczenie wyróżnia się filogicznie precyzyjnym oddaniem oryginału hebrajskiego i greckiego, wraz z adnotacjami…"
+  },
+  "Portuguese/Commentaries/Comentário de Ellicott sobre toda a Bíblia.graphe": {
+    "summary": "Charles John Ellicott (1819–1905) foi um teólogo, erudito bíblico e bispo da Igreja da Inglaterra. Seu ministério foi profundamente marcado por sua dedicação à exegese bíblica, à educação eclesiástica e à preservação da ortodoxia doutrinária anglicana durante um período de intenso debate teológico."
+  },
+  "Portuguese/Commentaries/Comentários \"Horae Homileticae\" de Charles Simeon.graphe": {
+    "summary": "Os comentários Horae Homileticae de Charles Simeon são um comentário abrangente sobre toda a Bíblia, publicado em vários volumes, que oferece esboços de sermões e exposições scripturais para pregadores e leigos. A obra visa instruir sobre a composição de sermões e a aplicação da Bíblia à vida…"
+  },
+  "Portuguese/Commentaries/Comentários dos Evangelhos - John Charles Ryle - Traduzido via Google.graphe": {
+    "summary": "John Charles Ryle (1816–1900) Foi um bispo anglicano inglês, conhecido por sua fidelidade às Escrituras e por seu estilo pastoral direto. Foi o primeiro bispo de Liverpool. Defendia o evangelismo bíblico, a santidade pessoal, a suficiência da graça de Cristo e a centralidade da justificação pela…"
+  },
+  "Portuguese/Commentaries/Comentários e notas críticas de Adam Clarke sobre a Bíblia.graphe": {
+    "summary": "Comentários e notas críticas de Adam Clarke sobre a Bíblia (1810/1825)"
+  },
+  "Portuguese/Commentaries/Notas de Albert Barnes sobre a Bíblia.graphe": {
+    "summary": "Albert Barnes (1798-1870)"
+  },
+  "Portuguese/Commentaries/O Comentário Homilético Completo do Pregador.graphe": {
+    "summary": "O Comentário Homilético Completo do Pregador”, de Joseph Exell, William Jones, George Barlow, W. Frank Scott e outros, foi publicado em 37 volumes como um recurso para preparação de sermões e estudo, em 1892"
+  },
+  "Portuguese/Dictionaries/Большой португальско-русский словарь.graphe": {
+    "summary": "Grande dicionario portugues-russo Елена Феерштейн, Соломон Старец"
+  },
+  "Romanian/Bibles/Noul Testament de la Bălgrad, 1648.graphe": {
+    "summary": "Noul Testament de la Bălgrad este prima traducere integrală în limba română a Noului Testament, publicat în 1648 la Bălgrad (astăzi, Alba Iulia), în timpul principelui calvin Gheorghe Rákóczi I, sub coordonarea mitropolitului Simion Ştefan. Textul biblic de faţă a fost preluat din ediţia publicată…"
+  },
+  "Romanian/Bibles/Noul Testament de la Smirna, 1857.graphe": {
+    "summary": "Noul Testament al Domnului şi Mântuitorului nostru Iisus Hristos. Tipărit cu voia şi blagoslovenia Prea Sfinţilor Episcopi ai Principatelor României, după cel mai ales model, dat de Prea Sfinţia lor, în zilele Prea Înălţatului Domn Stăpânitor atoatei Ţării Româneşti Alexandru Dimitrie Ghica Voevod.…"
+  },
+  "Russian/Bibles/Библия (Синодальный перевод), 1900 [B].graphe": {
+    "summary": "Библія Книги Священнаго Писанія Ветхаго и Новаго Завѣта въ русскомъ переводѣ съ параллельными мѣстами Русскій Синодальный переводъ Модуль соответствует тексту книгъ Новаго Завѣта 1900 года. Источникъ книги Откровеніе: Библія или Книги Священнаго Писанія Ветхаго и Новаго Завѣта въ русскомъ переводѣ…"
+  },
+  "Russian/Bibles/Книги Ветхого Завета в переводе П.А. Юнгерова (с греческого текста LXX.graphe": {
+    "summary": "Опыт переложения на русский язык священных книг Ветхого Завета проф. П. А. Юнгерова (с греческого текста LXX). Книги Ветхого Завета в переводе Павла Александровича Юнгерова выходили в следующем порядке: 1) Книга Притчей Соломоновых. Казань, 1908; 2) Книга пророка Исаии. Казань, 1909; 3) Книга…"
+  },
+  "Russian/Bibles/Книги Ветхого Завета в переводе П.А. Юнгерова [B].graphe": {
+    "summary": "Опытъ переложенiя на русскiй языкъ священныхъ книгъ Ветхаго Завѣта проф. П. А. Юнгерова (съ греческаго текста LXX), 1921 г."
+  },
+  "Russian/Bibles/Книги Ветхого Завета в переводе Павского.graphe": {
+    "summary": "Опытъ переложенія на русскій языкъ священныхъ книгъ Ветхаго Завѣта прот. Герасима Павскаго (съ масоретскаго текста). Протоіерей Герасимъ Петровичъ Павскій"
+  },
+  "Russian/Bibles/Новый Завет Кальвина.graphe": {
+    "summary": "Текст, который вытащили из его комментариев."
+  },
+  "Russian/Bibles/Переводъ митр. Филарета Дроздова (съ еврейскаго текста) [B].graphe": {
+    "summary": "Опытъ переложенiя на русскiй языкъ священныхъ книгъ Ветхаго Завѣта митр. Филарета Дроздова (съ еврейскаго текста)."
+  },
+  "Russian/Commentaries/New Testament Epistles in the translation of Andre - StudioOneEditions.graphe": {
+    "author": "Андрей Сергеевич Десницкий",
+    "summary": "Этот модуль содержит перевод новозаветных посланий…"
+  },
+  "Russian/Commentaries/Августин Иппонийский блж. (354 — 430).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Амвросий Медиоланский свт. (ок. 340 — 397).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Афанасий Великий свт. (ок. 295 — 373).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Библия (Синодальный перевод), 1900 [C].graphe": {
+    "summary": "Библія Книги Священнаго Писанія Ветхаго и Новаго Завѣта въ русскомъ переводѣ съ параллельными мѣстами Русскій Синодальный переводъ Модуль соответствует тексту книгъ Новаго Завѣта 1900 года. Источникъ книги Откровеніе: Библія или Книги Священнаго Писанія Ветхаго и Новаго Завѣта въ русскомъ переводѣ…"
+  },
+  "Russian/Commentaries/Василий Великий свт. (ок. 330—379).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Григорий Двоеслов свт. (ок. 540 — 604).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Ефрем Сирин прп. (ок. 306 — 373).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Иероним Стридонский блж. (347 — 420).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Иоанн Златоуст свт. (ок. 347 — 407).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Кирилл Александрийский свт. (376 — 444).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Комментарии Дарби.graphe": {
+    "summary": "Джон Нельсон Дарби, 1890"
+  },
+  "Russian/Commentaries/НЗ Комментарии Кальвина.graphe": {
+    "summary": "Новый Завет - Комментарии, Жан Кальвин"
+  },
+  "Russian/Commentaries/Новый Завет с толкованием Феофилакта Болгарского и комментариями Игнат.graphe": {
+    "summary": "Новый Завет с толкованием Блаженного Феофилакта (архиепископ Болгарский) и комментариями к Игнатия Лапкина (православный русский миссионер, проповедник, исповедник, церковный писатель, чтец, поэт, мотивационный оратор, блогер, советский диссидент, церковный староста) к словам Феофилакта, касающихся…"
+  },
+  "Russian/Commentaries/Переводъ митр. Филарета Дроздова (съ еврейскаго текста) [C].graphe": {
+    "summary": "Опытъ переложенiя на русскiй языкъ священныхъ книгъ Ветхаго Завѣта митр. Филарета Дроздова (съ еврейскаго текста)."
+  },
+  "Russian/Commentaries/Словарь Стронга по стихам.graphe": {
+    "summary": "Перевод оригинального текста Библии соттветственно содержания каждого стиха."
+  },
+  "Russian/Commentaries/Сперджен. Сокровищница Давида.graphe": {
+    "summary": "Чарльз Гаддон Сперджен. Сокровищница Давида. Комментарии на Псалтырь"
+  },
+  "Russian/Commentaries/Толкование Феофилакта Болгарского на Писание.graphe": {
+    "summary": "Толкование Нового Завета Феофилактом Болгарским, Блаженный Феофилакт архиепископ Болгарский"
+  },
+  "Russian/Commentaries/Феодорит Кирский блж. (386-93 — ~457).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Феофан Затворник свт. (1815 — 1894).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Феофилакт Болгарский блж. (1078 — 1107).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Commentaries/Филарет (Дроздов) свт. (1782—1867).graphe": {
+    "summary": "Святые Отцы и Учителя Церкви. Толкования."
+  },
+  "Russian/Dictionaries/Симфония Синодального перевода Библии.graphe": {
+    "summary": "В нашей симфонии насчитывается 49 856 слов, которые указывают более чем на 500 000 мест в Писании. Симфония построена на синодальном переводе Библии, в который включено 77 книг, 39 канонических книг Ветхого Завета, 27 книг Нового Завета и 11 второканонических книг. Библейская симфония берет свое…"
+  },
+  "Russian/Lexicons/Симфония номеров Стронга.graphe": {
+    "summary": "Наряду с предоставлением словарных определений для каждого номера конкорданса Стронга – присутствуют также и следующие информационные дополнения: 1) Все варианты греческих слов имеющие соответствующий номер Стронга со ссылками на греческо-русскую симфонию подстрочного перевода. Список отсортирован…"
+  },
+  "Serbian/Bibles/Sveta Biblija.graphe": {
+    "summary": "Serbian Bible – Sveta Biblija PUBLIC DOMAIN Serbian — Српски Srpski"
+  },
+  "Slovak/Commentaries/Verné komentáre o neverných prekladoch.graphe": {
+    "summary": "Komentáre na Ekumenický, Roháčkov, Evanjelický, Katolícky a Botekov preklad a na Kralickú bibliu z roku 1579 a 1613. Upozornenia na miesta, kde sa významom odlišujú od prijatého textu, kde prekladajú zbytočne príliš voľne, a na miesta, kde nasledujú kritický text. Minimum výkladu, a to iba v…"
+  },
+  "Spanish/Bibles/Reina-Valera 1865.graphe": {
+    "summary": "La Santa Biblia Reina-Valera (1865) con arreglos ortográficos Spanish Reina-Valera Bible (1865) with updated orthography Ministerios Valera 1865 Public Domain"
+  },
+  "Spanish/Commentaries/Comentario Biblia Jünemann.graphe": {
+    "summary": "Comentario Biblia Jünemann Septuaginta LXX es Catolica"
+  },
+  "Spanish/Lexicons/Compendio del Diccionario Teológico del Nuevo Testamento.graphe": {
+    "summary": "Gerhard Kittel y Gerhard Friedrich , editores en alemán Geoffrey W. Bromiley, traductor al inglés Compendio del Diccionario teológico Del Nuevo Testamento"
+  },
+  "Swedish/Bibles/Bibeln, 1917.graphe": {
+    "summary": "Bibeln eller Den Heliga Skrift innehallånde Gamla Och Nya Testamentets Kanoniska Böcker Public Domain De fyra evangelierna och Apostlagärningarna. av Bibeln. N.T. Svenska. 1917 Röd brev upplagan"
+  },
+  "Tamil/Bibles/பரிசுத்த வேதாகமம் - Tamil Holy Bible Red Letter Edition - Old Version - O.V.graphe": {
+    "summary": "Common Name: பரிசுத்த வேதாகமம் - Tamil Holy Bible Red Letter Edition - Old Version - O.V Red Letter Edition Short Name: TOVR Long Name: பரிசுத்த வேதாகமம் பழைய திருப்புதல், ஐக்கிய திருப்புதல், பாவர் மொழிப்பெயர்ப்பு Long English Name: Tamil Bible Old Version, Union Version, Bower Version, OV version…"
+  },
+  "Tamil/Lexicons/ஸ்ட்ராங்க்ஸ் எபிரேய, கிரேக்க அகராதி - Strong's Hebrew, Greek Bible Dictionary in Ta.graphe": {
+    "summary": "ஸ்ட்ராங்க்ஸ் எபிரேய, கிரேக்க அகராதி / Strong's Hebrew, Greek Bible Dictionary in Tamil. இதனுடைய ஆசிரியர் பண்டிதர் ஜேம்ஸ் ஸ்ட்ராங்க்ஸ். இவர் இதனை ஆங்கில மொழியில் எழுதினார். இதனுடைய தமிழ் மொழிபெயர்ப்பை செய்தவர்கள் Tamil Good News Publishers and Bell Wether International."
+  },
+  "ZH CLASSICAL/Bibles/新遺詔聖經, 1864.graphe": {
+    "summary": "《新遺詔聖經》 是東正教的新約聖經文言文譯本。此譯本於一八六四年由京都東教宗北館出版刊本。…"
+  },
+  "ZH CLASSICAL/Bibles/淺文理和合本 - Easy Wenli Union Version, 1904.graphe": {
+    "summary": "《淺文理和合本》 淺文理和合本新約全書，據1912年印刷版錄入，內文與1904年第二次修訂版相同。由於新約譯畢後，譯經計畫變更，舊約只譯文理和合本及官話和合本，因此淺文理和合本無舊約。文中名稱及標點有前後不一者，在此不作修改，書中部份誤植文字亦未改正。以下目錄為原書目錄，經文中《使徒約翰得啟示錄》一書，目錄稱之為《約翰默示錄》。"
+  },
+  "ZH CLASSICAL/Bibles/神天聖書, 1823.graphe": {
+    "summary": "《神天聖書》 馬禮遜（Robert Morrison，1782-1834年）是新教第一位來華傳教士，被譽為新教在華傳教事業之父。他不但完成中文聖經的翻譯，也撰寫了大量作品，包括中文語言學和學習教材、英文學習教材、中國概況和歷史、外國見聞、講章、宗教小冊子、傳教活動記錄，以及中國文學作品的英譯等。從現存馬禮遜的藏書來看，他對中國的典籍、文化和宗教文獻有相當廣泛的涉獵。 1804年，倫敦傳道會（London Missionary Society）差遣馬禮遜為傳教士，預備前往中國傳教。在預備期間，他在倫敦跟一名廣東人楊善達（Yong…"
+  },
+  "ZH SIMPLIFIED/Bibles/京委本圣经 - Peking Committee Bible, 1899.graphe": {
+    "summary": "《京委本圣经》 大约在十九世纪中期，也就是正值中国语言发展与翻译的过渡阶段，丁韪良（W.A.P.Martin）、白汉理（Henry Blodget）、包尔腾（John S.Burdon）、艾约瑟（Joseph Edkins）、施约瑟（Samuel…"
+  },
+  "ZH SIMPLIFIED/Bibles/委办译本 - Chinese Deep-classical Delegate's Version 1908.graphe": {
+    "summary": "“委办译本”又称“代表译本”，由1843年成立的“委办译本委员会”，以文言文(深文理)翻译，成员包括裨治文(Elijah Coleman Bridgman，美国公理会)、克陛存(Michael Simpson Culbertson，美国长老会)、文惠廉(William Jones Boone，美国圣公会)、卢维(Walter Macon Lowrie，美国参议员 Walter Lowrie 的儿子，美国长老会)、施敦力(John Stronach，伦敦传道会)、理雅各(James Legge，伦敦传道会)、麦都思(Walter Henry Medhurst，伦敦传道会)及米怜(William…"
+  },
+  "ZH SIMPLIFIED/Bibles/新遗诏圣经, 1864.graphe": {
+    "summary": "《新遗诏圣经》 是东正教的新约圣经文言文译本。此译本于一八六四年由京都东教宗北馆出版刊本。…"
+  },
+  "ZH SIMPLIFIED/Bibles/浅文理和合本 - Easy Wenli Union Version, 1904.graphe": {
+    "summary": "《浅文理和合本》 浅文理和合本新约全书，据1912年印刷版录入，内文与1904年第二次修订版相同。由于新约译毕后，译经计划变更，旧约只译文理和合本及官话和合本，因此浅文理和合本无旧约。文中名称及标点有前后不一者，在此不作修改，书中部份误植文字亦未改正。以下目录为原书目录，经文中《使徒约翰得启示录》一书，目录称之为《约翰默示录》。"
+  },
+  "ZH SIMPLIFIED/Cross-References/和合本串珠附原文编号 - StudioOneEditions.graphe": {
+    "summary": "本模块为《和合本》圣经提供了全面的交叉参考，《和合本》是最广泛使用的中文新教圣经译本，首次发行于1919年。每个交叉参考条目都以斯特朗经文汇编编号系统为索引，使读者能够追溯中文文本背后的希伯来文和希腊文词汇根源。串珠交叉参考传统是一个在中文圣经研究中根深蒂固的辅助工具，它联系平行经文、主题经文和解经性交叉文本。通过整合斯特朗编号，该版本将中文圣经研究的经典方法论与西方圣经学术工具相结合，使用户能够进行原文词汇研究，同时也能进行本地语言阅读。对于希望在进行本族语言阅读的同时从事原文研究的中文圣经使用者来说，这是一个宝贵的资源。 This module provides a…"
+  },
+  "ZH TRADITIONAL/Bibles/京委本聖經 - Peking Committee Bible, 1899.graphe": {
+    "summary": "《京委本聖經》 大約在十九世紀中期，也就是正值中國語言發展與翻譯的過渡階段，丁韙良（W.A.P.Martin）、白漢理（Henry Blodget）、包爾騰（John S.Burdon）、艾約瑟（Joseph Edkins）、施約瑟（Samuel…"
+  },
+  "ZH TRADITIONAL/Bibles/委辦譯本 - Chinese Deep-classical Delegate's Version 1908.graphe": {
+    "summary": "「委辦譯本」又稱「代表譯本」，由1843年成立的「委辦譯本委員會」，以文言文(深文理)翻譯，成員包括裨治文(Elijah Coleman Bridgman，美國公理會)、克陛存(Michael Simpson Culbertson，美國長老會)、文惠廉(William Jones Boone，美國聖公會)、盧維(Walter Macon Lowrie，美國參議員 Walter Lowrie 的兒子，美國長老會)、施敦力(John Stronach，倫敦傳道會)、理雅各(James Legge，倫敦傳道會)、麥都思(Walter Henry Medhurst，倫敦傳道會)及米憐(William…"
+  },
+  "ZH TRADITIONAL/Cross-References/和合本串珠附原文編號 - 中文和合本附帶串珠和司特朗編號 - StudioOneEditions.graphe": {
+    "summary": "本模块为中文和合本圣经提供了一套综合的互参系统，将斯特朗经文汇编号系统整合其中，以便将中文文本与其基础的希伯来文和希腊文原文词汇相关联。完成于1919年的中文和合本至今仍是全球使用最广泛的中文新教圣经译本。互参（串珠，字面意思为\"串联的珍珠\"）功能将《旧约》和《新约》中相平行及主题相关的段落相互连接，便于系统性的圣经研究。斯特朗编号的加入使不懂圣经原文的读者能够通过词典和经文索引追溯原文术语。这一资源对于希望进行词汇研究并探索中文文本背后文本关联的中文圣经学生来说特别有价值。 This module provides a comprehensive cross-reference…"
   }
 }
