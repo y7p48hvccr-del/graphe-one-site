@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T23:58:57.606775",
+  "generated": "2026-12-30T00:12:46.571680",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -5935,6 +5935,12 @@
             "path": "English/Commentaries/A Popular Commentary on the New Testament - StudioOneEditions.graphe"
           },
           {
+            "title": "A Popular Commentary on the New Testament - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/A Popular Commentary on the New Testament - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "AV - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6036,13 +6042,10 @@
             "path": "English/Commentaries/Barnes' Notes on the Bible - StudioOneEditions.graphe"
           },
           {
-            "title": "Barnes' Notes on the New Testament - StudioOneModernisedEditions",
+            "title": "Barnes' Notes on the Bible - StudioOneModernEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Barnes' Notes on the New Testament - StudioOneModernisedEditions.graphe",
-            "author": "Albert Barnes",
-            "publisher": "Blackie & Son",
-            "summary": "Barnes' Notes on the New Testament is a widely used 19th-century evangelical commentary written by Albert Barnes, a Presbyterian minister. The work provides verse-by-verse exposition of the entire New Testament, written in accessible prose aimed at both clergy and lay readers. Barnes draws on Greek…"
+            "path": "English/Commentaries/Barnes' Notes on the Bible - StudioOneModernEditions.graphe"
           },
           {
             "title": "Benson's Commentary on the Old and New Testaments - StudioOneEditions",
@@ -6061,14 +6064,6 @@
             "author": "Joseph Benson",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Joseph Benson's Commentary on the Old and New Testaments is a thorough, verse-by-verse exposition of the entire Bible originally published in five volumes, with a widely circulated edition appearing in 1846. Benson, a prominent Methodist minister and theologian, drew heavily on…"
-          },
-          {
-            "title": "Berean Standard Bible Footnotes and Cros - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Berean Standard Bible Footnotes and Cros - StudioOneModernisedEditions.graphe",
-            "publisher": "Bible Hub",
-            "summary": "The Berean Standard Bible (BSB) Footnotes and Cross-References module contains the full apparatus of translational and textual notes accompanying the BSB text, including alternative renderings, manuscript variant notations, and canonical cross-references. The 2025 edition reflects ongoing…"
           },
           {
             "title": "Berean Standard Bible Marginal Notes - StudioOneEditions",
@@ -6430,12 +6425,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/GCCL - StudioOneModernEditions.graphe"
-          },
-          {
-            "title": "GLW.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/GLW.commentaries - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "Gary Hampton Commentaries - StudioOneEditions",
@@ -6890,15 +6879,6 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/Revised Standard Version Marginal Notes - StudioOneEditions.graphe"
-          },
-          {
-            "title": "Schaff-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Schaff-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Philip Schaff",
-            "publisher": "T. & T. Clark",
-            "summary": "Schaff's Popular Commentary on the New Testament is a multi-volume evangelical commentary edited by Philip Schaff, designed to bring the best results of contemporary Biblical scholarship to general English readers. It covers the entire New Testament with exegetical notes, doctrinal observations, and homiletical suggestions drawn from a broad range of international scholars. The work is characterised by its 'evangelical catholic' spirit, drawing on both Protestant and broader Christian traditions. It incorporates the Authorised Version text with marginal emendations and explanatory annotations aimed at informed lay readers and clergy. The commentary remains a valuable historical resource for understanding late nineteenth-century Biblical scholarship and its synthesis of German critical methods with orthodox evangelical faith."
           },
           {
             "title": "Scofield Reference Bible - StudioOneEditions",
