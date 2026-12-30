@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T11:37:39.331443",
+  "generated": "2026-12-29T23:58:57.606775",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -5929,6 +5929,18 @@
             "summary": "Modernised edition. Dummelow's Commentary on the Holy Bible, edited by J. R. Dummelow and first published in 1909, is a one-volume scholarly commentary covering the entire Protestant canon of Scripture. It was produced by a team of Cambridge scholars and is notable for balancing critical…"
           },
           {
+            "title": "A Popular Commentary on the New Testament - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/A Popular Commentary on the New Testament - StudioOneEditions.graphe"
+          },
+          {
+            "title": "AV - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/AV - StudioOneEditions.graphe"
+          },
+          {
             "title": "An Exposition of the Epistle to the Hebrews - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6000,10 +6012,28 @@
             "summary": "Annotations upon the Holy Bible by Matthew Poole is a monumental verse-by-verse commentary on the entire Christian Scripture, first published posthumously in 1683–1685. Drawing on an enormous range of earlier interpreters, Poole synthesises Reformed, patristic, and Rabbinic scholarship into concise yet substantive annotations. The work is particularly valued for its careful attention to the original Hebrew and Greek, its sober exegetical judgment, and its accessibility to both ministers and lay readers. Its companion work, the Synopsis Criticorum, served as the scholarly foundation from which these English annotations were distilled. It remains one of the most comprehensive single-author Bible commentaries in the English Protestant tradition."
           },
           {
+            "title": "BES - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/BES - StudioOneEditions.graphe"
+          },
+          {
+            "title": "BES - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/BES - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "BLB'16.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/BLB'16.commentaries - StudioOneModernisedEditions.graphe"
+          },
+          {
+            "title": "Barnes' Notes on the Bible - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Barnes' Notes on the Bible - StudioOneEditions.graphe"
           },
           {
             "title": "Barnes' Notes on the New Testament - StudioOneModernisedEditions",
@@ -6041,17 +6071,16 @@
             "summary": "The Berean Standard Bible (BSB) Footnotes and Cross-References module contains the full apparatus of translational and textual notes accompanying the BSB text, including alternative renderings, manuscript variant notations, and canonical cross-references. The 2025 edition reflects ongoing…"
           },
           {
+            "title": "Berean Standard Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Berean Standard Bible Marginal Notes - StudioOneEditions.graphe"
+          },
+          {
             "title": "Box-c.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/Box-c.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "Brenton Septuagint Translation",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Brenton Septuagint Translation.graphe",
-            "summary": "Translation of the Greek Septuagint into English by Sir Lancelot Charles Lee Brenton Published in 1851, and now in the Public Domain."
           },
           {
             "title": "Brown-c.commentaries - StudioOneModernisedEditions",
@@ -6112,6 +6141,18 @@
             "summary": "Modernised edition. The Cambridge Greek Testament for Schools and Colleges is a landmark multi-volume commentary series published by Cambridge University Press beginning in 1881, providing the Greek text of the New Testament alongside detailed philological, textual, and exegetical notes aimed at…"
           },
           {
+            "title": "Catena - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Catena - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Catena - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Catena - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "Charles Box Commentaries - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6165,29 +6206,6 @@
             "summary": "Modernised edition. Commentary Critical and Explanatory on the Whole Bible, commonly known as the Jamieson, Fausset and Brown Commentary (JFB), is a comprehensive one-volume evangelical commentary covering every book of the Old and New Testaments. First published in 1871, it combines critical…"
           },
           {
-            "title": "Commentary on the Bible - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Commentary on the Bible - StudioOneEditions.graphe",
-            "author": "Leslie M. Grant",
-            "summary": "Leslie M. Grant's Commentary on the Bible is a verse-by-verse expository work written from a Plymouth Brethren theological perspective, covering the entirety of Scripture. Grant approaches the biblical text with a strong emphasis on typology, dispensational distinctions, and the spiritual…"
-          },
-          {
-            "title": "Commentary on the Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Commentary on the Bible - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "Commentary on the Gospel of Luke - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Commentary on the Gospel of Luke - StudioOneModernisedEditions.graphe",
-            "author": "Frédéric Louis Godet",
-            "publisher": "T & T Clark",
-            "summary": "Frédéric Louis Godet's Commentary on the Gospel of Luke is a thorough exegetical work by the distinguished Swiss Reformed theologian, originally written in French and widely translated into English. The commentary is celebrated for its philological precision, careful grammatical analysis of the…"
-          },
-          {
             "title": "Commentary on the Holy Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6213,15 +6231,6 @@
             "author": "William Baxter Godbey",
             "publisher": "God's Revivalist Office",
             "summary": "William Baxter Godbey (1833–1920) was a Methodist holiness evangelist and biblical scholar who produced a multi-volume commentary on the entire New Testament, working through the books in an unconventional reverse order beginning with Revelation. His commentary is noted for its use of the Greek…"
-          },
-          {
-            "title": "Commentary on the Psalms - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Commentary on the Psalms - StudioOneModernisedEditions.graphe",
-            "author": "Ernst Wilhelm Hengstenberg",
-            "publisher": "T. & T. Clark",
-            "summary": "Hengstenberg's Commentary on the Psalms is a monumental Reformed-orthodox exegetical work by the German theologian Ernst Wilhelm Hengstenberg (1802–1869), originally published in German and translated into English by T. & T. Clark in their Foreign Theological Library series. The work is noted for…"
           },
           {
             "title": "Concise Bible Commentary - StudioOneEditions",
@@ -6294,6 +6303,18 @@
             "summary": "The EasyEnglish Bible Commentaries are a series of plain-language expository commentaries on the books of the Bible, produced under the EasyEnglish project originally developed by Wycliffe Associates (UK). Written at a controlled vocabulary level accessible to readers with limited English proficiency, the commentaries explain the meaning of each passage in straightforward prose, making Scripture accessible to second-language readers, new believers, and those with limited literacy. Each commentary provides background information, verse-by-verse explanation, and practical application notes. The series covers both the Old and New Testaments and is widely used in Bible translation support, literacy programmes, and lay discipleship contexts worldwide. This module represents a modernised and reformatted edition of those commentaries prepared for use in Bible study software."
           },
           {
+            "title": "Edwards - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Edwards - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Edwards - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Edwards - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "Ellicott's Commentary for English Readers - StudioOneModernEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6312,13 +6333,10 @@
             "summary": "Original edition. Ellicott's Commentary on the Whole Bible is a comprehensive verse-by-verse exposition of both the Old and New Testaments, originally issued in eight volumes and edited by Charles John Ellicott, Bishop of Gloucester. Designed expressly for English readers without knowledge of the…"
           },
           {
-            "title": "English version of the Septuagint Bible, 1851",
+            "title": "English Majority Text Version Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/English version of the Septuagint Bible, 1851.graphe",
-            "author": "Lancelot Charles Lee Brenton",
-            "publisher": "Samuel Bagster and Sons",
-            "summary": "Sir Lancelot Brenton's 1851 translation of the Septuagint (LXX) is a landmark English rendering of the Greek Old Testament, presenting the text used by the early Church and quoted extensively in the New Testament. This module contains the footnotes accompanying Brenton's translation, which provide critical textual annotations comparing the Alexandrian and Vatican manuscript traditions, noting Hebraisms, variant readings, and alternate renderings. The footnotes illuminate differences between the Hebrew Masoretic Text and the Greek LXX, making this an indispensable resource for scholars of biblical textual criticism. Brenton's work remains the standard English reference translation of the Septuagint and is widely used in theological education and Old Testament scholarship."
+            "path": "English/Commentaries/English Majority Text Version Marginal Notes - StudioOneEditions.graphe"
           },
           {
             "title": "Exposition of the Entire Bible - StudioOneEditions",
@@ -6384,22 +6402,34 @@
             "summary": "Modernised edition. William Burkitt's 'Expository Notes, with Practical Observations on the New Testament' is a verse-by-verse commentary on the entire New Testament first published in 1700. Burkitt (1650–1703), an Anglican clergyman, wrote the work in a devotional yet exegetical style aimed at…"
           },
           {
-            "title": "Ezekiel and the Book of His Prophecy- An - StudioOneModernisedEditions",
+            "title": "FBV - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Ezekiel and the Book of His Prophecy- An - StudioOneModernisedEditions.graphe",
-            "author": "Patrick Fairbairn",
-            "publisher": "T. & T. Clark",
-            "summary": "Patrick Fairbairn's 'Ezekiel and the Book of His Prophecy' is a thorough exegetical and expository commentary on the book of Ezekiel, first published in Edinburgh in the nineteenth century. Fairbairn, Principal of the Free Church College in Glasgow and renowned author of 'The Typology of…"
+            "path": "English/Commentaries/FBV - StudioOneEditions.graphe"
           },
           {
-            "title": "Free Bible Version Commentary - StudioOneModernisedEditions",
+            "title": "Fairb - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Free Bible Version Commentary - StudioOneModernisedEditions.graphe",
-            "author": "Jonathan Gallagher",
-            "publisher": "Free Bible Version",
-            "summary": "The Free Bible Version (FBV) Commentary consists of explanatory study notes accompanying Dr. Jonathan Gallagher's modern English Bible translation. The notes elucidate translation choices, explain Hebrew and Greek terminology, and provide cultural and theological context for the biblical text.…"
+            "path": "English/Commentaries/Fairb - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Fairb - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Fairb - StudioOneModernEditions.graphe"
+          },
+          {
+            "title": "GCCL - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/GCCL - StudioOneEditions.graphe"
+          },
+          {
+            "title": "GCCL - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/GCCL - StudioOneModernEditions.graphe"
           },
           {
             "title": "GLW.commentaries - StudioOneModernisedEditions",
@@ -6415,6 +6445,36 @@
             "author": "Gary C. Hampton",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Original edition. Gary C. Hampton's commentaries offer verse-by-verse exposition of selected books of the Bible from a Churches of Christ perspective, emphasising practical application and doctrinal soundness. The work engages both textual analysis and apologetic concerns, as evidenced by the…"
+          },
+          {
+            "title": "God's Living Word Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/God's Living Word Marginal Notes - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Godet - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Godet - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Godet - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Godet - StudioOneModernEditions.graphe"
+          },
+          {
+            "title": "GrTexts - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/GrTexts - StudioOneEditions.graphe"
+          },
+          {
+            "title": "GrTexts - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/GrTexts - StudioOneModernEditions.graphe"
           },
           {
             "title": "Haydock's Catholic Bible Commentary - StudioOneEditions",
@@ -6435,13 +6495,16 @@
             "summary": "Modernised edition. Haydock's Catholic Bible Commentary is a comprehensive verse-by-verse commentary on the entire Catholic Bible, originally compiled by George Leo Haydock and drawing heavily on the notes of Challoner, Calmet, and other Catholic scholars. It is written from a traditional Roman…"
           },
           {
-            "title": "Horae Hebraicae et Talmudicae (Exercitat…) - StudioOneModernisedEditions",
+            "title": "Heng - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Horae Hebraicae et Talmudicae (Exercitat - StudioOneModernisedEditions.graphe",
-            "author": "John Lightfoot",
-            "publisher": "Robert Scot, Thomas Basset, Richard Chiswell, and Richard Bentley",
-            "summary": "Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') by John Lightfoot (1602–1675) is a monumental scholarly commentary drawing extensively on rabbinic, Talmudic, and Jewish literary sources to illuminate the New Testament. The work on Matthew, addressed to the students of Catharine Hall…"
+            "path": "English/Commentaries/Heng - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Heng - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Heng - StudioOneModernEditions.graphe"
           },
           {
             "title": "Horae Homileticae - StudioOneEditions",
@@ -6470,21 +6533,6 @@
             "summary": "This module contains commentary notes produced by Dennis Daugaard through International Bible School, dated 2004. The sample text demonstrates expository teaching on the book of Ephesians, with structured outlines covering themes such as redemption, election, and sealing by the Holy Spirit. The…"
           },
           {
-            "title": "Introductory Lectures on the Books of Ki - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Introductory Lectures on the Books of Ki - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "Introductory Lectures on the Books of Kings - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Introductory Lectures on the Books of Kings - StudioOneEditions.graphe",
-            "author": "William Kelly",
-            "publisher": "Bible Truth Publishers",
-            "summary": "William Kelly's Introductory Lectures on the Books of Kings is an expository commentary delivered as a series of lectures covering the historical and prophetic significance of 1 and 2 Kings. Kelly, a leading Plymouth Brethren scholar of the nineteenth century, interprets the narrative of Israel's…"
-          },
-          {
             "title": "John Trapp Complete Commentary - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6503,13 +6551,16 @@
             "summary": "Modernised edition. John Trapp's Complete Commentary is a monumental Puritan exposition of the entire Bible, originally published in five volumes between 1647 and 1662. Trapp (1601–1669), an English clergyman and schoolmaster, was renowned for his vast learning, wit, and his ability to synthesize…"
           },
           {
-            "title": "KJV Marginal Notes - StudioOneModernisedEditions",
+            "title": "KJV - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/KJV Marginal Notes - StudioOneModernisedEditions.graphe",
-            "author": "KJV Bible Translators",
-            "publisher": "Robert Barker",
-            "summary": "The KJV Marginal Notes are the original annotations provided by the translators of the 1611 King James Version, printed in the margins of the text. They include alternative renderings introduced by 'Or,' and literal Hebrew or Greek glosses introduced by 'Heb.' or 'Gr.', offering insight into the…"
+            "path": "English/Commentaries/KJV - StudioOneEditions.graphe"
+          },
+          {
+            "title": "KJV - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/KJV - StudioOneModernEditions.graphe"
           },
           {
             "title": "KJV Original Language Details - StudioOneModernEditions",
@@ -6519,6 +6570,12 @@
             "author": "KJV Translation Committee",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. KJV Original Language Details is a Bible software commentary module presenting the original apparatus of the 1611 King James Version, including the chapter arguments (brief summaries prefacing each chapter), marginal cross-references, and original language annotations as printed…"
+          },
+          {
+            "title": "KJV'06 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/KJV'06 - StudioOneEditions.graphe"
           },
           {
             "title": "Keil and Delitzsch Commentary on the Old - StudioOneModernisedEditions",
@@ -6539,6 +6596,18 @@
             "summary": "The Keil and Delitzsch Commentary on the Old Testament is a monumental 10-volume exegetical work originally composed in German in the nineteenth century and translated into English, covering every book of the Hebrew Old Testament with rigorous philological and theological analysis. Keil and…"
           },
           {
+            "title": "KellyK - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/KellyK - StudioOneEditions.graphe"
+          },
+          {
+            "title": "KellyK - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/KellyK - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "King James Version (1611 Original Edition) - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6546,19 +6615,6 @@
             "author": "Translated by the King James Bible translators under King James I",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Original edition. The 1611 King James Version is the original edition of the Authorised Bible commissioned by King James I of England and produced by a committee of approximately 47 scholars. This module preserves the archaic Early Modern English orthography of the first edition, including the…"
-          },
-          {
-            "title": "King James Version, 2006",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/King James Version, 2006.graphe",
-            "summary": "This module contains the marginal notes and textual footnotes found in the King James Version (Authorized Version) of the Bible, as presented in the 2006 edition. These footnotes provide alternate renderings, literal Hebrew or Greek translations, variant readings from manuscript traditions, and explanatory glosses that accompanied the original 1611 translation and its subsequent revisions. The notes illuminate the translators' textual decisions by offering alternative readings such as 'or, Diphath' and 'Heb. division,' giving students insight into the underlying source languages and manuscript variants. They are an essential companion to serious KJV study, revealing the linguistic and textual nuances that the translators themselves flagged as significant. With nearly 7,000 entries spanning both Testaments, this module represents a comprehensive encoding of the KJV's traditional marginal apparatus."
-          },
-          {
-            "title": "King James' Version, 1914",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/King James' Version, 1914.graphe"
           },
           {
             "title": "Kretzmann's Popular Commentary of the Bible - StudioOneEditions",
@@ -6579,6 +6635,30 @@
             "summary": "Modernised edition. Kretzmann's Popular Commentary of the Bible is a four-volume expository commentary covering the entire Old and New Testaments, written by Lutheran theologian Paul E. Kretzmann and first published in 1921–1923. The work is written in accessible language intended for lay readers…"
           },
           {
+            "title": "LXX'12 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXX'12 - StudioOneEditions.graphe"
+          },
+          {
+            "title": "LXX'12UK - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXX'12UK - StudioOneEditions.graphe"
+          },
+          {
+            "title": "LXXe - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXXe - StudioOneEditions.graphe"
+          },
+          {
+            "title": "LXXe - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXXe - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "Lange's Commentary on the Holy Scriptures - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6597,10 +6677,28 @@
             "summary": "Modernised edition. Lange's Commentary on the Holy Scriptures is a monumental 63-volume critical and exegetical commentary covering the entire Bible, originally authored by Johann Peter Lange and a team of European scholars, and translated and expanded for English readers under the editorship of…"
           },
           {
+            "title": "Lexham English Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Lexham English Bible Marginal Notes - StudioOneEditions.graphe"
+          },
+          {
             "title": "MDC-c.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/MDC-c.commentaries - StudioOneModernisedEditions.graphe"
+          },
+          {
+            "title": "MHC - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/MHC - StudioOneEditions.graphe"
+          },
+          {
+            "title": "MHC - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/MHC - StudioOneModernEditions.graphe"
           },
           {
             "title": "Manly-c.commentaries - StudioOneModernisedEditions",
@@ -6618,15 +6716,6 @@
             "summary": "Matthew Henry's Commentary on the Whole Bible is a comprehensive verse-by-verse expository commentary completed in 1710, covering the entire Old and New Testaments with devotional depth and practical application. Henry, a Nonconformist minister, is celebrated for his rich, accessible prose that…"
           },
           {
-            "title": "Matthew Henry's Concise Commentary on th - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Matthew Henry's Concise Commentary on th - StudioOneModernisedEditions.graphe",
-            "author": "Matthew Henry",
-            "publisher": "Religious Tract Society",
-            "summary": "Matthew Henry's Concise Commentary on the Whole Bible is an abridgement of Matthew Henry's celebrated six-volume complete commentary, condensed into a single volume for broader popular use. Originally prepared by various editors drawing on Henry's fuller work, it provides brief but devotionally…"
-          },
-          {
             "title": "Matthew Poole's Commentary on the Holy Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6636,10 +6725,28 @@
             "summary": "Original edition. Matthew Poole's Commentary on the Holy Bible is a monumental exegetical work by the English Nonconformist scholar Matthew Poole (1624–1679), originally published posthumously in three folio volumes. Drawing on an extraordinary range of patristic, Reformation, and contemporary…"
           },
           {
-            "title": "Murd.commentaries - StudioOneModernisedEditions",
+            "title": "Murd - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Murd.commentaries - StudioOneModernisedEditions.graphe"
+            "path": "English/Commentaries/Murd - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Murd - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Murd - StudioOneModernEditions.graphe"
+          },
+          {
+            "title": "NASB 1995 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/NASB 1995 Marginal Notes - StudioOneEditions.graphe"
+          },
+          {
+            "title": "NHEB'21 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/NHEB'21 - StudioOneEditions.graphe"
           },
           {
             "title": "NOG.commentaries - StudioOneModernisedEditions",
@@ -6649,13 +6756,6 @@
             "author": "God's Word to the Nations",
             "publisher": "Baker Publishing Group",
             "summary": "The Names of God Bible (NOG) is an English Bible translation that renders the divine names and titles of God literally throughout the text, using forms such as Yahweh and Elohim to reflect the original Hebrew more precisely. This commentary module contains the translator's footnotes and study notes embedded in the Names of God Bible, explaining Hebrew wordplays, textual uncertainties, measurement conversions, and key theological terms. The notes are designed to help readers understand the linguistic and cultural background of Scripture passages. They are especially valuable for understanding the translation choices distinctive to the NOG rendering. The module covers both the Old and New Testaments, providing concise exegetical and linguistic annotations throughout."
-          },
-          {
-            "title": "New Heart English Bible",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/New Heart English Bible.graphe",
-            "summary": "The New Heart English Bible (NHEB) is adapted from the World English Bible, public domain. For the Old Testament the MTH (public domain, 2015-2021) was used, and for the New Testament the MGNT (public domain, 2019-2021). Both are edited by Wayne A. Mitchell."
           },
           {
             "title": "Notes from the Numerical Bible - StudioOneEditions",
@@ -6674,15 +6774,6 @@
             "author": "Frederick William Grant",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Notes from the Numerical Bible is a condensed and accessible distillation of F. W. Grant's larger multivolume work, The Numerical Bible, presenting his typological and dispensational commentary on the whole of Scripture. Grant, a prominent Plymouth Brethren teacher of the…"
-          },
-          {
-            "title": "Notes on Scripture - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Notes on Scripture - StudioOneModernisedEditions.graphe",
-            "author": "Jonathan Edwards",
-            "publisher": "Yale University Press",
-            "summary": "Jonathan Edwards' Notes on Scripture is a collection of detailed exegetical observations compiled by the eminent 18th-century Puritan theologian and philosopher throughout his ministry. The work engages closely with the Hebrew and Greek texts, offering typological, covenantal, and philological…"
           },
           {
             "title": "Notes on the Bible - StudioOneModernisedEditions",
@@ -6740,6 +6831,18 @@
             "summary": "The People's New Testament is a verse-by-verse commentary on the New Testament written by Barton W. Johnson and first published in the late nineteenth century. It is designed to be accessible to lay readers while maintaining scholarly integrity, offering concise explanations of the text, historical background, and doctrinal notes. The work covers all books of the New Testament and is particularly valued in Restoration Movement (Churches of Christ / Christian Church) circles. Johnson's commentary is noted for its clarity, practical application, and fidelity to the Greek text without requiring readers to have specialist training. It remains a widely consulted public domain resource in Bible software collections."
           },
           {
+            "title": "Peake - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Peake - StudioOneEditions.graphe"
+          },
+          {
+            "title": "Peake - StudioOneModernEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Peake - StudioOneModernEditions.graphe"
+          },
+          {
             "title": "Peake's commentary on the Bible",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6764,6 +6867,12 @@
             "summary": "The Pulpit Commentary is a comprehensive Victorian-era expository commentary covering the entire Bible, originally published in 52 volumes between 1880 and 1919. Edited by H. D. M. Spence and Joseph S. Exell, it draws on contributions from numerous scholars and clergy, offering homiletical material, exegetical notes, and practical applications for preachers. Each section typically includes an exposition, homilies by various hands, and illustrative commentary, making it one of the most extensive sermon-resource commentaries ever produced in English. Its breadth and accessibility have kept it in continuous use among pastors and Bible students well into the modern era. The 'StudioOneModernisedEditions' label in the filename indicates a digitally modernised edition prepared for Bible software use."
           },
           {
+            "title": "RV'1895 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/RV'1895 - StudioOneEditions.graphe"
+          },
+          {
             "title": "Rem.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6777,11 +6886,10 @@
             "summary": "RESTORED HOLY BIBLE abbreviation: RHB 2012-2021 Public domain: Webster(1833) and Manuel Vanhee (update 15 Sept 2021)"
           },
           {
-            "title": "Revised Version with Apocrypha, 1895",
+            "title": "Revised Standard Version Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Revised Version with Apocrypha, 1895.graphe",
-            "summary": "Revised Version with Apocrypha 1895 maintained by the British and Foreign Bible Society"
+            "path": "English/Commentaries/Revised Standard Version Marginal Notes - StudioOneEditions.graphe"
           },
           {
             "title": "Schaff-c.commentaries - StudioOneModernisedEditions",
@@ -6809,13 +6917,6 @@
             "author": "C. I. Scofield",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. The Scofield Reference Bible, edited by Cyrus Ingerson Scofield and first published in 1909 with a revised edition in 1917, is an annotated study Bible that became one of the most influential evangelical reference works of the twentieth century. It is widely credited with…"
-          },
-          {
-            "title": "Septuagint in British-International English 2012",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Septuagint in British-International English 2012.graphe",
-            "summary": "The Septuagint with Apocrypha, translated from Greek to English by Sir Lancelot C. L. Brenton and published in 1885, with some language updates (British/International English) This is a translation of the Old Testament and Apocrypha/Deuterocanon from Hebrew to Greek to 19th Century British English…"
           },
           {
             "title": "Spurgeon's Verse Expositions of the Bible - StudioOneEditions",
@@ -6898,10 +6999,10 @@
             "summary": "The Textual Commentary on the Entire New Testament (TCENT) is a verse-by-verse textual-critical commentary covering every significant manuscript variant across the Greek New Testament. For each variant unit it records the manuscript support percentages and the readings adopted or rejected by major critical editions including NA, SBL, WH, ECM, TR, and the Byzantine text. The work is designed to give students and translators a transparent, data-driven account of where the Greek text is disputed and why. It is particularly valued for its systematic presentation of quantitative manuscript evidence alongside concise evaluative notes. The 2022 edition reflects updated collation data from the Center for New Testament Restoration."
           },
           {
-            "title": "TGC-c.commentaries - StudioOneModernisedEditions",
+            "title": "TGC - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/TGC-c.commentaries - StudioOneModernisedEditions.graphe"
+            "path": "English/Commentaries/TGC - StudioOneEditions.graphe"
           },
           {
             "title": "TS'2009.commentaries - StudioOneModernisedEditions",
@@ -7029,15 +7130,6 @@
             "summary": "Modernised edition. The Fourfold Gospel (1914) by J.W. McGarvey and Philip Y. Pendleton is a harmony of the four Gospels that presents the life of Christ by weaving together the parallel accounts of Matthew, Mark, Luke, and John into a single continuous narrative, accompanied by detailed…"
           },
           {
-            "title": "The Great Texts of the Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Great Texts of the Bible - StudioOneModernisedEditions.graphe",
-            "author": "James Hastings",
-            "publisher": "T&T Clark",
-            "summary": "The Great Texts of the Bible is a multi-volume expository and homiletical commentary edited by James Hastings, published between 1910 and 1915. It organises its treatment around key Scripture passages, providing theological exposition, illustrative material, and practical application for preachers…"
-          },
-          {
             "title": "The Message of Patmos - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7153,15 +7245,6 @@
             "summary": "Modernised edition. Through the Bible Day by Day is a seven-volume devotional commentary by F. B. Meyer, the noted British Baptist pastor and author, designed to guide readers through the entire Bible in a structured daily reading plan. Each volume covers a portion of Scripture with brief…"
           },
           {
-            "title": "Translation for Translators - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Translation for Translators - StudioOneModernisedEditions.graphe",
-            "author": "Ellis W. Deibler Jr.",
-            "publisher": "unfoldingWord",
-            "summary": "Translation for Translators (T4T) is a meaning-based English translation and translator's aid prepared by Ellis W. Deibler Jr. to assist Bible translators worldwide in understanding the semantic content of Scripture. It renders each passage in clear, explicit English, unpacking implicit information…"
-          },
-          {
             "title": "Treasury of Scripture Knowledge - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7220,6 +7303,18 @@
             "author": "Norman L. Geisler and Thomas Howe",
             "publisher": "Victor Books",
             "summary": "When Critics Ask is a popular handbook on Bible difficulties authored by Norman L. Geisler and Thomas Howe, first published in 1992. Organised passage by passage through the entire Bible, it presents alleged contradictions, scientific objections, and interpretive puzzles under a consistent 'PROBLEM / SOLUTION' format. The work draws on evangelical apologetics, textual criticism, and harmonisation principles to address challenges raised by sceptics and scholars alike. It remains a widely used reference for pastors, students, and laypeople seeking reasoned answers to difficult biblical passages. Its accessible style makes it suitable for both academic and devotional contexts."
+          },
+          {
+            "title": "WEB - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/WEB - StudioOneEditions.graphe"
+          },
+          {
+            "title": "WEBBE - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/WEBBE - StudioOneEditions.graphe"
           },
           {
             "title": "WMBB.commentaries - StudioOneModernisedEditions",
@@ -7307,24 +7402,6 @@
             "summary": "Modernised edition. Word Pictures in the New Testament is a six-volume exegetical commentary by A. T. Robertson, one of the foremost Greek grammarians of the twentieth century, published between 1930 and 1933. The work provides detailed philological and grammatical commentary on every book of the…"
           },
           {
-            "title": "World English Bible",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/World English Bible.graphe",
-            "author": "Michael Paul Johnson",
-            "publisher": "eBible.org",
-            "summary": "The World English Bible (WEB) is a free, public domain modern English translation of the Holy Bible, based on the American Standard Version of 1901, the Biblia Hebraica Stutgartensis Old Testament, and the Greek Majority Text New Testament. This module contains the translator's footnotes accompanying the WEB text, covering both the Old and New Testaments, providing lexical notes on key Hebrew and Greek terms, text-critical observations, and alternative renderings. The footnotes explain translation choices such as the use of 'Yahweh' for the divine name, note manuscript variants, and clarify idiomatic expressions, making them a valuable companion to the translation itself. With 2,838 footnote entries spanning the full canon, this module offers students and pastors direct insight into the linguistic and textual decisions behind the WEB translation."
-          },
-          {
-            "title": "World English Bible British Edition",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/World English Bible British Edition.graphe",
-            "author": "Michael Paul Johnson",
-            "publisher": "eBible.org",
-            "summary": "The World English Bible British Edition (WEBBE) is a modern English translation of the Holy Bible based on the American Standard Version of 1901, the Biblia Hebraica Stutgartensia Old Testament, and the Greek Majority Text New Testament, revised to use British spelling conventions. This module contains the translator's footnotes, which provide explanatory notes on Hebrew and Greek terms, textual variants between manuscript traditions (such as the Textus Receptus and the NU text), alternative renderings, and unit conversions for ancient measurements. The footnotes reflect the translation's commitment to accuracy and transparency, frequently noting where the underlying source texts differ or where specific words carry nuances beyond the main text. The WEBBE is a free, open-source translation in the public domain, freely available for any use without restriction. It is maintained by Michael Paul Johnson through eBible.org as part of a broader effort to provide unrestricted access to Scripture in contemporary English."
-          },
-          {
             "title": "World Messianic Bible British Edition",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7332,10 +7409,22 @@
             "summary": "The World Messianic Bible British Edition (WMB) is a freely available, public domain revision of the World English Bible adapted to use British spelling conventions. It is a Messianic-oriented translation of the complete scriptures, rendering the divine name and Messianic terminology in ways meaningful to both Jewish and Christian readers. The edition retains the textual base of the World English Bible while adjusting vocabulary and spelling for British English audiences. This module contains the translator's footnotes accompanying the text, providing alternative renderings, manuscript variant notes (NU and TR sigla), transliterations of Hebrew and Greek terms, and unit conversions, making it a valuable companion for detailed study of the translation's textual decisions."
           },
           {
+            "title": "World Messianic Bible British Edition Marginal Not - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/World Messianic Bible British Edition Marginal Not - StudioOneEditions.graphe"
+          },
+          {
             "title": "YALL'24.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/YALL'24.commentaries - StudioOneModernisedEditions.graphe"
+          },
+          {
+            "title": "t4t - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/t4t - StudioOneEditions.graphe"
           }
         ],
         "Cross-References": [
@@ -9333,32 +9422,12 @@
             "summary": "The 1599 Geneva Bible is one of the most historically significant English Bible translations, produced by Protestant reformers in Geneva and widely used before the King James Version supplanted it. It was the first English Bible to add numbered verses to each chapter, and it accompanied the text with extensive marginal notes reflecting Reformed theological commentary. The module presented here is a modernised-spelling edition, making the archaic early-modern English of the original more accessible to contemporary readers. The commentary rows in this module correspond to the rich marginal annotations—cross-references, explanatory glosses, and theological observations—that have long made the Geneva Bible a prized study resource. It remains a foundational document for understanding Reformation-era biblical interpretation and the development of English Protestant thought."
           },
           {
-            "title": "Brenton Septuagint Translation - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/Brenton Septuagint Translation - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "Easy-to-Read Version, 2006 - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English (United States)/Commentaries/Easy-to-Read Version, 2006 - StudioOneModernisedEditions.graphe",
             "publisher": "World Bible Translation Center",
             "summary": "The Easy-to-Read Version (ERV) is an English Bible translation produced by the World Bible Translation Center, designed to make Scripture accessible to readers with limited English proficiency, including those learning English as a second language. It uses simple vocabulary, short sentences, and clear phrasing to convey the meaning of the original Hebrew and Greek texts. The 2006 edition represents a significant revision of the earlier English Version for the Deaf. The ERV is widely used in literacy programmes, children's ministry, and missionary contexts where plain-language communication is essential. Its commentary-style module here includes explanatory footnotes and alternate renderings embedded alongside the biblical text."
-          },
-          {
-            "title": "English version of the Septuagint Bible, - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/English version of the Septuagint Bible, - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "King James Version, 2006 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/King James Version, 2006 - StudioOneModernisedEditions.graphe",
-            "author": "KJV Translators",
-            "summary": "The King James Version Marginal Notes are the translator's annotations originally embedded in the 1611 Authorised Version, providing alternative renderings, Hebrew and Greek word meanings, and cross-references alongside the biblical text. This 2006 modernised edition by StudioOne presents those marginal glosses in updated spelling and typography, making the translators' own textual insights more accessible to contemporary readers. The notes illuminate the translators' reasoning, showing where Hebrew or Greek idiom was rendered dynamically and what the more literal underlying expression was. As a commentary layer, the marginal notes serve as a primary-source window into seventeenth-century textual scholarship and translation philosophy. They remain an invaluable resource for students seeking to understand the linguistic decisions behind the KJV text."
           },
           {
             "title": "New American Bible (Revised Edition) - StudioOneModernisedEditions",
