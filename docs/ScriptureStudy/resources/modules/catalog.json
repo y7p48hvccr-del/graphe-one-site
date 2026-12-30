@@ -1761,34 +1761,6 @@
       }
     },
     {
-      "language": "BATS'I K'OP",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "BATS'I K'OP/Bibles/Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes.graphe",
-            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the highlands of Chiapas, Mexico. The translation is titled 'Achʼ Testamento: Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jesucristoe,' meaning 'New Testament: The word of our Savior our Lord Jesus Christ.' It represents a significant effort to provide Scripture in an indigenous language of southern Mexico, enabling Tzotzil-speaking communities to access the biblical text in their mother tongue. The work is part of broader Bible translation initiatives supported by Bible societies serving indigenous languages of Latin America. It holds considerable value for communities where Tzotzil is the primary language of worship and daily life."
-          },
-          {
-            "title": "Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "BATS'I K'OP/Bibles/Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane.graphe",
-            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the Chiapas highlands of Mexico. The title translates roughly as 'The New Testament: the Word of Jesus Christ our Savior.' The translation was produced through the collaborative work of SIL International linguists and indigenous mother-tongue translators, following standard principles of meaning-based translation. It represents a landmark achievement in making Scripture accessible to Tzotzil-speaking communities who have historically had limited access to Christian texts in their native language. The translation is valuable to scholars of Mayan linguistics as well as to Bible translators working with indigenous Mesoamerican language communities."
-          },
-          {
-            "title": "Sc'op riox- ja' li' yaloj ti chac' jcuxlejaltic ta sbatel osli ti cajv",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "BATS'I K'OP/Bibles/Sc'op riox- ja' li' yaloj ti chac' jcuxlejaltic ta sbatel osli ti cajv.graphe",
-            "summary": "Sc'op Riox is the New Testament in Tzotzil (Bats'i k'op), a Mayan language of the highlands of Chiapas, Mexico. The module holds all 27 New Testament books."
-          }
-        ]
-      }
-    },
-    {
       "language": "BIRIFOR, MALBA",
       "categories": {
         "Bibles": [
@@ -1807,20 +1779,6 @@
             "extension": ".graphe",
             "path": "BIRIFOR, MALBA/Commentaries/A NAAŊMƖN PƲLƖ̃-TA-PAALAA [C].graphe",
             "summary": "Birifor New Testament – A NAAŊMƖN PƲLƖ̃-TA-PAALAA Le Nouveau Testament en langue birifor © Alliance Biblique au Burkina Faso, 1993. Bible Society of Burkina Faso Birifor, Malba"
-          }
-        ]
-      }
-    },
-    {
-      "language": "BOROS DUSUN",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Buuk Do Kinorohingan",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "BOROS DUSUN/Bibles/Buuk Do Kinorohingan.graphe",
-            "summary": "The Buuk Do Kinorohingan is the Holy Bible translated into Boros Dusun (Kadazan-Dusun), the language of the indigenous Kadazan-Dusun people of Sabah, Malaysian Borneo. It renders the full Christian scriptures into one of Sabah's principal native languages, making the Bible accessible to a significant indigenous community of East Malaysia. The translation was undertaken under the auspices of the Bible Society of Malaysia (Lembaga Alkitab Malaysia), following the society's broader mission to provide Scripture in the mother tongues of Malaysia's diverse ethnic groups. The Kadazan-Dusun language, spoken by hundreds of thousands of people, has a rich oral and literary tradition, and this Bible represents a major milestone in the community's Christian heritage. It is an important resource for Kadazan-Dusun congregations, churches, and Bible study groups throughout Sabah."
           }
         ]
       }
@@ -5140,20 +5098,6 @@
       }
     },
     {
-      "language": "Coptic",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Coptic New Testament",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Coptic New Testament.graphe",
-            "summary": "This module contains the New Testament in Coptic, in the Bohairic (northern) dialect, the liturgical language of the Coptic Orthodox Church of Egypt. It holds all 27 New Testament books and no Old Testament, written in Coptic script with the traditional jinkim marks. The Bohairic version is an ancient translation from the Greek and is one of the important early witnesses to the New Testament text, alongside the Sahidic version. It is useful to students of textual criticism, Coptic language and Egyptian Christian tradition. The specific printed or digital edition behind this module is not stated in the file."
-          }
-        ]
-      }
-    },
-    {
       "language": "Coptic (Bohairic)",
       "categories": {
         "Bibles": [
@@ -5163,6 +5107,13 @@
             "extension": ".graphe",
             "path": "SMALL LANGUAGES/Bibles/Bohairic New Testament, 2011.graphe",
             "summary": "This module contains the New Testament in Bohairic, the northern (Lower Egyptian) dialect of Coptic that became the liturgical language of the Coptic Orthodox Church. It holds all 27 New Testament books and no Old Testament. The Bohairic version is one of the major ancient translations of the Greek New Testament and is an important witness to the Alexandrian text tradition. The text is given in Coptic script without diacritics, as the sample from the genealogy in Matthew 1 shows. It is useful to students of textual criticism, Coptic language and Egyptian Christian heritage. The specific editor and source of this 2011 electronic edition are not identified in the module."
+          },
+          {
+            "title": "Coptic New Testament",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Coptic New Testament.graphe",
+            "summary": "This module contains the New Testament in Coptic, in the Bohairic (northern) dialect, the liturgical language of the Coptic Orthodox Church of Egypt. It holds all 27 New Testament books and no Old Testament, written in Coptic script with the traditional jinkim marks. The Bohairic version is an ancient translation from the Greek and is one of the important early witnesses to the New Testament text, alongside the Sahidic version. It is useful to students of textual criticism, Coptic language and Egyptian Christian tradition. The specific printed or digital edition behind this module is not stated in the file."
           }
         ]
       }
@@ -6056,13 +6007,6 @@
             "author": "Samuel Henry Hooke",
             "publisher": "Cambridge University Press",
             "summary": "The Bible in Basic English (BBE) is an English translation of the Bible completed in 1949, translated by Samuel Henry Hooke under the direction of the Orthological Institute. It employs a controlled vocabulary of approximately 1,000 Basic English words, as developed by linguist Charles Kay Ogden, making the text accessible to readers with limited English proficiency or those encountering the Bible for the first time. The translation covers all 66 canonical books of the Old and New Testaments and aims for clarity and simplicity without sacrificing fidelity to the original Hebrew and Greek sources. The BBE is widely valued as a readability-focused translation and has historically been used in missionary and educational contexts worldwide. It entered the public domain following the expiration of its Cambridge University Press copyright."
-          },
-          {
-            "title": "Ge'ez Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "English/Bibles/Ge'ez Bible.graphe",
-            "summary": "The Ge'ez Bible is the classical Ethiopic scripture used liturgically by the Ethiopian Orthodox Tewahedo Church, written in Ge'ez (Classical Ethiopic), one of the oldest Christian scriptural traditions in the world. The Ge'ez biblical canon is notably broader than the Protestant canon, and the text preserves ancient translation traditions that pre-date many extant Greek and Latin witnesses. This module contains a partial Old Testament in the classical Ge'ez script (fidel), covering Genesis through Ruth and Psalms. It is an invaluable resource for scholars of Semitic languages, Ethiopian Christianity, and ancient biblical textual traditions. Students of comparative Semitics prize the Ge'ez Bible for its preservation of archaic vocabulary and its witness to early Jewish and Christian scriptural reception in Africa."
           },
           {
             "title": "World Messianic Bible British Edition - StudioOneEditions",
@@ -10802,6 +10746,13 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Ge'ez Bible",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English/Bibles/Ge'ez Bible.graphe",
+            "summary": "The Ge'ez Bible is the classical Ethiopic scripture used liturgically by the Ethiopian Orthodox Tewahedo Church, written in Ge'ez (Classical Ethiopic), one of the oldest Christian scriptural traditions in the world. The Ge'ez biblical canon is notably broader than the Protestant canon, and the text preserves ancient translation traditions that pre-date many extant Greek and Latin witnesses. This module contains a partial Old Testament in the classical Ge'ez script (fidel), covering Genesis through Ruth and Psalms. It is an invaluable resource for scholars of Semitic languages, Ethiopian Christianity, and ancient biblical textual traditions. Students of comparative Semitics prize the Ge'ez Bible for its preservation of archaic vocabulary and its witness to early Jewish and Christian scriptural reception in Africa."
+          },
+          {
             "title": "ሐዲስ ኪዳን በልሳነ ግእዝ",
             "type": "Bible",
             "extension": ".graphe",
@@ -11808,20 +11759,6 @@
       }
     },
     {
-      "language": "Guaraní",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "A Bíblia Sagrada na língua guarani mbyá do Brasil",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Guaraní/Bibles/A Bíblia Sagrada na língua guarani mbyá do Brasil.graphe",
-            "summary": "This is a translation of the whole Bible, all 66 books of the Old and New Testaments, into Mbyá Guarani, a Tupi-Guarani language spoken by the Mbyá people of southern Brazil and neighbouring parts of Paraguay and Argentina. The translation is associated with Wycliffe Bible Translators and SIL linguists working alongside Mbyá speakers. It uses the Brazilian Mbyá orthography and natural idiom, for example rendering \"God\" as Nhanderuete (\"our true Father\"), with book titles and proper names following Portuguese conventions. It serves Mbyá-speaking communities and churches, and is also a useful resource for students of Guarani languages and of Bible translation into indigenous South American languages."
-          }
-        ]
-      }
-    },
-    {
       "language": "Guayabero",
       "categories": {
         "Bibles": [
@@ -12006,15 +11943,6 @@
             "summary": "Bib La is the standard Haitian Creole translation of the Bible, first published in 1985 by the Haitian Bible Society in association with the United Bible Societies. This module contains the whole Bible, all 66 books of the Old and New Testaments. The translation follows a dynamic-equivalence approach, rendering the Hebrew and Greek source texts into natural, readable Haitian Creole in the standardised orthography. It is the most widely used Scripture text among Haitian Creole speakers in churches, in personal study and in literacy work. For students of Scripture it is the reference Creole text and is useful for comparison with French and English versions."
           },
           {
-            "title": "Da Jesus Book",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Haitian Creole/Bibles/Da Jesus Book.graphe",
-            "author": "Pidgin Bible Translation Group",
-            "publisher": "Wycliffe Bible Translators",
-            "summary": "Da Jesus Book is a translation of the New Testament into Hawaii Pidgin (Hawaii Creole English, ISO 639-3 hwc), the English-based creole spoken by several hundred thousand people in the Hawaiian Islands. It was produced over about twelve years by the Pidgin Bible Translation Group, a team of native Pidgin speakers working with Wycliffe/SIL linguist Joseph Grimes, and was first published in 2000. The translation was made from the Greek text into everyday island speech, using expressions such as \"Da Boss\" for the Lord and \"Mahalo plenny\" for thanksgiving. This module contains the complete New Testament of 27 books and no Old Testament. It is useful to Scripture students as an example of vernacular, meaning-based translation and as a resource for ministry among Pidgin speakers."
-          },
-          {
             "title": "La Bible en créole haïtien - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -12181,6 +12109,22 @@
             "extension": ".graphe",
             "path": "Hausa/Commentaries/أَتَّوْرَتْ دَ أَنَّبَاوَا [C].graphe",
             "summary": "Hausa Ajami Bible – أَتَّوْرَتْ دَ أَنَّبَاوَا Hausa Common Language Ajami Bible © The Bible Society of Nigeria, 2020 Hausa"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Hawaii Pidgin",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Da Jesus Book",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Haitian Creole/Bibles/Da Jesus Book.graphe",
+            "author": "Pidgin Bible Translation Group",
+            "publisher": "Wycliffe Bible Translators",
+            "summary": "Da Jesus Book is a translation of the New Testament into Hawaii Pidgin (Hawaii Creole English, ISO 639-3 hwc), the English-based creole spoken by several hundred thousand people in the Hawaiian Islands. It was produced over about twelve years by the Pidgin Bible Translation Group, a team of native Pidgin speakers working with Wycliffe/SIL linguist Joseph Grimes, and was first published in 2000. The translation was made from the Greek text into everyday island speech, using expressions such as \"Da Boss\" for the Lord and \"Mahalo plenny\" for thanksgiving. This module contains the complete New Testament of 27 books and no Old Testament. It is useful to Scripture students as an example of vernacular, meaning-based translation and as a resource for ministry among Pidgin speakers."
           }
         ]
       }
@@ -12987,14 +12931,6 @@
             "summary": "This module contains the New Testament (27 books) in Bahasa Indonesia Sederhana (BSD), a simplified Indonesian translation prepared by the Indonesian Bible Society (Lembaga Alkitab Indonesia). It uses short sentences, restricted vocabulary and explanatory restructuring, as in its rendering of the genealogy in Matthew 1, to make the text accessible to new readers, children and those with limited literacy. The translation follows a dynamic-equivalence approach akin to the society's Bahasa Indonesia Sehari-hari version, but simplifies the language further. Section headings are included to guide the reader. It is useful for students of Scripture as an easy-reading comparison text alongside more formal Indonesian versions such as Terjemahan Baru."
           },
           {
-            "title": "Bahasa Nias-Perjanjian Baru",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Indonesian/Bibles/Bahasa Nias-Perjanjian Baru.graphe",
-            "publisher": "Lembaga Alkitab Indonesia",
-            "summary": "This module contains the complete New Testament (27 books) in Nias (Li Niha), the Austronesian language spoken on Nias Island off the west coast of Sumatra, Indonesia. The text uses modern Nias orthography and includes section headings, as in the Nias Scriptures (Sura Ni'amoni'ö) distributed by the Indonesian Bible Society. Nias Scripture translation goes back to the Rhenish missionary Heinrich Sundermann, whose New Testament appeared in the late nineteenth century and was later revised into current spelling. The module has no Old Testament. It is useful for Nias-speaking readers and for students comparing Indonesian regional-language translations."
-          },
-          {
             "title": "Kitab Perjanjian Baru",
             "type": "Bible",
             "extension": ".graphe",
@@ -13762,6 +13698,13 @@
             "title": "Buuk Do Kinorohingan",
             "type": "Bible",
             "extension": ".graphe",
+            "path": "BOROS DUSUN/Bibles/Buuk Do Kinorohingan.graphe",
+            "summary": "The Buuk Do Kinorohingan is the Holy Bible translated into Boros Dusun (Kadazan-Dusun), the language of the indigenous Kadazan-Dusun people of Sabah, Malaysian Borneo. It renders the full Christian scriptures into one of Sabah's principal native languages, making the Bible accessible to a significant indigenous community of East Malaysia. The translation was undertaken under the auspices of the Bible Society of Malaysia (Lembaga Alkitab Malaysia), following the society's broader mission to provide Scripture in the mother tongues of Malaysia's diverse ethnic groups. The Kadazan-Dusun language, spoken by hundreds of thousands of people, has a rich oral and literary tradition, and this Bible represents a major milestone in the community's Christian heritage. It is an important resource for Kadazan-Dusun congregations, churches, and Bible study groups throughout Sabah."
+          },
+          {
+            "title": "Buuk Do Kinorohingan",
+            "type": "Bible",
+            "extension": ".graphe",
             "path": "Kadazan Dusun/Bibles/Buuk Do Kinorohingan [B].graphe",
             "summary": "Today's Dusun Version Bible – Buuk Do Kinorohingan Hakcipta © 2007, Pertubuhan Bible Malaysia Copyright © 2007, Bible Society of Malaysia Kadazan Dusun — Boros Dusun"
           }
@@ -14085,6 +14028,13 @@
             "extension": ".graphe",
             "path": "Kara-Kalpak/Bibles/Мухаддес Китап [B].graphe",
             "summary": "Karakalpak Bible (Cyrillic) – Мухаддес Китап © Институт перевода Библии, 2022 Institute for Bible Translation, Russia Karakalpak — Qaraqalpaqsha (Қарақалпақша)"
+          },
+          {
+            "title": "Қарақалпақ Инжил, 2004",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ҚАРАҚАЛПАҚ/Bibles/Қарақалпақ Инжил, 2004.graphe",
+            "summary": "Қарақалпақ Инжил is the New Testament (Injil) in Karakalpak (Қарақалпақ), a Turkic language of Karakalpakstan in Uzbekistan, in the edition of 2004. The module holds all 27 New Testament books."
           }
         ],
         "Commentaries": [
@@ -15364,15 +15314,6 @@
     {
       "language": "Lisu",
       "categories": {
-        "Bibles": [
-          {
-            "title": "Lisu Revised Bible",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Lisu/Bibles/Lisu Revised Bible [B].graphe",
-            "summary": "Lisu Revised Bible © Thailand Bible Society Lisu"
-          }
-        ],
         "Commentaries": [
           {
             "title": "Lisu Revised Bible",
@@ -15679,20 +15620,6 @@
             "extension": ".graphe",
             "path": "MÍKMAWÍSIMK/Bibles/Gelulg Glusuaqan- Gisiteget Agnutmugsi'gw.graphe",
             "summary": "Gelulg Glusuaqan: Gisiteget Agnutmugsi'gw (\"The Good News: What the Creator Has Told Us\") is the New Testament in Mi'kmaq (Mi'gmaq), an Eastern Algonquian language spoken in Atlantic Canada and the Gaspé region of Quebec. It was published by the Canadian Bible Society in 1999, following a long translation project led by Wycliffe translators working with native Mi'gmaq speakers at Listuguj. The text uses the Listuguj (Metallic) orthography, as seen in spellings such as Gjinisgam for God and Se'sugulieg for Christ Jesus. This module contains all 27 New Testament books and no Old Testament. It is useful to Mi'kmaq-speaking readers and to students of Algonquian languages and Bible translation as a modern, meaning-based rendering of the complete New Testament."
-          }
-        ]
-      }
-    },
-    {
-      "language": "MOUNTAIN KOIARI",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Iesu Keliso Hotoe Tumu",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "MOUNTAIN KOIARI/Bibles/Iesu Keliso Hotoe Tumu.graphe",
-            "summary": "1981, Wycliffe Bible Translators"
           }
         ]
       }
@@ -16454,6 +16381,13 @@
       "categories": {
         "Bibles": [
           {
+            "title": "A Bíblia Sagrada na língua guarani mbyá do Brasil",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Guaraní/Bibles/A Bíblia Sagrada na língua guarani mbyá do Brasil.graphe",
+            "summary": "This is a translation of the whole Bible, all 66 books of the Old and New Testaments, into Mbyá Guarani, a Tupi-Guarani language spoken by the Mbyá people of southern Brazil and neighbouring parts of Paraguay and Argentina. The translation is associated with Wycliffe Bible Translators and SIL linguists working alongside Mbyá speakers. It uses the Brazilian Mbyá orthography and natural idiom, for example rendering \"God\" as Nhanderuete (\"our true Father\"), with book titles and proper names following Portuguese conventions. It serves Mbyá-speaking communities and churches, and is also a useful resource for students of Guarani languages and of Bible translation into indigenous South American languages."
+          },
+          {
             "title": "Nhanderuete ayvu iky'a e'ỹ va'e",
             "type": "Bible",
             "extension": ".graphe",
@@ -16821,6 +16755,13 @@
             "extension": ".graphe",
             "path": "Mountain Koiali/Bibles/Buka Tumute.graphe",
             "summary": "Buka Tumute is the New Testament in Mountain Koiali (ISO 639-3: kpx), a Koiarian language spoken in the Owen Stanley Range of Central Province, Papua New Guinea. The module contains all 27 New Testament books and no Old Testament. The translation was produced through the work of Wycliffe Bible Translators and SIL field linguists together with Mountain Koiali speakers, and was first published in 1981. It renders the text in natural, idiomatic vernacular for church and personal use. It is the main Scripture resource in this language and is also useful to students of Papuan languages and Bible translation."
+          },
+          {
+            "title": "Iesu Keliso Hotoe Tumu",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "MOUNTAIN KOIARI/Bibles/Iesu Keliso Hotoe Tumu.graphe",
+            "summary": "1981, Wycliffe Bible Translators"
           }
         ]
       }
@@ -16849,6 +16790,21 @@
             "extension": ".graphe",
             "path": "Mumuye/Bibles/Nyaa Shɔɔ Ɓɔɔ Laa a Ɓɛɛ.graphe",
             "summary": "The New Testament in the Mumuye language of Nigeria – Nyaa Shɔɔ Ɓɔɔ Laa a Ɓɛɛ Revised edition © 2018 Wycliffe Bible Translators, Inc.and The Nigeria Bible Translation Trust First edition published by © 1994 International Bible Society and The Nigeria Bible Translation Trust Mumuye"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Mundurukú",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Nuevo Testamento na Mundurukú, 2010, Wycliffe Bible Translators",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Portuguese/Bibles/Nuevo Testamento na Mundurukú, 2010, Wycliffe Bible Translators.graphe",
+            "publisher": "Wycliffe Bible Translators",
+            "summary": "This is a translation of the complete New Testament (27 books) into Mundurukú, a Tupian language spoken by the Munduruku people along the Tapajós River basin in the Brazilian states of Pará and Amazonas. The 2010 edition is attributed to Wycliffe Bible Translators and follows the common-language, meaning-based approach typical of Wycliffe and SIL field translations. Proper names follow Portuguese conventions (Mateus, Abraão, Isaque), reflecting the national-language context of its readers. It contains no Old Testament. The text serves Mundurukú-speaking churches and is also a useful resource for students of Tupian languages and of Bible translation in Amazonia."
           }
         ]
       }
@@ -17335,6 +17291,21 @@
       }
     },
     {
+      "language": "Nias",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Bahasa Nias-Perjanjian Baru",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Indonesian/Bibles/Bahasa Nias-Perjanjian Baru.graphe",
+            "publisher": "Lembaga Alkitab Indonesia",
+            "summary": "This module contains the complete New Testament (27 books) in Nias (Li Niha), the Austronesian language spoken on Nias Island off the west coast of Sumatra, Indonesia. The text uses modern Nias orthography and includes section headings, as in the Nias Scriptures (Sura Ni'amoni'ö) distributed by the Indonesian Bible Society. Nias Scripture translation goes back to the Rhenish missionary Heinrich Sundermann, whose New Testament appeared in the late nineteenth century and was later revised into current spelling. The module has no Old Testament. It is useful for Nias-speaking readers and for students comparing Indonesian regional-language translations."
+          }
+        ]
+      }
+    },
+    {
       "language": "Ninia Yali",
       "categories": {
         "Bibles": [
@@ -17411,6 +17382,13 @@
             "extension": ".graphe",
             "path": "North Ndebele/Bibles/IBhayibhili Elingcwele 2006.graphe",
             "summary": "Ndebele Contemporary Version 2006 – IBhayibhili Elingcwele 2006 Ndebele Standard Bible™ (Ibhayibhili Elingcwele™) Copyright © 2003, 2006 by Biblica, Inc. Used with permission. All rights reserved worldwide.. Ndebele — isiNdebele"
+          },
+          {
+            "title": "Ndebele Bible, 2002",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "South Ndebele/Bibles/Ndebele Bible, 2002.graphe",
+            "summary": "The Bible in Northern Ndebele (isiNdebele), the Ndebele language of Zimbabwe, in an edition dated 2002. The module holds all 66 books of the Old and New Testaments."
           },
           {
             "title": "iBhayibhili Elingcwele 1978",
@@ -17627,7 +17605,7 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Маймбабцо Юн",
+            "title": "Jayats nanderac wüx miteatiiüts Jesucristo",
             "type": "Bible",
             "extension": ".graphe",
             "path": "OMBEAYIIÜTS/Bibles/Маймбабцо Юн.graphe",
@@ -18879,14 +18857,6 @@
             "extension": ".graphe",
             "path": "Portuguese/Bibles/Novo Testamento Judaico.graphe",
             "summary": "Novo Testamento Judaico is the Portuguese edition of the Jewish New Testament, a translation that brings out the Jewish background of the New Testament writings. The module holds all 27 New Testament books."
-          },
-          {
-            "title": "Nuevo Testamento na Mundurukú, 2010, Wycliffe Bible Translators",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Portuguese/Bibles/Nuevo Testamento na Mundurukú, 2010, Wycliffe Bible Translators.graphe",
-            "publisher": "Wycliffe Bible Translators",
-            "summary": "This is a translation of the complete New Testament (27 books) into Mundurukú, a Tupian language spoken by the Munduruku people along the Tapajós River basin in the Brazilian states of Pará and Amazonas. The 2010 edition is attributed to Wycliffe Bible Translators and follows the common-language, meaning-based approach typical of Wycliffe and SIL field translations. Proper names follow Portuguese conventions (Mateus, Abraão, Isaque), reflecting the national-language context of its readers. It contains no Old Testament. The text serves Mundurukú-speaking churches and is also a useful resource for students of Tupian languages and of Bible translation in Amazonia."
           },
           {
             "title": "O Livro",
@@ -22579,6 +22549,13 @@
             "author": "Bible Society of Zimbabwe",
             "publisher": "Bible Society of Zimbabwe",
             "summary": "Bhaibhiri Idzva rechiShona rine Dhuterokanonika is the new Shona Bible with the deuterocanonical books, in the main language of Zimbabwe, in a Studio Graphē edition. The module holds 75 books."
+          },
+          {
+            "title": "Shona Bible, 2009",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Wolof/Bibles/Shona Bible, 2009.graphe",
+            "summary": "The Shona Bible of 2009, the complete Bible in Shona (chiShona), the main language of Zimbabwe. The module holds all 66 books."
           }
         ],
         "Commentaries": [
@@ -22979,20 +22956,6 @@
             "extension": ".graphe",
             "path": "South Giziga/Commentaries/Bible en langue guiziga [C].graphe",
             "summary": "Guiziga Bible with DC books – Bible en langue guiziga L’Alliance Biblique du Cameroun Bible Society of Cameroon South Giziga"
-          }
-        ]
-      }
-    },
-    {
-      "language": "South Ndebele",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Ndebele Bible, 2002",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "South Ndebele/Bibles/Ndebele Bible, 2002.graphe",
-            "summary": "The Bible in isiNdebele in an edition dated 2002, filed under South Ndebele. The module holds all 66 books of the Old and New Testaments."
           }
         ]
       }
@@ -24957,6 +24920,20 @@
       }
     },
     {
+      "language": "Tatuyo",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Dio Wadarique",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "WA’IKHANA/Bibles/Dio Wadarique.graphe",
+            "summary": "Dio Wadarique is the New Testament in Tatuyo, a Tucanoan language of the Vaupés region of south-eastern Colombia. The module holds all 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
       "language": "Telugu తెలుగు",
       "categories": {
         "Bibles": [
@@ -24997,6 +24974,20 @@
             "extension": ".graphe",
             "path": "Tepetotutla Chinantec/Bibles/Jau²³ hm²³ i⁴ra³tya²³ nei² quieh¹ re¹ Jesucristo quian⁴-¹.graphe",
             "summary": "A New Testament portion in Tepetotutla Chinantec, a Chinantec language of Oaxaca, Mexico. The module holds 18 of the 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Tepeuxila Cuicatec",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Nduudu nʼdai yeⁿʼe Ndyuūs yeⁿʼe cuicateco yeⁿʼe Tepeuxila",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "USILA/Bibles/Nduudu nʼdai yeⁿʼe Ndyuūs yeⁿʼe cuicateco yeⁿʼe Tepeuxila.graphe",
+            "summary": "This module contains a portion of the New Testament in Tepeuxila Cuicatec, an Oto-Manguean (Mixtecan) language spoken in northern Oaxaca, Mexico. It holds 17 of the 27 New Testament books and no Old Testament. The translation, known in Spanish as El Nuevo Testamento en el cuicateco de Tepeuxila, was prepared by Wycliffe Bible Translators / SIL field workers together with native speakers. It uses a tone-marked orthography and borrows Spanish terms such as apóstol, carta and gracias. It is valuable both as vernacular Scripture for Cuicatec speakers and as a resource for students of Mesoamerican languages and Bible translation."
           }
         ]
       }
@@ -25766,6 +25757,13 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "BATS'I K'OP/Bibles/Achʼ Testamento- Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jes.graphe",
+            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the highlands of Chiapas, Mexico. The translation is titled 'Achʼ Testamento: Jaʼ scʼoplal ti jaʼ Cajcoltavanejtic li Cajvaltic Jesucristoe,' meaning 'New Testament: The word of our Savior our Lord Jesus Christ.' It represents a significant effort to provide Scripture in an indigenous language of southern Mexico, enabling Tzotzil-speaking communities to access the biblical text in their mother tongue. The work is part of broader Bible translation initiatives supported by Bible societies serving indigenous languages of Latin America. It holds considerable value for communities where Tzotzil is the primary language of worship and daily life."
+          },
+          {
             "title": "Bible in Tzotzil de Chamula",
             "type": "Bible",
             "extension": ".graphe",
@@ -25778,6 +25776,20 @@
             "extension": ".graphe",
             "path": "Tzotzil/Bibles/Bible in Tzotzil de Chenalhó with Deuterocanon [B].graphe",
             "summary": "Bible in Tzotzil de Chenalhó with Deuterocanon Tzotzil Chenalhó DC Bible © Sociedad Bíblica de México, a. c., 2002. Bible Society of Mexico Tzotzil"
+          },
+          {
+            "title": "Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "BATS'I K'OP/Bibles/Jaʼ ti achʼ Testamento- jaʼ scʼopilal ti Jesucristoe jaʼ ti Jcoltavane.graphe",
+            "summary": "This module contains the New Testament in Tzotzil (Bats'i k'op), a Mayan language spoken primarily in the Chiapas highlands of Mexico. The title translates roughly as 'The New Testament: the Word of Jesus Christ our Savior.' The translation was produced through the collaborative work of SIL International linguists and indigenous mother-tongue translators, following standard principles of meaning-based translation. It represents a landmark achievement in making Scripture accessible to Tzotzil-speaking communities who have historically had limited access to Christian texts in their native language. The translation is valuable to scholars of Mayan linguistics as well as to Bible translators working with indigenous Mesoamerican language communities."
+          },
+          {
+            "title": "Sc'op riox- ja' li' yaloj ti chac' jcuxlejaltic ta sbatel osli ti cajv",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "BATS'I K'OP/Bibles/Sc'op riox- ja' li' yaloj ti chac' jcuxlejaltic ta sbatel osli ti cajv.graphe",
+            "summary": "Sc'op Riox is the New Testament in Tzotzil (Bats'i k'op), a Mayan language of the highlands of Chiapas, Mexico. The module holds all 27 New Testament books."
           }
         ],
         "Commentaries": [
@@ -25794,20 +25806,6 @@
             "extension": ".graphe",
             "path": "Tzotzil/Commentaries/Bible in Tzotzil de Chenalhó with Deuterocanon [C].graphe",
             "summary": "Bible in Tzotzil de Chenalhó with Deuterocanon Tzotzil Chenalhó DC Bible © Sociedad Bíblica de México, a. c., 2002. Bible Society of Mexico Tzotzil"
-          }
-        ]
-      }
-    },
-    {
-      "language": "USILA",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Nduudu nʼdai yeⁿʼe Ndyuūs yeⁿʼe cuicateco yeⁿʼe Tepeuxila",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "USILA/Bibles/Nduudu nʼdai yeⁿʼe Ndyuūs yeⁿʼe cuicateco yeⁿʼe Tepeuxila.graphe",
-            "summary": "This module contains a portion of the New Testament in Tepeuxila Cuicatec, an Oto-Manguean (Mixtecan) language spoken in northern Oaxaca, Mexico. It holds 17 of the 27 New Testament books and no Old Testament. The translation, known in Spanish as El Nuevo Testamento en el cuicateco de Tepeuxila, was prepared by Wycliffe Bible Translators / SIL field workers together with native speakers. It uses a tone-marked orthography and borrows Spanish terms such as apóstol, carta and gracias. It is valuable both as vernacular Scripture for Cuicatec speakers and as a resource for students of Mesoamerican languages and Bible translation."
           }
         ]
       }
@@ -26483,20 +26481,6 @@
       }
     },
     {
-      "language": "WA’IKHANA",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Dio Wadarique",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "WA’IKHANA/Bibles/Dio Wadarique.graphe",
-            "summary": "Dio Wadarique is the New Testament in Wa'ikhana (Piratapuyo), an Eastern Tucanoan language spoken in the Vaupés region of Colombia and neighbouring areas of Brazil. The module contains all twenty-seven New Testament books and presents the apostolic writings in the vernacular of the Wa'ikhana people. The translation renders biblical names, kinship language, and theological terms in Eastern Tucanoan idiom, as seen in the opening of 1 Corinthians, where Paul and Sosthenes address the church at Corinth. Spanish section headings appear alongside the indigenous text, a pattern common in Scripture editions prepared for Colombian Amazonian communities. For students of Scripture it is valuable as a complete Wa'ikhana New Testament and as a witness to how the gospel letters are expressed in this language."
-          }
-        ]
-      }
-    },
-    {
       "language": "WIXÁRIKA NIUKIYARI",
       "categories": {
         "Bibles": [
@@ -26830,13 +26814,6 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Shona Bible, 2009",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Wolof/Bibles/Shona Bible, 2009.graphe",
-            "summary": "The Shona Bible of 2009, the complete Bible in Shona, the main language of Zimbabwe; the module is filed under Wolof. It holds all 66 books."
-          },
-          {
             "title": "Téereb Injiil di Kàddug Yàlla, 2004",
             "type": "Bible",
             "extension": ".graphe",
@@ -26914,20 +26891,6 @@
             "extension": ".graphe",
             "path": "YAMANO/Bibles/God Reri Teiktem Tuma Ager.graphe",
             "summary": "God Reri Teiktem Tuma Ager is the New Testament in Yamano, a language of Papua New Guinea. The module holds all 27 New Testament books."
-          }
-        ]
-      }
-    },
-    {
-      "language": "Yagua",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Fat Mata ogepma",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Yagua/Bibles/Fat Mata ogepma.graphe",
-            "summary": "Fat Mata ogepma is a New Testament from Papua New Guinea, which the module's own details give as the Yau language; it is filed under Yagua. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -27030,6 +26993,20 @@
             "extension": ".graphe",
             "path": "Yaouré/Bibles/Bali -le 'fluba 'trɛ Zozi blamin pli Bali man 'e 'pee.graphe",
             "summary": "This work is the New Testament in Yaouré (Yauré), a South Mande language of central Côte d'Ivoire, issued under the vernacular title Bali -le 'fluba 'trɛ Zozi blamin pli Bali man 'e 'pee. The module holds all 27 New Testament books and no Old Testament, giving Yaouré readers the Gospels, Acts, the Epistles, and Revelation in their own language. The sample text is the opening of 1 Corinthians, with characteristic Yaouré forms such as Pɔl, Zozi Crizi, Sostɛn, Korɛnti, and the French-derived church term -leglizi, written in the language’s orthography with letters including ɛ, ɔ, ɩ, and ʋ. It is a primary vernacular Scripture text for study, preaching, and teaching among Yaouré-speaking Christians."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Yau",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Fat Mata ogepma",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yagua/Bibles/Fat Mata ogepma.graphe",
+            "summary": "Fat Mata ogepma is the New Testament in Yau (Uruwa), a language of Morobe Province, Papua New Guinea. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -27162,20 +27139,6 @@
             "extension": ".graphe",
             "path": "НЕНЭЦ/Commentaries/Маймбабцо Юн [C].graphe",
             "summary": "Notes to Маймбабцо Юн, a Scripture portion in Nenets (Ненэц), a Samoyedic language of the Russian Arctic. The module holds 48 notes on two New Testament books."
-          }
-        ]
-      }
-    },
-    {
-      "language": "ҚАРАҚАЛПАҚ",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Қарақалпақ Инжил, 2004",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ҚАРАҚАЛПАҚ/Bibles/Қарақалпақ Инжил, 2004.graphe",
-            "summary": "Қарақалпақ Инжил is the New Testament (Injil) in Karakalpak (Қарақалпақ), a Turkic language of Karakalpakstan in Uzbekistan, in the edition of 2004. The module holds all 27 New Testament books."
           }
         ]
       }

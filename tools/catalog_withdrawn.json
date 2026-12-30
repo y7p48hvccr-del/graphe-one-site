@@ -9,5 +9,6 @@
   "Portuguese/Bibles/Bíblia Online SNT, Septuaginta + Novo Testamento, 2017.graphe": "Broken: the New Testament stops at Luke 4; 24 of its 27 books are absent (found 28 December 2026).",
   "Latvian/Dictionaries/Latvian-English Dictionary.graphe": "Duplicate and mislabelled: the definitions are Russian, and the entries match the Latvian-Russian Dictionary already listed (checked 30 December 2026).",
   "ZH SIMPLIFIED/Bibles/新汉语译本 - Contemporary Chinese Version Simplified [B].graphe": "Mislabelled duplicate: the text is in traditional characters and matches the Traditional edition already listed (checked 30 December 2026).",
-  "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe": "Faulty: a machine-made word list with wrong equivalents (value added tax given as barrel and tank), in a bucket folder whose name holds a line break (checked 30 December 2026)."
+  "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe": "Faulty: a machine-made word list with wrong equivalents (value added tax given as barrel and tank), in a bucket folder whose name holds a line break (checked 30 December 2026).",
+  "Lisu/Bibles/Lisu Revised Bible [B].graphe": "Unreadable: the text is stored for an old font that draws Lisu letters over ordinary ones, so it shows as jumbled English letters. Needs converting to Unicode Lisu (checked 30 December 2026)."
 }
