@@ -1060,7 +1060,8 @@
             "title": "Morphologia Graeca - Greek morphological index",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Ancient Greek/Dictionaries/Morphologia Graeca - Greek morphological index.graphe"
+            "path": "Ancient Greek/Dictionaries/Morphologia Graeca - Greek morphological index.graphe",
+            "summary": "Morphologia Graeca is a morphological index of Ancient Greek: a very large table of about 912,000 inflected word forms, each linked to its dictionary form and grammatical analysis, for looking up a word as it stands in a Greek text."
           },
           {
             "title": "Packard's Morphological Analysis Codes",
@@ -2670,6 +2671,20 @@
       }
     },
     {
+      "language": "Binumarien",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa (Binumarien)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "НЕНЭЦ/Bibles/Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa.graphe",
+            "summary": "Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa is Scripture in Binumarien (Afaqinna), a language of Eastern Highlands Province, Papua New Guinea. The module holds Genesis, Exodus and all 27 books of the New Testament."
+          }
+        ]
+      }
+    },
+    {
       "language": "Bislama",
       "categories": {
         "Bibles": [
@@ -2903,17 +2918,11 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Loina Hauhauna",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Bunama/Bibles/Loina Hauhauna.graphe",
-            "summary": "Loina Hauhauna is the New Testament in Bunama, an Oceanic language of Milne Bay Province, Papua New Guinea. The module holds all 27 New Testament books."
-          },
-          {
             "title": "Loina Hauhauna - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "Bunama/Bibles/Loina Hauhauna (Tongan-language) - StudioGraphēEditions.graphe"
+            "path": "Bunama/Bibles/Loina Hauhauna (Tongan-language) - StudioGraphēEditions.graphe",
+            "summary": "Loina Hauhauna is the New Testament in Bunama, an Oceanic language of Milne Bay Province, Papua New Guinea, in a Studio Graphē edition. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -3215,12 +3224,6 @@
             "summary": "Philippine Bible Society, 1999"
           },
           {
-            "title": "Ang Biblia- Bugna Version - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe"
-          },
-          {
             "title": "Ang Pulong Sa Dios",
             "type": "Bible",
             "extension": ".graphe",
@@ -3366,6 +3369,20 @@
             "extension": ".graphe",
             "path": "Chang Naga/Bibles/SAOPOBÜ LAI.graphe",
             "summary": "Chang Bible – SAOPOBÜ LAI Bible Society of India in 2002 Chang Naga"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Cherokee ᏣᎳᎩ",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Cherokee New Testament - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe",
+            "summary": "The New Testament in Cherokee, an Iroquoian language of the south-eastern United States and Oklahoma, printed in the Cherokee syllabary. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -3690,12 +3707,6 @@
             "summary": "《新标点和合本》 于一九八八年出版，由联合圣经公会组织一队圣经学者、翻译顾问及编辑人员，展开修订。其特点是以一般现代通用的标点符号代替所用的旧标点；以及使用现代通用的人名和地名，如士班雅改为西班牙。和合本的版权由香港圣经公会代理。"
           },
           {
-            "title": "新汉语译本 - Contemporary Chinese Version Simplified",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/新汉语译本 - Contemporary Chinese Version Simplified [B].graphe"
-          },
-          {
             "title": "新英语译本 - Chinese New English Translation, 2011",
             "type": "Bible",
             "extension": ".graphe",
@@ -3720,7 +3731,8 @@
             "title": "次经全书, 中华圣公会书籍委员会, 1933",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Bibles/次经全书, 中华圣公会书籍委员会, 1933.graphe"
+            "path": "ZH SIMPLIFIED/Bibles/次经全书, 中华圣公会书籍委员会, 1933.graphe",
+            "summary": "次经全书 is the Chinese translation of the Apocrypha issued in 1933 by the book committee of the Chung Hua Sheng Kung Hui (the Anglican Church in China), in simplified characters (ZH Simplified). It holds the deuterocanonical books with the original preface."
           },
           {
             "title": "次经全书, 香港圣公会, 2014",
@@ -3827,7 +3839,9 @@
             "title": "吕振中译本 - Lü Zheng Zhong, 1970",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/吕振中译本 - Lü Zheng Zhong, 1970 [C].graphe"
+            "path": "ZH SIMPLIFIED/Commentaries/吕振中译本 - Lü Zheng Zhong, 1970 [C].graphe",
+            "author": "吕振中 (Lü Zhenzhong)",
+            "summary": "Translator's footnotes of the Lü Zhenzhong Version (吕振中译本) of 1970, a literal Chinese translation by Lü Zhenzhong, here in the ZH Simplified section. The module holds about 5,100 notes on 65 books."
           },
           {
             "title": "启导本圣经注释",
@@ -3923,7 +3937,8 @@
             "title": "新译本 - Chinese New Version, 1992",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "ZH SIMPLIFIED/Commentaries/新译本 - Chinese New Version, 1992 [C].graphe"
+            "path": "ZH SIMPLIFIED/Commentaries/新译本 - Chinese New Version, 1992 [C].graphe",
+            "summary": "Footnotes of the Chinese New Version (新译本) of 1992, in simplified Chinese (ZH Simplified). The module holds 842 notes across the Old and New Testaments."
           },
           {
             "title": "活泉新约希腊文解经：罗伯逊博士 Archibald T.Robertson",
@@ -4265,7 +4280,8 @@
             "title": "思高聖經 - Studium Biblicum Version, 1968",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe"
+            "path": "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe",
+            "summary": "思高聖經 is the Studium Biblicum Version of 1968, the standard Catholic translation of the Bible into Chinese, made by the Franciscan Studium Biblicum, in traditional characters (ZH Traditional). The module holds 73 books, including the deuterocanonical books."
           },
           {
             "title": "新標點和合本串珠 - Chinese Union New Punctuation Cross References, 1988",
@@ -4409,7 +4425,8 @@
             "title": "北京官話譯本, 1878",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/北京官話譯本, 1878 [C].graphe"
+            "path": "ZH TRADITIONAL/Commentaries/北京官話譯本, 1878 [C].graphe",
+            "summary": "Notes belonging to the Peking Mandarin Version of 1878 (北京官話譯本), an early Protestant translation into northern Mandarin, here in traditional characters (ZH Traditional). The module holds 682 notes on the Old and New Testaments."
           },
           {
             "title": "司可福聖經釋要, 1962",
@@ -4423,7 +4440,9 @@
             "title": "呂振中譯本 - Lü Zheng Zhong, 1970",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/呂振中譯本 - Lü Zheng Zhong, 1970 [C].graphe"
+            "path": "ZH TRADITIONAL/Commentaries/呂振中譯本 - Lü Zheng Zhong, 1970 [C].graphe",
+            "author": "呂振中 (Lü Zhenzhong)",
+            "summary": "Translator's footnotes of the Lü Zhenzhong Version (呂振中譯本) of 1970, a literal Chinese translation by Lü Zhenzhong, here in the ZH Traditional section. The module holds about 5,100 notes on 65 books."
           },
           {
             "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
@@ -4486,7 +4505,8 @@
             "title": "新譯本 - Chinese New Version, 1992",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "ZH TRADITIONAL/Commentaries/新譯本 - Chinese New Version, 1992 [C].graphe"
+            "path": "ZH TRADITIONAL/Commentaries/新譯本 - Chinese New Version, 1992 [C].graphe",
+            "summary": "Footnotes of the Chinese New Version (新譯本) of 1992, in traditional Chinese (ZH Traditional). The module holds 842 notes across the Old and New Testaments."
           },
           {
             "title": "活泉新約希臘文解經：羅伯遜博士 Archibald T.Robertson",
@@ -4894,7 +4914,8 @@
             "title": "Словарь древнерусского языка (XI—XIV вв.)",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Church Slavonic/Dictionaries/Словарь древнерусского языка (XI—XIV вв.).graphe"
+            "path": "Church Slavonic/Dictionaries/Словарь древнерусского языка (XI—XIV вв.).graphe",
+            "summary": "Словарь древнерусского языка (XI—XIV вв.) is the academic dictionary of the Old Russian language of the eleventh to fourteenth centuries, filed here with the Church Slavonic resources. This module has about 12,000 entries."
           }
         ]
       }
@@ -4936,6 +4957,20 @@
             "extension": ".graphe",
             "path": "Chuvash/Dictionaries/Иисус Христос Хуҫамӑр [D].graphe",
             "summary": "Иисус Христос Хуҫамӑр тунӑ Ҫӗнӗ Килӗшӳ. Ҫӗнӗ Халал Хальхи чӑваш литература чӗлхине куҫарнӑ Куҫаруҫи: П. Яковлев Турсӑмахлӑх редакторӗсем: Н. Мовлева, Р. тата Т. Гонсалессем, Е. Коляда Сӑмахлӑх редакторӗсем: А. Дмитриев, П. Димитриев Тест ирттерекенсем: З. Петрова, Н. Ильина Консультантсем: прот. С.…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Chácobo",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Dios Chani (Chácobo New Testament)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "НЕНЭЦ/Bibles/Dios Chani.graphe",
+            "summary": "Dios Chani is the New Testament in Chácobo, a Panoan language of northern Bolivia. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -6003,7 +6038,8 @@
             "extension": ".graphe",
             "path": "Embu/Commentaries/Îvuku Rîa Ûvoro Mwaro (Kiembu-Kimbeere NT) - StudioGraphēEditions [C].graphe",
             "author": "Bible Society of Kenya",
-            "publisher": "Bible Society of Kenya"
+            "publisher": "Bible Society of Kenya",
+            "summary": "Notes and cross-references of Îvuku Rîa Ûvoro Mwaro, the Scriptures in Kiembu-Kimbeere (Embu) of Kenya, in a Studio Graphē edition. The module holds about 3,900 entries across the Old and New Testaments."
           }
         ]
       }
@@ -6292,12 +6328,6 @@
             "author": "Lancelot Charles Lee Brenton",
             "publisher": "Samuel Bagster and Sons",
             "summary": "Modernised edition. Lancelot Brenton's 1851 English translation of the Septuagint (the Greek Old Testament) is accompanied by an extensive apparatus of marginal notes, variant readings, and cross-references. These footnotes document differences between the Alexandrian (Alex.) and other manuscript traditions, Hebraisms…"
-          },
-          {
-            "title": "Brown-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Brown-c.commentaries - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "Calvin's Commentaries - StudioOneEditions",
@@ -6731,6 +6761,14 @@
             "summary": "This module contains commentary notes produced by Dennis Daugaard through International Bible School, dated 2004. The sample text demonstrates expository teaching on the book of Ephesians, with structured outlines covering themes such as redemption, election, and sealing by the Holy Spirit. The…"
           },
           {
+            "title": "John Brown Commentaries on Selected Books - StudioOneModernisedEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Brown-c.commentaries - StudioOneModernisedEditions.graphe",
+            "author": "John Brown",
+            "summary": "Teaching outlines by John Brown on selected books of the Bible: Nehemiah, Esther, Job, Hosea, Jonah, Ephesians and Revelation, in a modernised Studio One edition. The module holds 105 entries."
+          },
+          {
             "title": "John Trapp Complete Commentary - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6853,16 +6891,12 @@
             "summary": "The Lexham English Bible Marginal Notes accompany the Lexham English Bible (LEB), a modern English translation published by Logos Bible Software in 2012, designed to render the biblical source texts with exceptional transparency to the original Hebrew, Aramaic, and Greek. The marginal notes provide…"
           },
           {
-            "title": "MDC-c.commentaries - StudioOneModernisedEditions",
+            "title": "Manly Luscombe Commentary - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/MDC-c.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
-            "title": "Manly-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Manly-c.commentaries - StudioOneModernisedEditions.graphe"
+            "path": "English/Commentaries/Manly-c.commentaries - StudioOneModernisedEditions.graphe",
+            "author": "Manly Luscombe",
+            "summary": "Sermon and class outlines by Manly Luscombe, a preacher in the Churches of Christ, on Mark, Acts, a number of the New Testament letters and Revelation, in a modernised Studio One edition. The module holds about 1,900 entries on 12 books."
           },
           {
             "title": "Marginal Notes in the King James Version, 1611 - StudioOneEditions",
@@ -6879,6 +6913,14 @@
             "path": "English/Commentaries/KJV - StudioOneModernEditions.graphe",
             "publisher": "Robert Barker",
             "summary": "Modernised edition. The Marginal Notes in the King James Version of 1611 are the original annotations printed in the margins of the first edition of the KJV Bible, providing alternate translations, textual variants, and explanatory glosses placed alongside the main text by the translators themselves. These notes…"
+          },
+          {
+            "title": "Mark Dunagan Commentaries - StudioOneModernisedEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/MDC-c.commentaries - StudioOneModernisedEditions.graphe",
+            "author": "Mark Dunagan",
+            "summary": "Commentaries by Mark Dunagan, a preacher in the Churches of Christ, on Job, Ecclesiastes, Acts and many of the New Testament letters, in a modernised Studio One edition. The module holds about 3,600 entries on 14 books."
           },
           {
             "title": "Matthew Henry's Commentary on the Whole - StudioOneModernisedEditions",
@@ -7020,12 +7062,6 @@
             "summary": "Modernised edition. Notes on the Pentateuch is a classic devotional and expository commentary by Charles Henry Mackintosh (C.H.M.), covering Genesis through Deuteronomy in six volumes, first published between 1858 and 1880. Written from a Plymouth Brethren perspective, the work is characterised by…"
           },
           {
-            "title": "OBB-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/OBB-c.commentaries - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "OEB-us.commentaries - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7039,6 +7075,14 @@
             "extension": ".graphe",
             "path": "English/Commentaries/Open English Bible, 2016 (Commonwealth spelling).graphe",
             "summary": "Release 2016.1 (NT, Psalms and some OT books) This is release 2016.1 (June 1, 2016) of the Open English Bible. This version uses Commonwealth spelling (for example, ‘colour’)."
+          },
+          {
+            "title": "Overview of the Books of the Bible (Arend Remmers) - StudioOneModernisedEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/OBB-c.commentaries - StudioOneModernisedEditions.graphe",
+            "author": "Arend Remmers",
+            "summary": "A short introduction to each book of the Bible by Arend Remmers, covering its author, time of writing, subject and contents, in a modernised Studio One edition. The module holds 55 introductions."
           },
           {
             "title": "PNT-c.commentaries - StudioOneModernisedEditions",
@@ -7097,12 +7141,6 @@
             "path": "English/Commentaries/RSV Catholic Interconfessional Marginal Notes - StudioOneEditions.graphe",
             "publisher": "National Council of the Churches of Christ in the USA",
             "summary": "The marginal notes accompanying the Revised Standard Version Catholic Interconfessional edition provide readers with alternative translations, indications of textual variants from ancient manuscripts, and an extensive system of cross-references. These notes were prepared with an ecumenical…"
-          },
-          {
-            "title": "Rem.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Rem.commentaries - StudioOneModernisedEditions.graphe"
           },
           {
             "title": "Restored Holy Bible, 13.0",
@@ -7491,6 +7529,14 @@
             "summary": "Modernised edition. The Pulpit Commentary is a monumental Victorian-era homiletic and expository commentary on the entire Bible, produced over a thirty-year period under the general editorship of Joseph S. Exell and H. D. M. Spence-Jones. Comprising 23 volumes and approximately 22,000 pages with…"
           },
           {
+            "title": "The Remedy: Translator's Notes - StudioOneModernisedEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Rem.commentaries - StudioOneModernisedEditions.graphe",
+            "author": "Timothy R. Jennings",
+            "summary": "The translator's notes to The Remedy, the expanded paraphrase of the New Testament by Timothy R. Jennings, in a modernised Studio One edition. The module holds 14 notes on the Psalms, the Gospels and Revelation, not the Bible text itself."
+          },
+          {
             "title": "The Sermon Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -7715,10 +7761,11 @@
             "summary": "The World Messianic Bible British Edition (WMBBE) is a modern English Bible translation that revises the American Standard Version of 1901 into contemporary language while maintaining a Messianic Jewish perspective and employing British spelling conventions. Its marginal notes provide translational…"
           },
           {
-            "title": "YALL'24.commentaries - StudioOneModernisedEditions",
+            "title": "Y'all Version Bible Footnotes - StudioOneModernisedEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/YALL'24.commentaries - StudioOneModernisedEditions.graphe"
+            "path": "English/Commentaries/YALL'24.commentaries - StudioOneModernisedEditions.graphe",
+            "summary": "The footnotes of the Y'all Version Bible of 2024, an English version that marks where the original languages mean more than one 'you', in a modernised Studio One edition. The module holds 713 notes on 50 books, not the Bible text itself."
           }
         ],
         "Cross-References": [
@@ -8398,12 +8445,6 @@
             "summary": "Nave's Topical Bible is a comprehensive topical index and concordance of Scripture compiled by Orville J. Nave and first published in 1896. It organises the entire Bible into approximately 20,000 topics and subtopics, with over 100,000 Scripture references, making it one of the most exhaustive topical reference works ever produced for Bible study. Each entry groups relevant verses under a named subject, person, place, or theological concept, allowing readers to trace a theme throughout both the Old and New Testaments with ease. The work is especially valued by preachers, teachers, and students for its thoroughness and its ability to surface the full biblical witness on any given topic. It remains a standard reference tool in evangelical and Protestant scholarship and has been reprinted and digitised in numerous editions."
           },
           {
-            "title": "NSBD(T).dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/NSBD(T).dictionary - StudioOneModernisedEditions.graphe"
-          },
-          {
             "title": "Nave's Topical Bible",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -8426,6 +8467,13 @@
             "path": "English/Dictionaries/PCBL - StudioOneModernEditions.graphe",
             "author": "John Kitto",
             "summary": "The Popular Cyclopedia of Biblical Literature is an abridged and popularised version of John Kitto's larger Cyclopaedia of Biblical Literature, condensed for a wider readership and published in the mid-nineteenth century. It covers persons, places, customs, natural history, and theological topics…"
+          },
+          {
+            "title": "Patchworkid's Study Bible Dictionary - StudioOneModernisedEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/NSBD(T).dictionary - StudioOneModernisedEditions.graphe",
+            "summary": "A large compiled study dictionary known as Patchworkid's Study Bible Dictionary, joining articles on Bible people, places and themes with Hebrew and Greek word entries keyed to Strong's numbers, in a modernised Studio One edition. It has about 29,500 entries."
           },
           {
             "title": "People's Dictionary of the Bible - StudioOneEditions",
@@ -8743,7 +8791,8 @@
             "title": "en-uk-A.dictionary - StudioOneModernisedEditions",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "English/Dictionaries/en-uk-A.dictionary - StudioOneModernisedEditions.graphe"
+            "path": "English/Dictionaries/en-uk-A.dictionary - StudioOneModernisedEditions.graphe",
+            "summary": "A general English–Ukrainian dictionary giving Ukrainian equivalents for English words and phrases, in a modernised Studio One edition. It has about 131,600 entries."
           },
           {
             "title": "en-uk.dictionary - StudioOneModernisedEditions",
@@ -8942,7 +8991,8 @@
             "title": "Subheadings from the King James Version of the Holy Bible",
             "type": "Module",
             "extension": ".graphe",
-            "path": "English/Other/Subheadings from the King James Version of the Holy Bible.graphe"
+            "path": "English/Other/Subheadings from the King James Version of the Holy Bible.graphe",
+            "summary": "The section headings of the King James Version of the Holy Bible, as a set of subheadings that can be shown within the Bible text. The module holds about 3,000 headings across all 66 books."
           },
           {
             "title": "Sväté písmo - Jeruzalemská Biblia",
@@ -11581,6 +11631,20 @@
       }
     },
     {
+      "language": "Girawa",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Anut nukan Ämän Eposek (Girawa New Testament)",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Bunama/Bibles/Loina Hauhauna.graphe",
+            "summary": "The New Testament in Girawa, a language of Madang Province, Papua New Guinea, published there as Anut nukan Ämän Eposek. The module holds all 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
       "language": "Gitonga",
       "categories": {
         "Bibles": [
@@ -11857,7 +11921,8 @@
             "extension": ".graphe",
             "path": "Gusii/Commentaries/Ebibilia Enchenu- Ekegusii Protestant Edition - StudioGraphēEditions.graphe",
             "author": "Bible Society of Kenya",
-            "publisher": "Bible Society of Kenya"
+            "publisher": "Bible Society of Kenya",
+            "summary": "Notes and cross-references of Ebibilia Enchenu, the Bible in Ekegusii (Gusii) of western Kenya, Protestant edition, in a Studio Graphē edition. The module holds about 3,600 entries covering all 66 books."
           }
         ]
       }
@@ -13498,7 +13563,8 @@
             "title": "Subheadings from ラゲ訳聖書, Raguet-yaku, 1910",
             "type": "Module",
             "extension": ".graphe",
-            "path": "Japanese/Other/Subheadings from ラゲ訳聖書, Raguet-yaku, 1910.graphe"
+            "path": "Japanese/Other/Subheadings from ラゲ訳聖書, Raguet-yaku, 1910.graphe",
+            "summary": "The section headings of the Japanese Raguet translation (ラゲ訳聖書) of 1910, the Catholic New Testament translated by Émile Raguet, as a set of subheadings that can be shown within the Bible text."
           }
         ]
       }
@@ -15211,12 +15277,6 @@
           }
         ],
         "Dictionaries": [
-          {
-            "title": "Latvian-English Dictionary",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "Latvian/Dictionaries/Latvian-English Dictionary.graphe"
-          },
           {
             "title": "Latvian-Russian Dictionary",
             "type": "Dictionary",
@@ -18570,12 +18630,6 @@
             "summary": "This comprehensive Polish-English dictionary contains words, phrases, abbreviations & acronyms. It includes terms from a vast variety of subjects, such as Medicine, Electronics, Zoology, Business, Computers, Religion, etc. This Polish-English dictionary provides all Parts of Speech, Feminine and…"
           },
           {
-            "title": "Słownik polsko-rosyjski",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe"
-          },
-          {
             "title": "Słownik polsko-ukraiński",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -20326,12 +20380,13 @@
       "categories": {
         "Bibles": [
           {
-            "title": "Bibiliya Yera- Isezerano Rya Kera na Rishasha (…) - StudioGraphēEditions",
+            "title": "Bibiliya mu Kirundi coroshe: Isezerano Rishasha (Contemporary Kirundi New Testament) - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Rundi/Bibles/Bibiliya Yera- Isezerano Rya Kera na Rishasha ( - StudioGraphēEditions.graphe",
             "author": "Alliance Biblique du Burundi",
-            "publisher": "Société Biblique du Burundi / United Bible Societies"
+            "publisher": "Société Biblique du Burundi / United Bible Societies",
+            "summary": "The New Testament in simplified Kirundi (Rundi), the language of Burundi, from Bibiliya mu Kirundi coroshe, in a Studio Graphē edition. The module holds the 27 New Testament books."
           },
           {
             "title": "Isezerano Risha 1967",
@@ -24335,12 +24390,6 @@
             "summary": "Biblia Habari Njema kwa Wakristo Wote ni tafsiri ya Biblia katika lugha ya Kiswahili iliyotengenezwa kwa ajili ya jamii za Wakristo kote katika Afrika Kati na Mashariki, na toleo la 2022 lililokamatiliwa katika ushirikiano na Bible Society ya Jamhuri ya Kidemokrasia ya…"
           },
           {
-            "title": "Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Swahili/Bibles/Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions.graphe"
-          },
-          {
             "title": "Biblia Habari Njema kwa Watu Wote (Yenye Vitabu…) - StudioGraphēEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -24398,6 +24447,13 @@
             "path": "Swahili/Bibles/Biblia Yote ya Agano la Kale na Agano Jipya (Sw - StudioGraphēEditions.graphe",
             "author": "Karl Roehl",
             "summary": "Tafsiri kamili ya Agano Lile Jamba na Agano Jipya la Kiswahili, iliyochapishwa mwaka wa 1937, inayowakilisha kazi kubwa katika kueneza Maandiko Matakatifu ya Kikristo kote Afrika Mashariki. Karl Roehl, mjumbe wa kilutherani kutoka Ujerumani aliyefanya kazi kwa Jam'iya ya Wainjilisti wa Berlin…"
+          },
+          {
+            "title": "Neno: Maandiko Matakatifu, 2024 - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Swahili/Bibles/Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions.graphe",
+            "summary": "Neno: Maandiko Matakatifu is the Bible in contemporary Swahili (Kiswahili) from Biblica, in the open edition of 2024 and a Studio Graphē edition. The module holds all 66 books."
           }
         ],
         "Commentaries": [
@@ -24415,13 +24471,6 @@
             "path": "Swahili/Commentaries/Biblia Habari Njema kwa Wakristo Wote - StudioGraphēEditions [C].graphe",
             "author": "Bible Society of the Democratic Republic of Congo",
             "summary": "Biblia Habari Njema kwa Wakristo Wote ni tafsiri ya Biblia katika lugha ya Kiswahili iliyotengenezwa kwa ajili ya jamii za Wakristo kote katika Afrika Kati na Mashariki, na toleo la 2022 lililokamatiliwa katika ushirikiano na Bible Society ya Jamhuri ya Kidemokrasia ya…"
-          },
-          {
-            "title": "Biblia Habari Njema kwa Wakristo na Wayahudi - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Swahili/Commentaries/Biblia Habari Njema kwa Wakristo na Wayahudi - StudioOneEditions.graphe",
-            "summary": "Notes of a Swahili Bible filed under the name Biblia Habari Njema; the module's own details name the text as Neno: Maandiko Matakatifu in Biblica's open edition of 2024. The module holds about 1,250 notes on 62 books."
           },
           {
             "title": "Biblia Habari Njema- Toleo la Kujifunza - StudioGraphēEditions",
@@ -24463,6 +24512,13 @@
             "author": "Biblica, Inc.",
             "publisher": "Biblica, Inc.",
             "summary": "Neno: Maandiko Matakatifu ni tafsiri ya Biblia nzima ya Kiswahili ya kizazi jipya, iliyochapishwa mwaka 2018 na Biblica, Inc., shirika la kimataifa la kuchapisha Biblia lililokamatwa hapo awali kwa jina International Bible Society. Tafsiri hii inatumia mbinu ya kufanikiana kwa nguvu, na inakamatia…"
+          },
+          {
+            "title": "Neno: Maandiko Matakatifu, 2024 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Swahili/Commentaries/Biblia Habari Njema kwa Wakristo na Wayahudi - StudioOneEditions.graphe",
+            "summary": "The notes of Neno: Maandiko Matakatifu, the Bible in contemporary Swahili (Kiswahili) from Biblica, in the open edition of 2024. The module holds about 1,250 notes on 62 books."
           }
         ],
         "Dictionaries": [
@@ -24734,10 +24790,11 @@
         ],
         "Dictionaries": [
           {
-            "title": "English-Latin Dictionary",
+            "title": "Tajik-English Dictionary",
             "type": "Dictionary",
             "extension": ".graphe",
-            "path": "Tajik/Dictionaries/English-Latin Dictionary.graphe"
+            "path": "Tajik/Dictionaries/English-Latin Dictionary.graphe",
+            "summary": "A Tajik–English dictionary, giving English equivalents and examples for Tajik words written in Cyrillic. It has about 25,100 entries."
           }
         ]
       }
@@ -25114,12 +25171,13 @@
         ],
         "Commentaries": [
           {
-            "title": "Textual Criticism of the Hebrew Bible - StudioGraphēEditions",
+            "title": "Notes on Psalm 119, Matthew and Romans in Tibetan - StudioGraphēEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe",
             "author": "Emanuel Tov",
-            "publisher": "Fortress Press"
+            "publisher": "Fortress Press",
+            "summary": "A short set of explanatory notes in Tibetan on words and names in the Bible text, in a Studio Graphē edition. The module holds 28 notes, on Psalm 119, Matthew and Romans."
           }
         ]
       }
@@ -27089,18 +27147,6 @@
       "language": "НЕНЭЦ",
       "categories": {
         "Bibles": [
-          {
-            "title": "Dios Chani",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "НЕНЭЦ/Bibles/Dios Chani.graphe"
-          },
-          {
-            "title": "Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "НЕНЭЦ/Bibles/Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa.graphe"
-          },
           {
             "title": "Маймбабцо Юн",
             "type": "Bible",

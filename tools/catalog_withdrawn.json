@@ -6,5 +6,8 @@
   "TLATEPUZCO CHINANTEC/Bibles/El Nuevo Testamento de nuestro señor Jesucristo- Versión chinanteca.graphe": "Broken: Revelation stops at chapter 4 of 22; Romans and Titus are absent (found 28 December 2026).",
   "Tigrinya/Bibles/መ-ቅዱስ ትግርኛ, Tigrigna Bible, 1997.graphe": "Broken: Jeremiah stops at chapter 23 of 52; Lamentations has 15 verses (found 28 December 2026).",
   "Icelandic/Bibles/Íslenska Biblían, Icelandic Bible.graphe": "Broken: Colossians has chapter 1 only, of 4 (found 28 December 2026).",
-  "Portuguese/Bibles/Bíblia Online SNT, Septuaginta + Novo Testamento, 2017.graphe": "Broken: the New Testament stops at Luke 4; 24 of its 27 books are absent (found 28 December 2026)."
+  "Portuguese/Bibles/Bíblia Online SNT, Septuaginta + Novo Testamento, 2017.graphe": "Broken: the New Testament stops at Luke 4; 24 of its 27 books are absent (found 28 December 2026).",
+  "Latvian/Dictionaries/Latvian-English Dictionary.graphe": "Duplicate and mislabelled: the definitions are Russian, and the entries match the Latvian-Russian Dictionary already listed (checked 30 December 2026).",
+  "ZH SIMPLIFIED/Bibles/新汉语译本 - Contemporary Chinese Version Simplified [B].graphe": "Mislabelled duplicate: the text is in traditional characters and matches the Traditional edition already listed (checked 30 December 2026).",
+  "PL␊PL/Dictionaries/Słownik polsko-rosyjski.graphe": "Faulty: a machine-made word list with wrong equivalents (value added tax given as barrel and tank), in a bucket folder whose name holds a line break (checked 30 December 2026)."
 }

@@ -7913,7 +7913,8 @@
   },
   "Embu/Commentaries/Îvuku Rîa Ûvoro Mwaro (Kiembu-Kimbeere NT) - StudioGraphēEditions [C].graphe": {
     "author": "Bible Society of Kenya",
-    "publisher": "Bible Society of Kenya"
+    "publisher": "Bible Society of Kenya",
+    "summary": "Notes and cross-references of Îvuku Rîa Ûvoro Mwaro, the Scriptures in Kiembu-Kimbeere (Embu) of Kenya, in a Studio Graphē edition. The module holds about 3,900 entries across the Old and New Testaments."
   },
   "English/Commentaries/Dake's Annotated Reference Bible Study Notes - StudioOneEditions.graphe": {
     "author": "Finis Jennings Dake",
@@ -8148,7 +8149,8 @@
   },
   "Gusii/Commentaries/Ebibilia Enchenu- Ekegusii Protestant Edition - StudioGraphēEditions.graphe": {
     "author": "Bible Society of Kenya",
-    "publisher": "Bible Society of Kenya"
+    "publisher": "Bible Society of Kenya",
+    "summary": "Notes and cross-references of Ebibilia Enchenu, the Bible in Ekegusii (Gusii) of western Kenya, Protestant edition, in a Studio Graphē edition. The module holds about 3,600 entries covering all 66 books."
   },
   "HUITOTO/Bibles/Juziñamui Ñuera Uai.graphe": {
     "summary": "Juziñamui Ñuera Uai (\"God's Good Word\") is the New Testament translated into Mɨnɨca Huitoto, a Witotoan language spoken in the Amazon region of Colombia and neighbouring Peru. It contains all 27 New Testament books and no Old Testament. The translation was prepared by Wycliffe Bible Translators / SIL field linguists working with native speakers, and is generally dated to 1985. It uses the practical Huitoto orthography, including the barred vowel ɨ and accent marks for stress, and aims at a clear, natural, meaning-based rendering. It is the main Scripture resource for Mɨnɨca Huitoto speakers and is useful for the study of Witotoan languages and Bible translation."
@@ -8962,7 +8964,8 @@
   },
   "Rundi/Bibles/Bibiliya Yera- Isezerano Rya Kera na Rishasha ( - StudioGraphēEditions.graphe": {
     "author": "Alliance Biblique du Burundi",
-    "publisher": "Société Biblique du Burundi / United Bible Societies"
+    "publisher": "Société Biblique du Burundi / United Bible Societies",
+    "summary": "The New Testament in simplified Kirundi (Rundi), the language of Burundi, from Bibiliya mu Kirundi coroshe, in a Studio Graphē edition. The module holds the 27 New Testament books."
   },
   "Russian/Bibles/Библейские переводы Андрея Десницкого [B].graphe": {
     "summary": "Вы можете свободно читать и в любых объемах цитировать мои переводы в некоммерческих изданиях, указав авторство. Использовать их в коммерческих изданиях (тех, за которые вы получаете деньги) вы можете только по моему письменному разрешению. Изменять (т.е.…"
@@ -9453,7 +9456,8 @@
   },
   "XX/Commentaries/Textual Criticism of the Hebrew Bible - StudioGraphēEditions.graphe": {
     "author": "Emanuel Tov",
-    "publisher": "Fortress Press"
+    "publisher": "Fortress Press",
+    "summary": "A short set of explanatory notes in Tibetan on words and names in the Bible text, in a Studio Graphē edition. The module holds 28 notes, on Psalm 119, Matthew and Romans."
   },
   "Ticuna/Bibles/Tupanaarü Ore i Tórü Cori ya Ngechuchu ya Cristuchiga\".graphe": {
     "summary": "This is the New Testament in Ticuna (Tikuna), a language isolate spoken by the Ticuna people along the upper Amazon in the border region of Peru, Colombia and Brazil. The module contains all 27 New Testament books and no Old Testament. The translation was produced by translators working with Wycliffe Bible Translators and the Summer Institute of Linguistics, in collaboration with Ticuna speakers, and was first published in 1986 with a later revised edition. It renders the text in natural, idiomatic Ticuna using the Peruvian orthography. It serves Ticuna-speaking churches and readers, and is useful to students of Amazonian languages and Bible translation."
@@ -9655,7 +9659,7 @@
     "summary": "Lalang hu Dios is the New Testament in Binukid, a Manobo language of Bukidnon province on Mindanao, Philippines. The module holds all 27 New Testament books."
   },
   "Bunama/Bibles/Loina Hauhauna.graphe": {
-    "summary": "Loina Hauhauna is the New Testament in Bunama, an Oceanic language of Milne Bay Province, Papua New Guinea. The module holds all 27 New Testament books."
+    "summary": "The New Testament in Girawa, a language of Madang Province, Papua New Guinea, published there as Anut nukan Ämän Eposek. The module holds all 27 New Testament books."
   },
   "Burmese/Bibles/Burmese (Myanmar) Bible, 1825.graphe": {
     "author": "Adoniram Judson",
@@ -9870,7 +9874,7 @@
     "summary": "A Greek–Spanish interlinear New Testament built on the Greek text of Constantin von Tischendorf, with a Spanish gloss under each Greek word. The module holds all 27 New Testament books."
   },
   "Swahili/Commentaries/Biblia Habari Njema kwa Wakristo na Wayahudi - StudioOneEditions.graphe": {
-    "summary": "Notes of a Swahili Bible filed under the name Biblia Habari Njema; the module's own details name the text as Neno: Maandiko Matakatifu in Biblica's open edition of 2024. The module holds about 1,250 notes on 62 books."
+    "summary": "The notes of Neno: Maandiko Matakatifu, the Bible in contemporary Swahili (Kiswahili) from Biblica, in the open edition of 2024. The module holds about 1,250 notes on 62 books."
   },
   "Tepetotutla Chinantec/Bibles/Jau²³ hm²³ i⁴ra³tya²³ nei² quieh¹ re¹ Jesucristo quian⁴-¹.graphe": {
     "summary": "A New Testament portion in Tepetotutla Chinantec, a Chinantec language of Oaxaca, Mexico. The module holds 18 of the 27 New Testament books."
@@ -10473,5 +10477,87 @@
   "English/Commentaries/t4t - StudioOneEditions.graphe": {
     "author": "Ellis W. Deibler Jr.",
     "summary": "The Translation for Translators (T4T) is an English Bible translation prepared by Ellis W. Deibler Jr. specifically to assist Bible translators working in other languages. Its marginal notes, footnotes, and alternative readings provide extensive linguistic, exegetical, and semantic guidance…"
+  },
+  "Ancient Greek/Dictionaries/Morphologia Graeca - Greek morphological index.graphe": {
+    "summary": "Morphologia Graeca is a morphological index of Ancient Greek: a very large table of about 912,000 inflected word forms, each linked to its dictionary form and grammatical analysis, for looking up a word as it stands in a Greek text."
+  },
+  "Bunama/Bibles/Loina Hauhauna (Tongan-language) - StudioGraphēEditions.graphe": {
+    "summary": "Loina Hauhauna is the New Testament in Bunama, an Oceanic language of Milne Bay Province, Papua New Guinea, in a Studio Graphē edition. The module holds all 27 New Testament books."
+  },
+  "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe": {
+    "summary": "The New Testament in Cherokee, an Iroquoian language of the south-eastern United States and Oklahoma, printed in the Cherokee syllabary. The module holds all 27 New Testament books."
+  },
+  "ZH SIMPLIFIED/Bibles/次经全书, 中华圣公会书籍委员会, 1933.graphe": {
+    "summary": "次经全书 is the Chinese translation of the Apocrypha issued in 1933 by the book committee of the Chung Hua Sheng Kung Hui (the Anglican Church in China), in simplified characters (ZH Simplified). It holds the deuterocanonical books with the original preface."
+  },
+  "ZH SIMPLIFIED/Commentaries/吕振中译本 - Lü Zheng Zhong, 1970 [C].graphe": {
+    "summary": "Translator's footnotes of the Lü Zhenzhong Version (吕振中译本) of 1970, a literal Chinese translation by Lü Zhenzhong, here in the ZH Simplified section. The module holds about 5,100 notes on 65 books.",
+    "author": "吕振中 (Lü Zhenzhong)"
+  },
+  "ZH SIMPLIFIED/Commentaries/新译本 - Chinese New Version, 1992 [C].graphe": {
+    "summary": "Footnotes of the Chinese New Version (新译本) of 1992, in simplified Chinese (ZH Simplified). The module holds 842 notes across the Old and New Testaments."
+  },
+  "ZH TRADITIONAL/Bibles/思高聖經 - Studium Biblicum Version, 1968 [B].graphe": {
+    "summary": "思高聖經 is the Studium Biblicum Version of 1968, the standard Catholic translation of the Bible into Chinese, made by the Franciscan Studium Biblicum, in traditional characters (ZH Traditional). The module holds 73 books, including the deuterocanonical books."
+  },
+  "ZH TRADITIONAL/Commentaries/北京官話譯本, 1878 [C].graphe": {
+    "summary": "Notes belonging to the Peking Mandarin Version of 1878 (北京官話譯本), an early Protestant translation into northern Mandarin, here in traditional characters (ZH Traditional). The module holds 682 notes on the Old and New Testaments."
+  },
+  "ZH TRADITIONAL/Commentaries/呂振中譯本 - Lü Zheng Zhong, 1970 [C].graphe": {
+    "summary": "Translator's footnotes of the Lü Zhenzhong Version (呂振中譯本) of 1970, a literal Chinese translation by Lü Zhenzhong, here in the ZH Traditional section. The module holds about 5,100 notes on 65 books.",
+    "author": "呂振中 (Lü Zhenzhong)"
+  },
+  "ZH TRADITIONAL/Commentaries/新譯本 - Chinese New Version, 1992 [C].graphe": {
+    "summary": "Footnotes of the Chinese New Version (新譯本) of 1992, in traditional Chinese (ZH Traditional). The module holds 842 notes across the Old and New Testaments."
+  },
+  "Church Slavonic/Dictionaries/Словарь древнерусского языка (XI—XIV вв.).graphe": {
+    "summary": "Словарь древнерусского языка (XI—XIV вв.) is the academic dictionary of the Old Russian language of the eleventh to fourteenth centuries, filed here with the Church Slavonic resources. This module has about 12,000 entries."
+  },
+  "English/Commentaries/Brown-c.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "Teaching outlines by John Brown on selected books of the Bible: Nehemiah, Esther, Job, Hosea, Jonah, Ephesians and Revelation, in a modernised Studio One edition. The module holds 105 entries.",
+    "author": "John Brown"
+  },
+  "English/Commentaries/MDC-c.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "Commentaries by Mark Dunagan, a preacher in the Churches of Christ, on Job, Ecclesiastes, Acts and many of the New Testament letters, in a modernised Studio One edition. The module holds about 3,600 entries on 14 books.",
+    "author": "Mark Dunagan"
+  },
+  "English/Commentaries/Manly-c.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "Sermon and class outlines by Manly Luscombe, a preacher in the Churches of Christ, on Mark, Acts, a number of the New Testament letters and Revelation, in a modernised Studio One edition. The module holds about 1,900 entries on 12 books.",
+    "author": "Manly Luscombe"
+  },
+  "English/Commentaries/OBB-c.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "A short introduction to each book of the Bible by Arend Remmers, covering its author, time of writing, subject and contents, in a modernised Studio One edition. The module holds 55 introductions.",
+    "author": "Arend Remmers"
+  },
+  "English/Commentaries/Rem.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "The translator's notes to The Remedy, the expanded paraphrase of the New Testament by Timothy R. Jennings, in a modernised Studio One edition. The module holds 14 notes on the Psalms, the Gospels and Revelation, not the Bible text itself.",
+    "author": "Timothy R. Jennings"
+  },
+  "English/Commentaries/YALL'24.commentaries - StudioOneModernisedEditions.graphe": {
+    "summary": "The footnotes of the Y'all Version Bible of 2024, an English version that marks where the original languages mean more than one 'you', in a modernised Studio One edition. The module holds 713 notes on 50 books, not the Bible text itself."
+  },
+  "English/Dictionaries/NSBD(T).dictionary - StudioOneModernisedEditions.graphe": {
+    "summary": "A large compiled study dictionary known as Patchworkid's Study Bible Dictionary, joining articles on Bible people, places and themes with Hebrew and Greek word entries keyed to Strong's numbers, in a modernised Studio One edition. It has about 29,500 entries."
+  },
+  "English/Dictionaries/en-uk-A.dictionary - StudioOneModernisedEditions.graphe": {
+    "summary": "A general English–Ukrainian dictionary giving Ukrainian equivalents for English words and phrases, in a modernised Studio One edition. It has about 131,600 entries."
+  },
+  "English/Other/Subheadings from the King James Version of the Holy Bible.graphe": {
+    "summary": "The section headings of the King James Version of the Holy Bible, as a set of subheadings that can be shown within the Bible text. The module holds about 3,000 headings across all 66 books."
+  },
+  "Japanese/Other/Subheadings from ラゲ訳聖書, Raguet-yaku, 1910.graphe": {
+    "summary": "The section headings of the Japanese Raguet translation (ラゲ訳聖書) of 1910, the Catholic New Testament translated by Émile Raguet, as a set of subheadings that can be shown within the Bible text."
+  },
+  "Swahili/Bibles/Biblia Habari Njema kwa Wakristo na Wayahudi- M - StudioGraphēEditions.graphe": {
+    "summary": "Neno: Maandiko Matakatifu is the Bible in contemporary Swahili (Kiswahili) from Biblica, in the open edition of 2024 and a Studio Graphē edition. The module holds all 66 books."
+  },
+  "Tajik/Dictionaries/English-Latin Dictionary.graphe": {
+    "summary": "A Tajik–English dictionary, giving English equivalents and examples for Tajik words written in Cyrillic. It has about 25,100 entries."
+  },
+  "НЕНЭЦ/Bibles/Dios Chani.graphe": {
+    "summary": "Dios Chani is the New Testament in Chácobo, a Panoan language of northern Bolivia. The module holds all 27 New Testament books."
+  },
+  "НЕНЭЦ/Bibles/Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa.graphe": {
+    "summary": "Fúka Moodaanaki Kira Ufa Afaqínaasa Ufa is Scripture in Binumarien (Afaqinna), a language of Eastern Highlands Province, Papua New Guinea. The module holds Genesis, Exodus and all 27 books of the New Testament."
   }
 }
