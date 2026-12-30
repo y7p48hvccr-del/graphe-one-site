@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:12:46.571680",
+  "generated": "2026-12-30T00:31:41.958767",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -411,6 +411,12 @@
             "extension": ".graphe",
             "path": "Amharic/Bibles/መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible- New Amharic Standard Version).graphe",
             "summary": "Amharic Bible New Amharic Standard Version (NASV) – መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible: New Amharic Standard Version) Holy Bible, New Amharic Standard Version (Addisu Medebegna Tirgum ) Copyright © 2001 by Biblica, Inc.® All rights reserved worldwide."
+          },
+          {
+            "title": "አማርኛ አዲስ ኪዳን - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Amharic/Bibles/አማርኛ አዲስ ኪዳን - StudioOneEditions.graphe"
           },
           {
             "title": "የአማርኛ መጽሐፍ ቅዱስ (ሰማንያ አሃዱ)",
@@ -6854,6 +6860,12 @@
             "author": "H. D. M. Spence and Joseph S. Exell",
             "publisher": "Kegan Paul, Trench, Trübner & Co.",
             "summary": "The Pulpit Commentary is a comprehensive Victorian-era expository commentary covering the entire Bible, originally published in 52 volumes between 1880 and 1919. Edited by H. D. M. Spence and Joseph S. Exell, it draws on contributions from numerous scholars and clergy, offering homiletical material, exegetical notes, and practical applications for preachers. Each section typically includes an exposition, homilies by various hands, and illustrative commentary, making it one of the most extensive sermon-resource commentaries ever produced in English. Its breadth and accessibility have kept it in continuous use among pastors and Bible students well into the modern era. The 'StudioOneModernisedEditions' label in the filename indicates a digitally modernised edition prepared for Bible software use."
+          },
+          {
+            "title": "RSV Catholic Interconfessional Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/RSV Catholic Interconfessional Marginal Notes - StudioOneEditions.graphe"
           },
           {
             "title": "RV'1895 - StudioOneEditions",
