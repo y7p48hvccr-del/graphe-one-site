@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T00:31:41.958767",
+  "generated": "2026-12-31T15:24:04.392239",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -12412,7 +12412,7 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Huli/Bibles/Baibolo Mbuga Huli Habo Nalolene Bi Bamba lowinigo Wabuni Mendegobi gi.graphe",
-            "summary": "The Bible in The Huli language Southern Highlands Province Papua New Guinea edition with Deuterocanon – Baibolo Mbuga Huli Habo Nalolene Bi Bamba lowinigo Wabuni Mendegobi gilibu ngagoni 2002 @ Bible Society of Papua New Guinea Huli"
+            "summary": "The Bible in Huli, a language of the highlands of Papua New Guinea, from the Bible Society of Papua New Guinea, 2002. The module holds 73 books: the Old and New Testaments and deuterocanonical books. Daniel is the 12-chapter form, without the Greek additions."
           }
         ],
         "Commentaries": [
@@ -12429,7 +12429,7 @@
             "extension": ".graphe",
             "path": "Huli/Commentaries/Baibolo Mbuga Huli - StudioOneEditions.graphe",
             "publisher": "Bible Society of Papua New Guinea",
-            "summary": "This module contains the footnotes that accompany Baibolo Mbuga Huli, the Huli-language Scripture translation published by the Bible Society of Papua New Guinea; it does not contain the translation text itself. It holds 8,790 note entries, which in the sample consist mainly of cross-references that link a passage to parallel or related passages, cited with Huli book abbreviations. Huli (ISO 639-3: hui) is spoken in the Southern Highlands region of Papua New Guinea. The notes are useful to Huli-speaking readers and students for tracing quotations, parallels and thematic links between passages alongside the translation."
+            "summary": "This module contains the footnotes that accompany Baibolo Mbuga Huli, the Huli-language Scripture translation published by the Bible Society of Papua New Guinea; it does not contain the translation text itself. It holds 8,842 note entries, which in the sample consist mainly of cross-references that link a passage to parallel or related passages, cited with Huli book abbreviations. Huli (ISO 639-3: hui) is spoken in the Southern Highlands region of Papua New Guinea. The notes are useful to Huli-speaking readers and students for tracing quotations, parallels and thematic links between passages alongside the translation."
           }
         ]
       }
@@ -12801,7 +12801,7 @@
             "path": "Tsotso/Bibles/Ibibilia Indakatifu- (Lutirichi, Lwitakho nende Lwisukha)- StudioGraph.graphe",
             "author": "Bible Society of Kenya",
             "publisher": "Bible Society of Kenya",
-            "summary": "Ibibilia Indakatifu is the Bible in the Luhya varieties Lutirichi, Lwitakho and Lwisukha (Tiriki, Idakho and Isukha) of western Kenya, filed under Tsotso, in a Studio Graphē edition. The module holds 72 books, including deuterocanonical books."
+            "summary": "Ibibilia Indakatifu is the Bible in the Luhya varieties Lutirichi, Lwitakho and Lwisukha (Tiriki, Idakho and Isukha) of western Kenya, filed under Tsotso, in a Studio Graphē edition. The module holds 73 books, including deuterocanonical books. Daniel is the 12-chapter form, without the Greek additions."
           }
         ],
         "Commentaries": [
@@ -17617,7 +17617,7 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Somali/Bibles/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [B].graphe",
-            "summary": "The Bible in Borana Oromo, a language of northern Kenya and southern Ethiopia, from the Bible Society of Kenya, 2019. The module holds the New Testament, the Old Testament without the book of Daniel, and deuterocanonical books."
+            "summary": "The Bible in Borana Oromo, a language of northern Kenya and southern Ethiopia, from the Bible Society of Kenya, 2019. The module holds 73 books: the Old and New Testaments and deuterocanonical books. Daniel is the 12-chapter form, without the Greek additions."
           },
           {
             "title": "KITAABA WOYYICHA",
@@ -17661,7 +17661,7 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Somali/Commentaries/KITAABA WAAQA KA KITAABA DEUTAROKANONIKOL- APOKRIFA QABU [C].graphe",
-            "summary": "The notes that go with the Bible in Borana Oromo, a language of northern Kenya and southern Ethiopia, from the Bible Society of Kenya, 2019. The module holds about 3,400 entries on 71 books, not the Bible text itself."
+            "summary": "The notes that go with the Bible in Borana Oromo, a language of northern Kenya and southern Ethiopia, from the Bible Society of Kenya, 2019. The module holds about 3,400 entries on 72 books, not the Bible text itself."
           },
           {
             "title": "KITAABA WOYYICHA",
@@ -25696,7 +25696,7 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Twi/Commentaries/Kyerɛw Kronkron- Akuapem Twi Dewterokanɔnɪkwal Bai - StudioOneEditions.graphe",
-            "summary": "This module contains the footnote apparatus, not the scripture text, of the revised Akuapem Twi Bible with Deuterocanonical books (Kyerɛw Kronkron), a translation issued by the Bible Society of Ghana for Akuapem Twi-speaking Christians, including Catholic readers. It holds 11,424 note entries, which in the sample consist of cross-references using Akuapem Twi book abbreviations (for example Nnw for Psalms, Yes for Isaiah, Adi for Revelation). The references link related passages across the Old Testament, the Deuterocanonical books and the New Testament. Students can use it alongside the translation to trace parallel passages, quotations and thematic links in Scripture."
+            "summary": "This module contains the footnote apparatus, not the scripture text, of the revised Akuapem Twi Bible with Deuterocanonical books (Kyerɛw Kronkron), a translation issued by the Bible Society of Ghana for Akuapem Twi-speaking Christians, including Catholic readers. It holds 11,552 note entries, which in the sample consist of cross-references using Akuapem Twi book abbreviations (for example Nnw for Psalms, Yes for Isaiah, Adi for Revelation). The references link related passages across the Old Testament, the Deuterocanonical books and the New Testament. Students can use it alongside the translation to trace parallel passages, quotations and thematic links in Scripture."
           },
           {
             "title": "New Revised Asante Twi Bible",
@@ -26517,7 +26517,7 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Wanga/Bibles/IBIBILIA INDAKATIFU DC [B].graphe",
-            "summary": "FINAL OLULUYIA DC – IBIBILIA INDAKATIFU DC Bible Society of Kenya Wanga"
+            "summary": "The Bible in Oluluyia (Wanga), a Luhya language of western Kenya, from the Bible Society of Kenya. The module holds 73 books: the Old and New Testaments and deuterocanonical books. Daniel is the 12-chapter form, without the Greek additions."
           }
         ],
         "Commentaries": [
@@ -26533,7 +26533,7 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Wanga/Commentaries/IBIBILIA INDAKATIFU DC [C].graphe",
-            "summary": "FINAL OLULUYIA DC – IBIBILIA INDAKATIFU DC Bible Society of Kenya Wanga"
+            "summary": "The notes that go with the Bible in Oluluyia (Wanga), a Luhya language of western Kenya, from the Bible Society of Kenya. The module holds about 4,000 entries on 73 books, not the Bible text itself."
           }
         ]
       }
