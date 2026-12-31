@@ -3195,6 +3195,13 @@
             "path": "SMALL LANGUAGES/Bibles/Cebuano Ang Biblia, Bugna Version, 1917.graphe",
             "publisher": "American Bible Society",
             "summary": "Ang Biblia (Bugna Version) is the classic Protestant translation of the Bible into Cebuano, the most widely spoken Visayan language of the central and southern Philippines, first issued as a whole Bible in 1917. This module contains the whole Bible, all 66 books of the Old and New Testaments. The translation was produced by Protestant missionaries working with Cebuano speakers under the auspices of the American Bible Society, and follows a formal, fairly literal approach in the tradition of the older English and Spanish Protestant versions. Its diction is now somewhat archaic, but it remains a standard church and devotional text among Cebuano-speaking Protestants. For Scripture students it is useful both as a literal Cebuano rendering and as a landmark in the history of Philippine Bible translation."
+          },
+          {
+            "title": "Cherokee New Testament - StudioGraphēEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe",
+            "summary": "The New Testament in Cherokee, an Iroquoian language of the south-eastern United States and Oklahoma, printed in the Cherokee syllabary. The module holds all 27 New Testament books."
           }
         ],
         "Dictionaries": [
@@ -3327,20 +3334,6 @@
             "extension": ".graphe",
             "path": "Chang Naga/Bibles/SAOPOBÜ LAI.graphe",
             "summary": "Chang Bible – SAOPOBÜ LAI Bible Society of India in 2002 Chang Naga"
-          }
-        ]
-      }
-    },
-    {
-      "language": "Cherokee ᏣᎳᎩ",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Cherokee New Testament - StudioGraphēEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "SMALL LANGUAGES/Bibles/Ang Biblia- Bugna Version - StudioGraphēEditions.graphe",
-            "summary": "The New Testament in Cherokee, an Iroquoian language of the south-eastern United States and Oklahoma, printed in the Cherokee syllabary. The module holds all 27 New Testament books."
           }
         ]
       }
@@ -21121,13 +21114,6 @@
             "summary": "Беседы об Откровении святого Иоанна Богослова, протоиерей Александр Мень, 2000"
           },
           {
-            "title": "Муқәддәс Китап",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Russian/Commentaries/Муқәддәс Китап.graphe",
-            "summary": "This module contains 295 translators' footnotes from the Uyghur Scripture translation published under the title «Муқәддәс Китап» (\"Holy Book\"), in Cyrillic-script Uyghur; it holds the notes only, not the Scripture text itself. The notes sampled explain Hebrew wordplay in Genesis (for example the similar sound of the words for \"dust\" and \"man\", \"woman\" and \"man\", and the name Eve and \"life\"). They also clarify theological terms such as spiritual and physical death, and give cultural background such as the sale of sacrificial animals and money-changing in the Temple courts. The translation is most likely the present-day Uyghur version associated with the Uyghur Bible Society, though the module itself does not name its publisher. The notes help Uyghur readers follow linguistic, historical and cultural details that the translated text alone does not convey."
-          },
-          {
             "title": "НЗ Комментарии Кальвина",
             "type": "Commentary",
             "extension": ".graphe",
@@ -26271,6 +26257,13 @@
           }
         ],
         "Commentaries": [
+          {
+            "title": "Муқәддәс Китап",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Russian/Commentaries/Муқәддәс Китап.graphe",
+            "summary": "This module contains 295 translators' footnotes from the Uyghur Scripture translation published under the title «Муқәддәс Китап» (\"Holy Book\"), in Cyrillic-script Uyghur; it holds the notes only, not the Scripture text itself. The notes sampled explain Hebrew wordplay in Genesis (for example the similar sound of the words for \"dust\" and \"man\", \"woman\" and \"man\", and the name Eve and \"life\"). They also clarify theological terms such as spiritual and physical death, and give cultural background such as the sale of sacrificial animals and money-changing in the Temple courts. The translation is most likely the present-day Uyghur version associated with the Uyghur Bible Society, though the module itself does not name its publisher. The notes help Uyghur readers follow linguistic, historical and cultural details that the translated text alone does not convey."
+          },
           {
             "title": "ھازىرقى زامان ئۇيغۇرچە تەرجىمىسى",
             "type": "Commentary",
