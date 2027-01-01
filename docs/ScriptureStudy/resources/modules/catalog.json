@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:10:23.701013",
+  "generated": "2027-01-01T10:10:35.041031",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -15751,6 +15751,22 @@
             "path": "French/Bibles/La Bible des Peuples, 1998.graphe",
             "author": "Bernard Hurault",
             "summary": "La Bible des Peuples is the French edition of the pastoral Bible prepared by Bernard Hurault for ordinary readers, here in its 1998 edition. The module holds 66 books."
+          },
+          {
+            "title": "La Bible du Semeur, 2015 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/BDS [B] - StudioOneEditions.graphe",
+            "publisher": "Société Biblique Internationale",
+            "summary": "La Bible du Semeur is a French translation of the whole Bible, covering all 66 canonical books of the Old and New Testaments. It was produced under the auspices of Biblica (formerly the International Bible Society) and aims to render the biblical text in clear, natural contemporary French while…"
+          },
+          {
+            "title": "La Bible en français courant, 1997 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/BFC [B] - StudioOneEditions.graphe",
+            "publisher": "Société biblique française",
+            "summary": "The Bible in Common French (Bible en français courant) is a French common-language Bible translation published by the Société biblique française. It aims to render the biblical text in clear, contemporary everyday French, accessible to a broad readership. This module contains the whole Bible…"
           },
           {
             "title": "La Bible expliquée",
