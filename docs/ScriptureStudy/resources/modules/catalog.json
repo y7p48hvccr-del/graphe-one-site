@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:10:46.445887",
+  "generated": "2027-01-01T10:11:02.973414",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -15626,6 +15626,14 @@
             "summary": "The Bible in French translated by John Nelson Darby, from Bibles et Publications Chrétiennes. The module holds all 66 books."
           },
           {
+            "title": "Bible Parole de Vie, 2000 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/PDV [B] - StudioOneEditions.graphe",
+            "publisher": "Société biblique française",
+            "summary": "The Bible Parole de Vie (Word of Life Bible) is a French translation of the whole Bible, comprising all 66 canonical books, produced by the Société biblique française. It employs a plain, accessible French style aimed at readers with limited reading ability or those new to the Bible, using simple…"
+          },
+          {
             "title": "Bible Perret-Gentil et Rilliet, 1861",
             "type": "Bible",
             "extension": ".graphe",
@@ -15800,11 +15808,27 @@
             "summary": "The Nouvelle Bible Segond (NBS) is a French translation of the whole Bible, comprising all 66 books of the Protestant canon. Published in 2002 by the Société biblique française, it is a thorough revision of the classic Louis Segond tradition, undertaken by an ecumenical team of scholars aiming for…"
           },
           {
+            "title": "Nouvelle Edition de Genève, 1979 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/NEG'1979 [B] - StudioOneEditions.graphe",
+            "publisher": "Société Biblique de Genève",
+            "summary": "The Nouvelle Edition de Genève (NEG) is a French Protestant Bible translation published by the Société Biblique de Genève. This module contains the whole Bible, comprising all 66 books of the Old and New Testaments. The translation stands in the Reformed Geneva Bible tradition and is intended for…"
+          },
+          {
             "title": "Nouvelle Français courant",
             "type": "Bible",
             "extension": ".graphe",
             "path": "French/Bibles/Nouvelle Français courant [B].graphe",
             "summary": "The Bible in modern French, the Nouvelle Français courant, from the French Bible Society, 2019. The module holds all 66 books and the deuterocanonical books."
+          },
+          {
+            "title": "Nouvelle Segond révisée, 1978 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/NVS'78 - StudioOneEditions.graphe",
+            "publisher": "Alliance biblique française",
+            "summary": "The Nouvelle Version Segond Révisée (NVS), known in French as the \"Bible à la colombe,\" is a French Protestant Bible translation holding the whole Bible in 66 books. It is a revision of the classic Louis Segond translation, produced under the auspices of the Alliance biblique française and…"
           },
           {
             "title": "Sainte Bible Fillion, 1904",
