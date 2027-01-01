@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T12:49:07.479839",
+  "generated": "2027-01-01T13:30:22.640357",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -5640,6 +5640,14 @@
       "categories": {
         "Bibles": [
           {
+            "title": "俄羅斯正教文理《希臘原文新約聖經》附《官話聖詠經》 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/CW1910 [B] - StudioOneEditions.graphe",
+            "author": "Innokenty Figurovsky",
+            "summary": "This module contains the Russian Orthodox Wenli New Testament (translated from the Greek, 1910) and the Mandarin Chinese translation of the Psalms (1910), both produced under the direction of Russian Orthodox Archimandrite Innokenty (Ivan Apollonovich Figurovsky), head of the Russian Orthodox…"
+          },
+          {
             "title": "新遺詔聖經, 1864",
             "type": "Bible",
             "extension": ".graphe",
@@ -5666,6 +5674,16 @@
             "extension": ".graphe",
             "path": "ZH CLASSICAL/Bibles/神天聖書, 1823.graphe",
             "summary": "《神天聖書》 馬禮遜（Robert Morrison，1782-1834年）是新教第一位來華傳教士，被譽為新教在華傳教事業之父。他不但完成中文聖經的翻譯，也撰寫了大量作品，包括中文語言學和學習教材、英文學習教材、中國概況和歷史、外國見聞、講章、宗教小冊子、傳教活動記錄，以及中國文學作品的英譯等。從現存馬禮遜的藏書來看，他對中國的典籍、文化和宗教文獻有相當廣泛的涉獵。 1804年，倫敦傳道會（London Missionary Society）差遣馬禮遜為傳教士，預備前往中國傳教。在預備期間，他在倫敦跟一名廣東人楊善達（Yong…"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "俄羅斯正教文理《希臘原文新約聖經》附《官話聖詠經》 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Commentaries/CW1910 [C] - StudioOneEditions.graphe",
+            "author": "Innokenty Figurovsky",
+            "summary": "This module contains the marginal notes, editorial annotations, and alternative readings accompanying the 1910 Russian Orthodox Chinese Wenli translation of the New Testament (俄羅斯正教文理《希臘原文新約聖經》) and the Mandarin translation of the Psalms (官話聖詠經), produced by Archimandrite Innokenty (Ivan…"
           }
         ]
       }
@@ -6035,6 +6053,14 @@
             "summary": "圣经专卷注释 is a Chinese commentary that treats the Bible book by book, in simplified characters (ZH Simplified). The module holds about 4,750 entries covering all 66 books."
           },
           {
+            "title": "圣经综合解读 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/CMCS - StudioOneEditions.graphe",
+            "publisher": "Coquitlam Mandarin Church of The Christian and Missionary Alliance in Canada",
+            "summary": "圣经综合解读 (Integrated Reading of the Bible) is a Mandarin-language commentary covering all 66 books of the Old and New Testaments. Produced by the Coquitlam Mandarin Church of The Christian and Missionary Alliance in Canada, it offers expository notes on each biblical book with attention to…"
+          },
+          {
             "title": "圣道旅伴—新旧约全书要义：于中旻",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6238,6 +6264,14 @@
             "extension": ".graphe",
             "path": "ZH SIMPLIFIED/Dictionaries/圣经人物地理（以斯拉百科网）.graphe",
             "summary": "圣经人物地理 is a Chinese dictionary of the people and places of the Bible, taken from the Ezra encyclopedia website (以斯拉百科网), in simplified characters (ZH Simplified). It has about 1,400 entries."
+          },
+          {
+            "title": "圣经地图 - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Dictionaries/LDS-zhs - StudioOneEditions.graphe",
+            "publisher": "The Church of Jesus Christ of Latter-day Saints",
+            "summary": "圣经地图 (Scripture Maps) is a set of numbered reference maps accompanying the Latter-day Saint edition of the scriptures in Simplified Chinese. This dictionary module serves as a gazetteer and index to those maps, covering geographical regions from the Exodus and the twelve tribes of Israel through…"
           },
           {
             "title": "白云晓圣经词典, 2004",
@@ -6709,6 +6743,14 @@
             "summary": "聖經專卷註釋 is a Chinese commentary that treats the Bible book by book, in traditional characters (ZH Traditional). The module holds about 4,750 entries covering all 66 books."
           },
           {
+            "title": "聖經綜合解讀 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/CMC - StudioOneEditions.graphe",
+            "publisher": "Coquitlam Mandarin Church of The Christian and Missionary Alliance in Canada",
+            "summary": "聖經綜合解讀 (Comprehensive Exposition of the Bible) is a verse-by-verse Chinese-language commentary covering all 66 books of the Old and New Testaments. Produced by the Coquitlam Mandarin Church of The Christian and Missionary Alliance in Canada, it offers expository notes in Traditional Chinese with…"
+          },
+          {
             "title": "聖道旅伴—新舊約全書要義：于中旻",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6866,6 +6908,14 @@
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Dictionaries/聖經人物地理（以斯拉百科網）.graphe",
             "summary": "聖經人物地理 is a Chinese dictionary of the people and places of the Bible, taken from the Ezra encyclopedia website (以斯拉百科網), in traditional characters (ZH Traditional). It has about 1,400 entries."
+          },
+          {
+            "title": "聖經地圖 - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Dictionaries/LDS-zho - StudioOneEditions.graphe",
+            "publisher": "The Church of Jesus Christ of Latter-day Saints",
+            "summary": "聖經地圖 (Scripture Maps) is the maps section of the Chinese edition of the Latter-day Saint scriptures, published by The Church of Jesus Christ of Latter-day Saints. This module contains a dictionary index of 370 entries corresponding to numbered scripture maps covering regions and locations from…"
           },
           {
             "title": "重編國語辭典修訂本",
@@ -9490,24 +9540,6 @@
             "summary": "Original edition. The marginal notes accompanying Sir Lancelot Charles Lee Brenton's 1851 English translation of the Greek Septuagint constitute a rich scholarly apparatus of footnotes, alternative renderings, Hebraisms, Greek word glosses, cross-references, and text-critical observations. Brenton drew on the Codex…"
           },
           {
-            "title": "Septuagint in American English (2012) Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/LXX'12 - StudioOneEditions.graphe",
-            "author": "Lancelot C. L. Brenton",
-            "publisher": "Samuel Bagster and Sons",
-            "summary": "The marginal notes and footnotes accompanying Sir Lancelot C. L. Brenton's 1844/1851 English translation of the Septuagint (LXX), republished in 1885, as lightly updated into American English spelling and idiom in this 2012 edition. These notes include Brenton's alternative readings, textual…"
-          },
-          {
-            "title": "Septuagint in British English (2012) Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/LXX'12UK - StudioOneEditions.graphe",
-            "author": "Lancelot C. L. Brenton",
-            "publisher": "Samuel Bagster and Sons",
-            "summary": "The marginal notes, footnotes, and alternative readings accompanying Sir Lancelot Charles Lee Brenton's landmark 1851 English translation of the Septuagint (LXX), republished in 1885. These annotations supply Greek textual variants, Hebraisms, Alexandrian manuscript readings, cross-references to…"
-          },
-          {
             "title": "Brenton Septuagint Translation Marginal Notes - StudioOneModernEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10793,6 +10825,24 @@
             "author": "Lancelot C. L. Brenton",
             "publisher": "Samuel Bagster and Sons",
             "summary": "The marginal notes and footnotes accompanying the Septuagint translation by Sir Lancelot C. L. Brenton, originally published in 1851, in an American English edition updated from the 19th-century British English. These notes cover alternative readings, Greek and Hebrew textual remarks, and…"
+          },
+          {
+            "title": "Septuagint in American English (2012) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXX'12 - StudioOneEditions.graphe",
+            "author": "Lancelot C. L. Brenton",
+            "publisher": "Samuel Bagster and Sons",
+            "summary": "The marginal notes and footnotes accompanying Sir Lancelot C. L. Brenton's 1844/1851 English translation of the Septuagint (LXX), republished in 1885, as lightly updated into American English spelling and idiom in this 2012 edition. These notes include Brenton's alternative readings, textual…"
+          },
+          {
+            "title": "Septuagint in British English (2012) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/LXX'12UK - StudioOneEditions.graphe",
+            "author": "Lancelot C. L. Brenton",
+            "publisher": "Samuel Bagster and Sons",
+            "summary": "The marginal notes, footnotes, and alternative readings accompanying Sir Lancelot Charles Lee Brenton's landmark 1851 English translation of the Septuagint (LXX), republished in 1885. These annotations supply Greek textual variants, Hebraisms, Alexandrian manuscript readings, cross-references to…"
           },
           {
             "title": "Spurgeon's Verse Expositions of the Bible - StudioOneEditions",
@@ -42970,6 +43020,31 @@
       }
     },
     {
+      "language": "Wolaytta",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Wolaytta Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Wolaytta/Bibles/WALB'02 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Ethiopia",
+            "summary": "The Wolaytta Bible (Wolaytta: Xoossaa Maxaafaa) is a translation of the complete Christian scriptures — all 66 books of the Old and New Testaments — into Wolaytta, a Omotic language spoken in southern Ethiopia. It was published by the Bible Society of Ethiopia and bears a 2002 copyright date."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Wolaytta Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Wolaytta/Commentaries/WALB'02 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Ethiopia",
+            "summary": "The Wolaytta Bible Marginal Notes (Wolayttatto in wal) contain the footnotes, alternative readings, and cross-references from the Wolaytta Bible published by the Bible Society of Ethiopia. This module covers notes on 19 of the 39 Old Testament books and all 27 books of the New Testament."
+          }
+        ]
+      }
+    },
+    {
       "language": "Wolof",
       "categories": {
         "Bibles": [
@@ -43021,6 +43096,21 @@
       }
     },
     {
+      "language": "Xhosa",
+      "categories": {
+        "Dictionaries": [
+          {
+            "title": "IiMapu zeBhayibhile - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Xhosa/Dictionaries/LDS-xh - StudioOneEditions.graphe",
+            "publisher": "Intellectual Reserve, Inc.",
+            "summary": "IiMapu zeBhayibhile (\"Bible Maps\") is a geographical scripture-aid dictionary in Xhosa, produced by The Church of Jesus Christ of Latter-day Saints and published by Intellectual Reserve, Inc. It contains 371 entries covering biblical locations and regions to help readers understand the geographic…"
+          }
+        ]
+      }
+    },
+    {
       "language": "Xicotepec De Juárez Totonac",
       "categories": {
         "Bibles": [
@@ -43060,6 +43150,14 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Ye̳ka Onīpīpē̳ Yī O̳wo̳ - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yala/Bibles/YBAN'20 - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Nigeria",
+            "summary": "The Yala New Testament (Ye̳ka Onīpīpē̳ Yī O̳wo̳) is a translation of the complete New Testament into Yala, a language spoken in Cross River State, Nigeria. This module contains all 27 books of the New Testament. The translation was published by the Bible Society of Nigeria in a second edition dated…"
+          },
+          {
             "title": "YƐKA ONĪPĪPƐ̄ YĪ ƆWƆ BA̍LA EJĒ ƆKƆ̄KĀ",
             "type": "Bible",
             "extension": ".graphe",
@@ -43079,6 +43177,31 @@
             "extension": ".graphe",
             "path": "Yalálag Zapotec/Bibles/Diʼll danʼ nsaʼa yel nban (El Nuevo Testamento en el Zapoteco de Yalál.graphe",
             "summary": "Diʼll danʼ nsaʼa yel nban is the New Testament in Yalálag Zapotec, a Zapotec language of the Sierra Norte of Oaxaca, Mexico. The module holds all 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Yambeta",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Nɛsɔ́g nɛ́ Nɛwa - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yambeta/Bibles/YAT'15 [B] - StudioOneEditions.graphe",
+            "publisher": "Cameroon Association for Bible Translation and Literacy",
+            "summary": "Nɛsɔ́g nɛ́ Nɛwa is the New Testament in the Yambeta language of Cameroon, containing all 27 books of the New Testament. It was produced by the Cameroon Association for Bible Translation and Literacy in partnership with Wycliffe Bible Translators."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Nɛsɔ́g nɛ́ Nɛwa Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Yambeta/Commentaries/YAT'15 [C] - StudioOneEditions.graphe",
+            "publisher": "Cameroon Association for Bible Translation and Literacy",
+            "summary": "Nɛsɔ́g nɛ́ Nɛwa (The New Testament in Yambeta) Marginal Notes contains the footnotes, alternative readings, and cross-references accompanying the 2015 Yambeta New Testament. The notes cover all 27 books of the New Testament. The translation was produced under the auspices of the Cameroon…"
           }
         ]
       }
@@ -43209,6 +43332,79 @@
       }
     },
     {
+      "language": "Yocoboué Dida",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "New Testament - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yocoboué Dida/Bibles/GUDN'13 - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Côte d'Ivoire",
+            "summary": "The Yocoboué Dida New Testament is a translation of the 27 books of the New Testament into Yocoboué Dida (also known as Dida), a Kru language spoken in Côte d'Ivoire. It was published by the Bible Society of Côte d'Ivoire."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Yoruba",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Bibeli Mimọ - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yoruba/Bibles/YORB'12 - StudioOneEditions.graphe",
+            "author": "Samuel Ajayi Crowther",
+            "publisher": "The Bible Society of Nigeria",
+            "summary": "Bibeli Mimọ is the Yoruba-language Bible in the Crowther Version, a translation rooted in the pioneering work of Samuel Ajayi Crowther, the nineteenth-century Yoruba scholar and Anglican bishop who produced the first Yoruba scriptures. This edition, published by the Bible Society of Nigeria…"
+          },
+          {
+            "title": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde Òní, 2014 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yoruba/Bibles/BYB [B] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde Òní (the Holy Bible in Contemporary Yoruba) is a complete Protestant Bible in the Yoruba language, comprising all 66 books of the Old and New Testaments. It was produced by Biblica and published in 2014 as a contemporary-language rendering of the Scriptures for…"
+          },
+          {
+            "title": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yoruba/Bibles/YCB'17 [B] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "The Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní (Yoruba Contemporary Bible) is a complete translation of the Bible into contemporary Yoruba, covering all 66 canonical books of the Old and New Testaments. It was produced under the auspices of Biblica, Inc. and is designed to render the Scriptures in modern…"
+          },
+          {
+            "title": "Bíbélì Mímọ́, Yoruba Bible, 2010 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yoruba/Bibles/BM - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Nigeria",
+            "summary": "Bíbélì Mímọ́ is the Yoruba-language Bible published by the Bible Society of Nigeria, containing the complete Christian canon of 66 books. The 2010 edition represents a revised form of the Yoruba Bible tradition originating in the nineteenth century."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde Òní, 2014 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Yoruba/Commentaries/BYB [C] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde Òní (the Holy Bible in Contemporary Yoruba) is a Yoruba-language Bible translation published by Biblica, Inc. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of the 2014 edition, covering 36 of the 39 Old…"
+          },
+          {
+            "title": "Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Yoruba/Commentaries/YCB'17 [C] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "The Yoruba Contemporary Bible (Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní) is a translation of the Bible into contemporary Yoruba, published by Biblica, Inc. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering 36 of the 39…"
+          }
+        ]
+      }
+    },
+    {
       "language": "Yosondúa Mixtec",
       "categories": {
         "Bibles": [
@@ -43227,11 +43423,77 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Biblia Maya - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Yucateco/Bibles/YUAB'92 [B] - StudioOneEditions.graphe",
+            "publisher": "Sociedades Bíblicas Unidas",
+            "summary": "Biblia Maya is a Yucatec Maya translation of the whole Bible, comprising all 66 books of the Old and New Testaments. It was produced under the auspices of the United Bible Societies and is written in Yucatec Maya (Màaya Yucateco)."
+          },
+          {
             "title": "Biblia Maya de Yucatán con DC 1992",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Yucateco/Bibles/Biblia Maya de Yucatán con DC 1992 [B].graphe",
             "summary": "The Bible in Yucatec Maya, a language of the Yucatán peninsula, Mexico, from the Bible Society of Mexico, 1992. The language is called Màaya by its speakers. The module holds all 66 books and the deuterocanonical books."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Biblia Maya Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Yucateco/Commentaries/YUAB'92 [C] - StudioOneEditions.graphe",
+            "publisher": "Sociedades Bíblicas Unidas",
+            "summary": "Biblia Maya Marginal Notes contains the footnotes, alternative readings, and cross-references from the 1992 Yucatec Maya Bible (Biblia Maya), covering 21 of the 39 Old Testament books and 6 of the 27 New Testament books. The translation was produced under the auspices of the United Bible Societies…"
+          },
+          {
+            "title": "Biblia Maya de Yucatán con DC 1992 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Yucateco/Commentaries/YUAD'92 [C] - StudioOneEditions.graphe",
+            "publisher": "Sociedades Bíblicas Unidas",
+            "summary": "The Biblia Maya de Yucatán con DC is a Yucatec Maya translation of the Bible including the Deuterocanonical books, published in 1992 by the United Bible Societies in cooperation with the Bible Society of Mexico. This module contains the marginal notes, alternative readings, and cross-references…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "ZANDE",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Ziazia kekeapai - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZANDE/Bibles/ZNEB'78 [B] - StudioOneEditions.graphe",
+            "publisher": "Alliance Biblique Universelle",
+            "summary": "The Ziazia kekeapai is the Zande-language translation of the whole Bible, covering all 66 canonical books. It was published under the auspices of the Alliance Biblique Universelle (United Bible Societies) and is associated with the Bible Society of the Democratic Republic of Congo. The translation…"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Ziazia kekeapai Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZANDE/Commentaries/ZNEB'78 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the Democratic Republic of Congo",
+            "summary": "Ziazia kekeapai is the Zande-language Bible, published in 1978 under the auspices of the Alliance Biblique Universelle (United Bible Societies). This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering three books of…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Zaramo",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Lagano da Isambi - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zaramo/Bibles/ZAJ'75 - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Tanzania",
+            "summary": "Lagano da Isambi is the New Testament in the Zaramo (Zalamo) language of Tanzania, holding all 27 books of the New Testament. It was published by the Bible Society of Tanzania under the auspices of the United Bible Societies."
           }
         ]
       }
@@ -43251,6 +43513,46 @@
       }
     },
     {
+      "language": "Zemba",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Etestamende Epe Moludhimba - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zemba/Bibles/DHMN'10 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society in Namibia",
+            "summary": "The Dhimba New Testament (Etestamende Epe Moludhimba) is a translation of the New Testament into Dhimba (Oludhimba, also known as Zemba), a Bantu language spoken in Namibia. It contains all 27 books of the New Testament. The translation was published by the Bible Society in Namibia in 2010."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Etestamende Epe Moludhimba Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Zemba/Commentaries/DHMN'10 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society in Namibia",
+            "summary": "The Etestamende Epe Moludhimba (Dhimba New Testament) Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the 2010 Dhimba-language New Testament published by the Bible Society in Namibia. The module covers all 27 books of the New Testament in Oludhimba…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Zeme Naga",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "KEMCI BIBLE - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zeme Naga/Bibles/NZMB'09 - StudioOneEditions.graphe",
+            "publisher": "Bible Society of India",
+            "summary": "The Zeme Naga Bible (known as the KEMCI BIBLE) is a complete translation of the Christian scriptures into Zeme Naga, a Tibeto-Burman language spoken primarily in Nagaland and Manipur, India. It contains all 66 books of the Old and New Testaments. The translation was published by the Bible Society…"
+          }
+        ]
+      }
+    },
+    {
       "language": "Zoogocho Zapotec",
       "categories": {
         "Bibles": [
@@ -43260,6 +43562,31 @@
             "extension": ".graphe",
             "path": "Zoogocho Zapotec/Bibles/Dižaʼ güen c̱he ancho Jesucristo.graphe",
             "summary": "Dižaʼ güen c̱he ancho Jesucristo is the New Testament in Zoogocho Zapotec, a Zapotec language of the Sierra Norte of Oaxaca, Mexico. The module holds all 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Zotung Chin",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Zotung Bible 2016 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zotung Chin/Bibles/CZTB'16 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Zotung Bible is a complete translation of the Old and New Testaments into Zotung Chin, a Tibeto-Burman language spoken primarily in the Chin State of Myanmar. This edition was produced under the auspices of the Bible Society of Myanmar and published in 2016."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Zotung Bible 2016 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Zotung Chin/Commentaries/CZTB'16 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Zotung Bible Marginal Notes contain the footnotes, alternative readings, and cross-references printed in the margins of the Zotung Chin Bible published by the Bible Society of Myanmar in 2016. The module covers all 39 books of the Old Testament and all 27 books of the New Testament, providing…"
           }
         ]
       }
@@ -43276,6 +43603,65 @@
             "author": "Bible Society of India",
             "publisher": "Bible Society of India",
             "summary": "The LAISIENGTHOU Zou Bible is a complete translation of the Christian scriptures rendered into the Zou language, a Tibeto-Burman tongue spoken primarily in the Chin Hills region of Myanmar and the Manipur state of northeastern India. Published in 1992 under the copyright of the Bible Society of…"
+          },
+          {
+            "title": "Zo Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zou/Bibles/ZO'18 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Zo Bible is a translation of the complete Christian scriptures — all 66 books of the Old and New Testaments — into Zo (Zou), a Tibeto-Burman language spoken primarily in Manipur, India and in Myanmar. It was produced under the auspices of the Bible Society of Myanmar."
+          },
+          {
+            "title": "Zokam International Version - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zou/Bibles/ZIV'94 [B] - StudioOneEditions.graphe",
+            "publisher": "Myanmar Center for World Mission",
+            "summary": "The Zokam International Version (ZIV) is a translation of the whole Bible into Zomi (Zou), a Tibeto-Burman language spoken primarily in Myanmar and northeastern India. It was produced under the auspices of the Myanmar Center for World Mission and published in 1994. The translation covers all 66…"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Zo Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Zou/Commentaries/ZO'18 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Zo Bible Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the Zo (Zou) language Bible published by the Bible Society of Myanmar. The module provides marginal annotations for all 39 Old Testament books and all 27 New Testament books. The notes are…"
+          },
+          {
+            "title": "Zokam International Version Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Zou/Commentaries/ZIV'94 [C] - StudioOneEditions.graphe",
+            "publisher": "Myanmar Center for World Mission",
+            "summary": "The Zokam International Version Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the Zokam International Version (ZIV) of the Bible, a translation into Zo (Zokam), a Tibeto-Burman language of Myanmar. The notes cover all 39 Old Testament books and all 27…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Zulu",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Contemporary Zulu Bible 2024 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Zulu/Bibles/ZULB'24 - StudioOneEditions.graphe",
+            "publisher": "City Bible Foundation",
+            "summary": "The Contemporary Zulu Bible (isiZulu) is a translation of the whole Bible into modern Zulu, covering all 66 books of the Old and New Testaments. It was produced under the auspices of the City Bible Foundation and published in 2024."
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "AmaBalazwe eBhayibheli - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Zulu/Dictionaries/LDS-zu - StudioOneEditions.graphe",
+            "publisher": "Intellectual Reserve, Inc.",
+            "summary": "AmaBalazwe eBhayibheli (\"Bible Maps\") is the Zulu-language edition of the scripture maps resource produced by The Church of Jesus Christ of Latter-day Saints. It contains 371 entries identifying and describing geographical locations mentioned in the scriptures, with explanatory text to help readers…"
           }
         ]
       }
