@@ -2963,8 +2963,7 @@
   },
   "English/Dictionaries/en-fr - StudioOneEditions.graphe": {
     "summary": "This bilingual English-French dictionary module provides word-for-word translations between English and French, covering a broad general vocabulary useful for Bible study, translation comparison, and cross-linguistic reference. It enables users of Bible software to look up French equivalents of…",
-    "title": "English-French Dictionary - StudioOneEditions",
-    "publisher": "Studio One Editions"
+    "title": "English-French Dictionary - StudioOneEditions"
   },
   "English/Dictionaries/en-hu - StudioOneEditions.graphe": {
     "summary": "The Angol-Magyar Szótár (English-Hungarian Dictionary) is a bilingual general and biblical dictionary providing Hungarian equivalents for English words and expressions. Designed for use within Bible software environments, it assists Hungarian-speaking users in interpreting English-language source…",
@@ -10325,14 +10324,12 @@
   "English/Commentaries/Catena - StudioOneEditions.graphe": {
     "author": "John Lightfoot",
     "summary": "Original edition. Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') is John Lightfoot's monumental commentary on the New Testament, drawing extensively on Rabbinic and Talmudic literature to illuminate the Jewish background of the Gospels and Epistles. Lightfoot (1602–1675), a leading Hebraist and…",
-    "title": "Horae Hebraicae et Talmudicae - StudioOneEditions",
-    "publisher": "Robert Scott"
+    "title": "Horae Hebraicae et Talmudicae - StudioOneEditions"
   },
   "English/Commentaries/Catena - StudioOneModernEditions.graphe": {
     "author": "John Lightfoot",
     "summary": "Modernised edition. Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') is John Lightfoot's monumental commentary on the New Testament, drawing extensively on Rabbinic and Talmudic literature to illuminate the Jewish background of the Gospels and Epistles. Lightfoot (1602–1675), a leading Hebraist and…",
-    "title": "Horae Hebraicae et Talmudicae - StudioOneModernEditions",
-    "publisher": "Robert Scott"
+    "title": "Horae Hebraicae et Talmudicae - StudioOneModernEditions"
   },
   "English/Commentaries/Edwards - StudioOneEditions.graphe": {
     "author": "Jonathan Edwards",
@@ -10348,7 +10345,7 @@
     "author": "Paul W. Esposito",
     "summary": "The English Majority Text Version (EMTV) is a New Testament translation produced by Paul W. Esposito, rendered from the Byzantine Majority Text tradition rather than the Alexandrian critical text underlying most modern translations. This module contains the marginal notes, footnotes, and…",
     "title": "English Majority Text Version Marginal Notes - StudioOneEditions",
-    "publisher": "StudioOneEditions"
+    "publisher": "Stauros Ministries"
   },
   "English/Commentaries/FBV - StudioOneEditions.graphe": {
     "author": "Jonathan Gallagher",
@@ -10382,9 +10379,8 @@
   },
   "English/Commentaries/God's Living Word Marginal Notes - StudioOneEditions.graphe": {
     "author": "Mark Averbeck",
-    "summary": "God's Living Word is a meaning-based English Bible translation authored by Mark Averbeck and published by StudioOne Editions, designed to render Scripture in clear, contemporary language accessible to modern readers. This module contains the extensive marginal notes and footnotes accompanying the…",
-    "title": "God's Living Word Marginal Notes - StudioOneEditions",
-    "publisher": "StudioOne Editions"
+    "summary": "God's Living Word is a meaning-based English Bible translation authored by Mark Averbeck, designed to render Scripture in clear, contemporary language accessible to modern readers. This module contains the extensive marginal notes and footnotes accompanying the…",
+    "title": "God's Living Word Marginal Notes - StudioOneEditions"
   },
   "English/Commentaries/Godet - StudioOneEditions.graphe": {
     "author": "Frédéric Louis Godet",
@@ -10451,13 +10447,13 @@
     "author": "Lancelot C. L. Brenton",
     "publisher": "Samuel Bagster and Sons",
     "summary": "The marginal notes and footnotes accompanying Sir Lancelot C. L. Brenton's 1844/1851 English translation of the Septuagint (LXX), republished in 1885, as lightly updated into American English spelling and idiom in this 2012 edition. These notes include Brenton's alternative readings, textual…",
-    "title": "Brenton Septuagint Translation Marginal Notes - StudioOneEditions"
+    "title": "Septuagint in American English (2012) Marginal Notes - StudioOneEditions"
   },
   "English/Commentaries/LXX'12UK - StudioOneEditions.graphe": {
     "author": "Lancelot C. L. Brenton",
     "publisher": "Samuel Bagster and Sons",
     "summary": "The marginal notes, footnotes, and alternative readings accompanying Sir Lancelot Charles Lee Brenton's landmark 1851 English translation of the Septuagint (LXX), republished in 1885. These annotations supply Greek textual variants, Hebraisms, Alexandrian manuscript readings, cross-references to…",
-    "title": "Brenton Septuagint Translation Marginal Notes - StudioOneEditions"
+    "title": "Septuagint in British English (2012) Marginal Notes - StudioOneEditions"
   },
   "English/Commentaries/LXXe - StudioOneEditions.graphe": {
     "author": "Lancelot Charles Lee Brenton",

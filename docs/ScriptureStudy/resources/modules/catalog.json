@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:42:45.707230",
+  "generated": "2027-01-01T12:49:07.479839",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -9221,15 +9221,6 @@
         ],
         "Commentaries": [
           {
-            "title": "1599 Geneva Bible",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/1599 Geneva Bible.graphe",
-            "author": "Dr. Marshall Foster",
-            "publisher": "Tolle Lege Press",
-            "summary": "A facsimile reprint of the 1599 edition of the Geneva Bible, one of the most historically significant English translations of Scripture, originally produced by Protestant reformers exiled in Geneva under the editorial leadership of scholars such as William Whittingham, Miles Coverdale, and John…"
-          },
-          {
             "title": "1599 Geneva Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9365,27 +9356,9 @@
             "title": "An Interpretation of the English Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/An Interpretation of the English Bible - StudioOneEditions.graphe",
-            "author": "Benajah Harvey Carroll",
-            "publisher": "Broadman Press",
-            "summary": "An Interpretation of the English Bible is a monumental 17-volume expository commentary by B. H. Carroll (1843–1914), founder of Southwestern Baptist Theological Seminary, compiled from his decades of Bible teaching and lectures. Carroll approaches Scripture with a reverent Baptist theological…"
-          },
-          {
-            "title": "An Interpretation of the English Bible - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
             "path": "English/Commentaries/IEB - StudioOneEditions.graphe",
             "author": "Benajah Harvey Carroll",
             "summary": "An Interpretation of the English Bible is a 17-volume expository commentary by Benajah Harvey Carroll, covering the books of the Old and New Testaments. Carroll, founder of Southwestern Baptist Theological Seminary, delivered these expositions as lectures and they were compiled and published…"
-          },
-          {
-            "title": "An Interpretation of the English Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/An Interpretation of the English Bible - StudioOneModernisedEditions.graphe",
-            "author": "B. H. Carroll",
-            "publisher": "Fleming H. Revell Company",
-            "summary": "An Interpretation of the English Bible is a monumental expository commentary by Benajah Harvey Carroll (1843–1914), founder of Southwestern Baptist Theological Seminary, based on his decades of classroom lectures covering the entire Christian Scripture. The work proceeds book by book through both Testaments, offering detailed historical introductions, structural outlines, and verse-by-verse exposition aimed at preachers and serious Bible students. Carroll's approach is decidedly Baptist and evangelical, emphasising grammatical-historical interpretation and the practical application of biblical teaching. Originally delivered as lectures at Baylor University and later at Southwestern Seminary, the series was transcribed and edited for publication after Carroll's death. It remains a valued resource for those seeking a thorough, orthodox Protestant exposition of the whole of Scripture from a Southern Baptist perspective."
           },
           {
             "title": "Annotations upon the Holy Bible - StudioOneEditions",
@@ -9420,13 +9393,6 @@
             "path": "English/Commentaries/AV - StudioOneEditions.graphe",
             "publisher": "Oxford University Press",
             "summary": "The Authorized Version Marginal Notes comprise the cross-references, alternative readings, and marginal annotations found in the 1611 King James Bible and refined in subsequent standard editions. These notes provide parallel Scripture references that illuminate the biblical text by drawing…"
-          },
-          {
-            "title": "BLB'16.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/BLB'16.commentaries - StudioOneModernisedEditions.graphe",
-            "summary": "Footnotes of the Berean Literal Bible (2016), a word-for-word English translation of the New Testament, in a modernised Studio One edition. The module holds 679 notes on 26 New Testament books."
           },
           {
             "title": "Barnes' Notes on the Bible - StudioOneEditions",
@@ -9524,7 +9490,7 @@
             "summary": "Original edition. The marginal notes accompanying Sir Lancelot Charles Lee Brenton's 1851 English translation of the Greek Septuagint constitute a rich scholarly apparatus of footnotes, alternative renderings, Hebraisms, Greek word glosses, cross-references, and text-critical observations. Brenton drew on the Codex…"
           },
           {
-            "title": "Brenton Septuagint Translation Marginal Notes - StudioOneEditions",
+            "title": "Septuagint in American English (2012) Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/LXX'12 - StudioOneEditions.graphe",
@@ -9533,7 +9499,7 @@
             "summary": "The marginal notes and footnotes accompanying Sir Lancelot C. L. Brenton's 1844/1851 English translation of the Septuagint (LXX), republished in 1885, as lightly updated into American English spelling and idiom in this 2012 edition. These notes include Brenton's alternative readings, textual…"
           },
           {
-            "title": "Brenton Septuagint Translation Marginal Notes - StudioOneEditions",
+            "title": "Septuagint in British English (2012) Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/LXX'12UK - StudioOneEditions.graphe",
@@ -9672,14 +9638,6 @@
             "summary": "The College Press Bible Study Textbook Series is a multi-volume commentary set covering all 66 books of the Bible, produced by approximately 25 authors and published by College Press of Joplin, Missouri between 1961 and 1992, running to 59 volumes. The series was written from a Restoration Movement…"
           },
           {
-            "title": "College Press Bible Study Textbook Series - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/College Press Bible Study Textbook Series - StudioOneEditions.graphe",
-            "publisher": "College Press Publishing Company",
-            "summary": "The College Press Bible Study Textbook Series is a multi-volume commentary set spanning 59 volumes produced between 1961 and 1992 by approximately 25 contributing authors. Designed for Bible college and adult study contexts, the series provides book-by-book exposition of both Old and New Testaments…"
-          },
-          {
             "title": "Combined Bible Commentary - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9789,28 +9747,10 @@
             "title": "Concise Bible Commentary - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/Concise Bible Commentary - StudioOneEditions.graphe",
-            "author": "James Martin Gray",
-            "publisher": "Hendrickson Publishers",
-            "summary": "James Martin Gray's Concise Bible Commentary is a survey-style commentary covering every book of the Bible in a question-and-answer format, designed to guide readers through the key teachings and structure of Scripture in a clear, accessible manner. Originally written by Gray, a prominent Bible…"
-          },
-          {
-            "title": "Concise Bible Commentary - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
             "path": "English/Commentaries/Gray - StudioOneEditions.graphe",
             "author": "James M. Gray",
             "publisher": "Fleming H. Revell",
             "summary": "Concise Bible Commentary is a one-volume survey of all 66 books of the Old and New Testaments by James M. Gray, D.D., longtime president of Moody Bible Institute. The work provides accessible overviews of each biblical book, covering key themes, outlines, and explanatory notes in a format designed…"
-          },
-          {
-            "title": "Concordant Commentary on the New Testame - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Concordant Commentary on the New Testame - StudioOneModernisedEditions.graphe",
-            "author": "Adolph Ernst Knoch",
-            "publisher": "Concordant Publishing Concern",
-            "summary": "The Concordant Commentary on the New Testament is a verse-by-verse exposition of the New Testament written by A.E. Knoch, founder of the Concordant Publishing Concern. It accompanies the Concordant Literal New Testament and reflects Knoch's distinctive universalist theology and his meticulous…"
           },
           {
             "title": "Concordant Commentary on the New Testament - StudioOneEditions",
@@ -9865,15 +9805,6 @@
             "summary": "The Daily Study Bible: New Testament is a 17-volume commentary on all 27 books of the New Testament by William Barclay. Each volume combines close exegesis with accessible exposition, drawing on Greek scholarship, historical background, and practical application for general readers. The series was…"
           },
           {
-            "title": "Dake's Annotated Reference Bible Study Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Dake's Annotated Reference Bible Study Notes - StudioOneEditions.graphe",
-            "author": "Finis Jennings Dake",
-            "publisher": "Dake Publishing",
-            "summary": "Dake's Study Notes are the expansive commentary and annotation system developed by Finis Jennings Dake and published as part of the Dake Annotated Reference Bible, first released in 1963. The notes are renowned for their exhaustive, point-by-point treatment of Scripture, featuring thousands of…"
-          },
-          {
             "title": "Dake's Study Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9881,15 +9812,6 @@
             "author": "Finis Jennings Dake",
             "publisher": "Dake Publishing",
             "summary": "Dake's Study Notes by Finis Jennings Dake is a comprehensive verse-by-verse commentary covering all 39 books of the Old Testament and all 27 books of the New Testament. The notes were originally published as part of the Dake Annotated Reference Bible and reflect Dake's Pentecostal theological…"
-          },
-          {
-            "title": "David Guzik Commentary on the Bible - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/David Guzik Commentary on the Bible - StudioOneEditions.graphe",
-            "author": "David Guzik",
-            "publisher": "Enduring Word Media",
-            "summary": "David Guzik's Commentary on the Bible is a verse-by-verse expository commentary covering the entire Bible, written in a clear and accessible style aimed at both lay readers and serious students of Scripture. Guzik draws on a wide range of classical and contemporary commentators, synthesising their…"
           },
           {
             "title": "David Guzik's Commentaries on the Bible - StudioOneEditions",
@@ -9959,22 +9881,6 @@
             "summary": "EasyEnglish Bible Commentaries is a series of verse-by-verse commentaries on the books of the Bible, written in simplified English at a basic reading level to aid comprehension by non-native English speakers and new readers. The series covers all 27 books of the New Testament and 38 of the 39 books…"
           },
           {
-            "title": "EasyEnglish Bible Commentaries - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/EasyEnglish Bible Commentaries - StudioOneEditions.graphe",
-            "publisher": "Wycliffe Associates (UK)",
-            "summary": "The EasyEnglish Bible Commentaries are a series of plain-language Scripture commentaries produced by Wycliffe Associates (UK), written to make biblical content accessible to readers with limited English proficiency, including second-language learners and those with low literacy levels. Each…"
-          },
-          {
-            "title": "EasyEnglish Bible Commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/EasyEnglish Bible Commentaries - StudioOneModernisedEditions.graphe",
-            "publisher": "Wycliffe Associates (UK)",
-            "summary": "The EasyEnglish Bible Commentaries are a series of plain-language expository commentaries on the books of the Bible, produced under the EasyEnglish project originally developed by Wycliffe Associates (UK). Written at a controlled vocabulary level accessible to readers with limited English proficiency, the commentaries explain the meaning of each passage in straightforward prose, making Scripture accessible to second-language readers, new believers, and those with limited literacy. Each commentary provides background information, verse-by-verse explanation, and practical application notes. The series covers both the Old and New Testaments and is widely used in Bible translation support, literacy programmes, and lay discipleship contexts worldwide. This module represents a modernised and reformatted edition of those commentaries prepared for use in Bible study software."
-          },
-          {
             "title": "Ellicott's Commentary for English Readers - StudioOneModernEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10007,7 +9913,7 @@
             "extension": ".graphe",
             "path": "English/Commentaries/English Majority Text Version Marginal Notes - StudioOneEditions.graphe",
             "author": "Paul W. Esposito",
-            "publisher": "StudioOneEditions",
+            "publisher": "Stauros Ministries",
             "summary": "The English Majority Text Version (EMTV) is a New Testament translation produced by Paul W. Esposito, rendered from the Byzantine Majority Text tradition rather than the Alexandrian critical text underlying most modern translations. This module contains the marginal notes, footnotes, and…"
           },
           {
@@ -10158,8 +10064,7 @@
             "extension": ".graphe",
             "path": "English/Commentaries/God's Living Word Marginal Notes - StudioOneEditions.graphe",
             "author": "Mark Averbeck",
-            "publisher": "StudioOne Editions",
-            "summary": "God's Living Word is a meaning-based English Bible translation authored by Mark Averbeck and published by StudioOne Editions, designed to render Scripture in clear, contemporary language accessible to modern readers. This module contains the extensive marginal notes and footnotes accompanying the…"
+            "summary": "God's Living Word is a meaning-based English Bible translation authored by Mark Averbeck, designed to render Scripture in clear, contemporary language accessible to modern readers. This module contains the extensive marginal notes and footnotes accompanying the…"
           },
           {
             "title": "Good News Translation Marginal Notes - StudioOneEditions",
@@ -10218,7 +10123,6 @@
             "extension": ".graphe",
             "path": "English/Commentaries/Catena - StudioOneEditions.graphe",
             "author": "John Lightfoot",
-            "publisher": "Robert Scott",
             "summary": "Original edition. Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') is John Lightfoot's monumental commentary on the New Testament, drawing extensively on Rabbinic and Talmudic literature to illuminate the Jewish background of the Gospels and Epistles. Lightfoot (1602–1675), a leading Hebraist and…"
           },
           {
@@ -10227,7 +10131,6 @@
             "extension": ".graphe",
             "path": "English/Commentaries/Catena - StudioOneModernEditions.graphe",
             "author": "John Lightfoot",
-            "publisher": "Robert Scott",
             "summary": "Modernised edition. Horae Hebraicae et Talmudicae ('Hebrew and Talmudic Hours') is John Lightfoot's monumental commentary on the New Testament, drawing extensively on Rabbinic and Talmudic literature to illuminate the Jewish background of the Gospels and Epistles. Lightfoot (1602–1675), a leading Hebraist and…"
           },
           {
@@ -10247,22 +10150,6 @@
             "author": "Charles Simeon",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Horae Homileticae is a monumental expository and homiletical commentary on the entire Bible by Charles Simeon (1759–1836), the influential Anglican evangelical minister of Holy Trinity Church, Cambridge. Originally published in 21 volumes, the work provides sermon outlines and…"
-          },
-          {
-            "title": "International Bible School Commentary - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/International Bible School Commentary - StudioOneEditions.graphe",
-            "publisher": "International Bible School",
-            "summary": "This module contains commentary notes produced by Dennis Daugaard through International Bible School, dated 2004. The sample text demonstrates expository teaching on the book of Ephesians, with structured outlines covering themes such as redemption, election, and sealing by the Holy Spirit. The…"
-          },
-          {
-            "title": "John Brown Commentaries on Selected Books - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Brown-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "John Brown",
-            "summary": "Teaching outlines by John Brown on selected books of the Bible: Nehemiah, Esther, Job, Hosea, Jonah, Ephesians and Revelation, in a modernised Studio One edition. The module holds 105 entries."
           },
           {
             "title": "John Trapp Complete Commentary - StudioOneEditions",
@@ -10300,15 +10187,6 @@
             "summary": "Modernised edition. KJV Original Language Details is a Bible software commentary module presenting the original apparatus of the 1611 King James Version, including the chapter arguments (brief summaries prefacing each chapter), marginal cross-references, and original language annotations as printed…"
           },
           {
-            "title": "Keil and Delitzsch Commentary on the Old - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Keil and Delitzsch Commentary on the Old - StudioOneModernisedEditions.graphe",
-            "author": "Carl Friedrich Keil and Franz Delitzsch",
-            "publisher": "T. & T. Clark",
-            "summary": "The Keil and Delitzsch Commentary on the Old Testament is a monumental 19th-century German Lutheran scholarly commentary covering every book of the Old Testament, originally published in German and translated into English by T. & T. Clark of Edinburgh. Carl Friedrich Keil and Franz Delitzsch…"
-          },
-          {
             "title": "Keil and Delitzsch Commentary on the Old Testament - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10316,15 +10194,6 @@
             "author": "Carl Friedrich Keil, Franz Delitzsch",
             "publisher": "T. & T. Clark",
             "summary": "The Keil and Delitzsch Commentary on the Old Testament is a comprehensive, multi-volume exegetical commentary covering all 39 books of the Old Testament. Originally written in German and translated into English, it engages extensively with the Hebrew text and draws on 19th-century philological and…"
-          },
-          {
-            "title": "Keil and Delitzsch Commentary on the Old Testament - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Keil and Delitzsch Commentary on the Old Testament - StudioOneEditions.graphe",
-            "author": "Carl Friedrich Keil and Franz Delitzsch",
-            "publisher": "Hendrickson Publishers",
-            "summary": "The Keil and Delitzsch Commentary on the Old Testament is a monumental 10-volume exegetical work originally composed in German in the nineteenth century and translated into English, covering every book of the Hebrew Old Testament with rigorous philological and theological analysis. Keil and…"
           },
           {
             "title": "King James Version (1611 Original Edition) - StudioOneEditions",
@@ -10438,14 +10307,6 @@
             "summary": "Manly Luscombe Commentary is a collection of sermon outlines and notes on twelve books of the New Testament, composed by Manly Luscombe. The material is structured homiletically, with each entry providing a title, scripture text, proposition, key word, and introduction, reflecting a Churches of…"
           },
           {
-            "title": "Manly Luscombe Commentary - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Manly-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Manly Luscombe",
-            "summary": "Sermon and class outlines by Manly Luscombe, a preacher in the Churches of Christ, on Mark, Acts, a number of the New Testament letters and Revelation, in a modernised Studio One edition. The module holds about 1,900 entries on 12 books."
-          },
-          {
             "title": "Marginal Notes in the King James Version, 1611 - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10469,23 +10330,6 @@
             "author": "Mark Dunagan",
             "publisher": "Mark Dunagan",
             "summary": "Mark Dunagan Commentaries is a series of verse-by-verse Bible commentaries written by Mark Dunagan, a minister in the Churches of Christ tradition. The module contains notes on selected Old Testament and New Testament books, including Job and portions of the New Testament. The commentaries are…"
-          },
-          {
-            "title": "Mark Dunagan Commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/MDC-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Mark Dunagan",
-            "summary": "Commentaries by Mark Dunagan, a preacher in the Churches of Christ, on Job, Ecclesiastes, Acts and many of the New Testament letters, in a modernised Studio One edition. The module holds about 3,600 entries on 14 books."
-          },
-          {
-            "title": "Matthew Henry's Commentary on the Whole - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Matthew Henry's Commentary on the Whole - StudioOneModernisedEditions.graphe",
-            "author": "Matthew Henry",
-            "publisher": "Fleming H. Revell Company",
-            "summary": "Matthew Henry's Commentary on the Whole Bible is a comprehensive verse-by-verse expository commentary completed in 1710, covering the entire Old and New Testaments with devotional depth and practical application. Henry, a Nonconformist minister, is celebrated for his rich, accessible prose that…"
           },
           {
             "title": "Matthew Henry's Commentary on the Whole Bible - StudioOneEditions",
@@ -10595,15 +10439,6 @@
             "path": "English/Commentaries/NLT'15 - StudioOneEditions.graphe",
             "publisher": "Tyndale House Publishers",
             "summary": "The marginal notes of the New Living Translation (NLT), covering all 39 Old Testament books and all 27 New Testament books. These notes include alternative readings, textual variants, manuscript differences, and explanatory glosses embedded as footnotes in the NLT Bible text. The 2015 revision of…"
-          },
-          {
-            "title": "NOG.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/NOG.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "God's Word to the Nations",
-            "publisher": "Baker Publishing Group",
-            "summary": "The Names of God Bible (NOG) is an English Bible translation that renders the divine names and titles of God literally throughout the text, using forms such as Yahweh and Elohim to reflect the original Hebrew more precisely. This commentary module contains the translator's footnotes and study notes embedded in the Names of God Bible, explaining Hebrew wordplays, textual uncertainties, measurement conversions, and key theological terms. The notes are designed to help readers understand the linguistic and cultural background of Scripture passages. They are especially valuable for understanding the translation choices distinctive to the NOG rendering. The module covers both the Old and New Testaments, providing concise exegetical and linguistic annotations throughout."
           },
           {
             "title": "NRSV Anglicised Catholic Edition Marginal Notes - StudioOneEditions",
@@ -10796,14 +10631,6 @@
             "summary": "Modernised edition. Notes on the Pentateuch is a classic devotional and expository commentary by Charles Henry Mackintosh (C.H.M.), covering Genesis through Deuteronomy in six volumes, first published between 1858 and 1880. Written from a Plymouth Brethren perspective, the work is characterised by…"
           },
           {
-            "title": "OEB-us.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/OEB-us.commentaries - StudioOneModernisedEditions.graphe",
-            "publisher": "Open English Bible Project",
-            "summary": "The Open English Bible (OEB) is a modern, freely licensed English Bible translation built primarily upon the Twentieth Century New Testament and other public-domain source texts, revised and updated for contemporary readers. The US-spelling variant uses American English orthographic conventions throughout. This commentary module packages the translator's marginal and study notes that accompany the OEB text, covering textual variants, word meanings, and manuscript differences. These notes provide readers with concise scholarly explanations of significant translation decisions and notable manuscript variations. The module is particularly useful for students seeking transparent insight into the OEB's textual choices and the manuscript tradition behind the translation."
-          },
-          {
             "title": "Open English Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10824,14 +10651,6 @@
             "path": "English/Commentaries/OBB - StudioOneEditions.graphe",
             "author": "Arend Remmers",
             "summary": "Overview of Bible Books by Arend Remmers is a commentary covering all 39 books of the Old Testament and 16 books of the New Testament. Each entry addresses authorship, date of writing, and introductory matters for the biblical book in question. The work is written in English and treats the…"
-          },
-          {
-            "title": "Overview of the Books of the Bible (Arend Remmers) - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/OBB-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Arend Remmers",
-            "summary": "A short introduction to each book of the Bible by Arend Remmers, covering its author, time of writing, subject and contents, in a modernised Studio One edition. The module holds 55 introductions."
           },
           {
             "title": "PNT-c.commentaries - StudioOneModernisedEditions",
@@ -10867,21 +10686,6 @@
             "author": "Arthur S. Peake",
             "publisher": "T. C. & E. C. Jack",
             "summary": "Modernised edition. Peake's Commentary on the Bible, first published in 1919 and edited by Arthur Samuel Peake, is a one-volume scholarly commentary covering the entire Christian Bible. It was groundbreaking in bringing the results of modern critical biblical scholarship to a broad readership, integrating historical…"
-          },
-          {
-            "title": "Peake's commentary on the Bible",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Peake's commentary on the Bible.graphe",
-            "summary": "Peake's Commentary on the Bible, the one-volume commentary in the new edition of 1962 edited by Matthew Black and H. H. Rowley. The module holds about 3,100 entries covering all 66 books."
-          },
-          {
-            "title": "Peake's commentary on the Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Peake's commentary on the Bible - StudioOneModernisedEditions.graphe",
-            "author": "Arthur Samuel Peake",
-            "summary": "Peake's Commentary on the Bible is a landmark one-volume Bible commentary first published in 1919, edited by Arthur Samuel Peake with the assistance of A. J. Grieve. It was produced by a team of leading British biblical scholars and was designed to make the best of modern critical scholarship accessible to a wide readership including clergy, students, and educated laypeople. The commentary covers every book of the Old and New Testaments, treating questions of authorship, historical background, literary structure, and verse-by-verse exposition from a broadly liberal Protestant standpoint. A substantially revised edition appeared in 1962, edited by Matthew Black and H. H. Rowley, which updated the scholarship considerably and remained a standard reference work for decades. It is widely regarded as one of the most influential one-volume commentaries of the twentieth century, notable for its balance of accessibility and scholarly rigour."
           },
           {
             "title": "Plain English Version Marginal Notes - StudioOneEditions",
@@ -11009,15 +10813,6 @@
             "summary": "Modernised edition. Spurgeon's Verse Expositions of the Bible is a three-volume collection of verse-by-verse expository comments drawn from the sermons and writings of Charles Haddon Spurgeon, the celebrated Victorian Baptist preacher. The work provides devotional and homiletical insights on…"
           },
           {
-            "title": "Study Notes on the Holy Scriptures - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Study Notes on the Holy Scriptures - StudioOneEditions.graphe",
-            "author": "Gary H. Everett",
-            "publisher": "Gary H. Everett",
-            "summary": "Study Notes on the Holy Scriptures is a comprehensive verse-by-verse commentary spanning 64 volumes, authored by Gary H. Everett. The work covers the entirety of the biblical canon with detailed expository notes aimed at helping students understand the meaning and context of each passage. Everett's…"
-          },
-          {
             "title": "Summarized Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11062,24 +10857,6 @@
             "summary": "Modernised edition. Sutcliffe's Commentary on the Old and New Testaments is a comprehensive biblical commentary written by Joseph Sutcliffe, a Methodist minister and biblical scholar. First published in the early nineteenth century and reissued in subsequent editions, the work provides…"
           },
           {
-            "title": "TCENT'22.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/TCENT'22.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Alan Bunning",
-            "publisher": "Center for New Testament Restoration",
-            "summary": "The Textual Commentary on the Entire New Testament (TCENT) is a verse-by-verse textual-critical commentary covering every significant manuscript variant across the Greek New Testament. For each variant unit it records the manuscript support percentages and the readings adopted or rejected by major critical editions including NA, SBL, WH, ECM, TR, and the Byzantine text. The work is designed to give students and translators a transparent, data-driven account of where the Greek text is disputed and why. It is particularly valued for its systematic presentation of quantitative manuscript evidence alongside concise evaluative notes. The 2022 edition reflects updated collation data from the Center for New Testament Restoration."
-          },
-          {
-            "title": "TS'2009.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/TS'2009.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Institute for Scripture Research",
-            "publisher": "Institute for Scripture Research",
-            "summary": "The Scriptures (2009 edition) is a Sacred Name Bible translation produced by the Institute for Scripture Research (ISR) in South Africa, notable for restoring the Hebrew names of the Father and the Son (יהוה and יהושע) throughout the text. Its accompanying explanatory notes and footnotes provide translational alternatives, Hebrew word studies, and cross-references with a Hebraic and messianic interpretive perspective. The commentary apparatus addresses textual variants, manuscript traditions, and patristic citations to illuminate the biblical text. It is widely used in Messianic Jewish and Hebrew Roots communities seeking a translation that preserves the Semitic character of Scripture. This module represents the footnote and commentary content of that 2009 edition as reformatted for Bible software."
-          },
-          {
             "title": "The Bible Study New Testament - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11096,14 +10873,6 @@
             "author": "John Wesley",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. John Wesley's Explanatory Notes upon the New Testament, first published in 1755 (with a commonly cited edition of 1765), is a verse-by-verse commentary on the entire New Testament drawn largely from Wesley's study of Bengel's Gnomon and other Reformed sources, synthesised with…"
-          },
-          {
-            "title": "The Book of Ruth - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Book of Ruth - StudioOneModernisedEditions.graphe",
-            "author": "Hamilton Smith",
-            "summary": "Hamilton Smith's commentary on the Book of Ruth is a devotional and expository study that traces the spiritual themes of the book through three movements: Ruth as the Stranger (chapter 1), Ruth as the Gleaner (chapter 2), and Ruth as the Bride (chapters 3–4). Smith, a Brethren writer active in the…"
           },
           {
             "title": "The Children's Great Texts of the Bible - StudioOneEditions",
@@ -11142,15 +10911,6 @@
             "summary": "Modernised edition. The Companion Bible is a comprehensive annotated study Bible compiled by Ethelbert William Bullinger and first published in parts from 1909 to 1922, with the complete one-volume edition appearing posthumously in 1922. It presents the King James Version text alongside an…"
           },
           {
-            "title": "The Daily Study Bible- New Testament - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Daily Study Bible- New Testament - StudioOneEditions.graphe",
-            "author": "William Barclay",
-            "publisher": "Westminster Press",
-            "summary": "The Daily Study Bible series by William Barclay is a widely used devotional and scholarly commentary covering the entire New Testament across 17 volumes. Written in accessible yet theologically informed prose, each volume provides fresh translations of the Greek text accompanied by detailed…"
-          },
-          {
             "title": "The Epistle to the Ephesians - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11169,15 +10929,6 @@
             "summary": "The Expositor's Bible is a verse-by-verse expository commentary on the whole of Scripture, completed in 43 volumes and edited by Sir William Robertson Nicoll. Each volume was written by a different leading scholar of the late nineteenth and early twentieth centuries, offering thorough exposition…"
           },
           {
-            "title": "The Expositor's Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Expositor's Bible - StudioOneModernisedEditions.graphe",
-            "author": "W. Robertson Nicoll (ed.)",
-            "publisher": "Hodder & Stoughton",
-            "summary": "The Expositor's Bible is a major Victorian-era multivolume commentary series edited by W. Robertson Nicoll, featuring contributions from leading British scholars of the late 19th and early 20th centuries. Each volume covers a book or section of Scripture with a blend of theological depth, literary…"
-          },
-          {
             "title": "The Expositor's Greek Testament - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11185,24 +10936,6 @@
             "author": "W. Robertson Nicoll",
             "publisher": "Hodder & Stoughton",
             "summary": "The Expositor's Greek Testament is a five-volume scholarly commentary on the New Testament, edited by W. Robertson Nicoll and first published in the late nineteenth and early twentieth centuries. It presents the Greek text alongside detailed exegetical and expository notes written by leading…"
-          },
-          {
-            "title": "The Expositor's Greek Testament - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Expositor's Greek Testament - StudioOneEditions.graphe",
-            "author": "William Robertson Nicoll",
-            "publisher": "Hodder & Stoughton",
-            "summary": "The Expositor's Greek Testament is a landmark five-volume scholarly commentary edited by W. Robertson Nicoll, first published between 1897 and 1910, bringing together leading British and American New Testament scholars of the era. Each book of the New Testament receives a critical introduction, a…"
-          },
-          {
-            "title": "The Expositor's Greek Testament - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/The Expositor's Greek Testament - StudioOneModernisedEditions.graphe",
-            "author": "W. Robertson Nicoll",
-            "publisher": "Hodder & Stoughton",
-            "summary": "The Expositor's Greek Testament is a landmark five-volume critical and exegetical commentary on the Greek New Testament, edited by W. Robertson Nicoll and first published between 1897 and 1910. It brings together contributions from some of the foremost British and American biblical scholars of the late nineteenth and early twentieth centuries, each treating a different book or group of books with rigorous attention to the Greek text. The work combines textual criticism, philological analysis, and theological exposition, making it valuable both for those reading the New Testament in Greek and for preachers seeking substantive engagement with the text. Its breadth of scholarship and accessibility have kept it in continuous use as a reference work in seminaries and among serious Bible students. The commentary covers all twenty-seven books of the New Testament across its five volumes."
           },
           {
             "title": "The Fourfold Gospel and Commentary on Acts of the Apostles - StudioOneEditions",
@@ -11372,14 +11105,6 @@
             "summary": "The Remedy Marginal Notes contains the footnotes, marginal notes, and alternative readings accompanying The Remedy, an expanded New Testament paraphrase by Timothy R. Jennings, MD. The notes provide Hebrew and Greek word studies, translational commentary, and contextual explanations keyed to the…"
           },
           {
-            "title": "The Remedy: Translator's Notes - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Rem.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Timothy R. Jennings",
-            "summary": "The translator's notes to The Remedy, the expanded paraphrase of the New Testament by Timothy R. Jennings, in a modernised Studio One edition. The module holds 14 notes on the Psalms, the Gospels and Revelation, not the Bible text itself."
-          },
-          {
             "title": "The Revelation Record - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11504,22 +11229,6 @@
             "summary": "The Tree of Life Version (TLV) Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the Tree of Life Version of the Bible, a Messianic Jewish translation rendered into English. The notes cover all 39 books of the Old Testament and 26 of the 27 New Testament…"
           },
           {
-            "title": "UDB.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/UDB.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "unfoldingWord",
-            "publisher": "unfoldingWord",
-            "summary": "The Unlocked Dynamic Bible (UDB) is an open-licensed meaning-based Bible translation produced by unfoldingWord, designed to make the meaning of Scripture accessible across languages and cultures. This commentary module contains the UDB's embedded textual-critical footnotes, which explain significant manuscript variants — noting where ancient copies omit verses or phrases found in traditional translations. These notes draw on standard text-critical scholarship to alert readers when the oldest and most reliable manuscripts differ from the Textus Receptus or later traditions. The notes are concise and non-technical, intended to serve translators and Bible students working in any language context. The entire UDB project, including these notes, is released under a Creative Commons licence to enable free translation and adaptation worldwide."
-          },
-          {
-            "title": "ULB.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/ULB.commentaries - StudioOneModernisedEditions.graphe",
-            "summary": "Notes of the Unlocked Literal Bible (2017), an open-licensed English translation made for Bible translators, in a modernised Studio One edition. The module holds 325 notes on 51 books."
-          },
-          {
             "title": "Unlocked Dynamic Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11554,39 +11263,6 @@
             "summary": "Modernised edition. Vincent's Word Studies in the New Testament is a four-volume exegetical reference work by Marvin R. Vincent, first published in 1887, offering detailed philological and grammatical analysis of key Greek terms throughout the New Testament. Vincent examines the etymology…"
           },
           {
-            "title": "WCA-c.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/WCA-c.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Norman L. Geisler and Thomas Howe",
-            "publisher": "Victor Books",
-            "summary": "When Critics Ask is a popular handbook on Bible difficulties authored by Norman L. Geisler and Thomas Howe, first published in 1992. Organised passage by passage through the entire Bible, it presents alleged contradictions, scientific objections, and interpretive puzzles under a consistent 'PROBLEM / SOLUTION' format. The work draws on evangelical apologetics, textual criticism, and harmonisation principles to address challenges raised by sceptics and scholars alike. It remains a widely used reference for pastors, students, and laypeople seeking reasoned answers to difficult biblical passages. Its accessible style makes it suitable for both academic and devotional contexts."
-          },
-          {
-            "title": "WMBB.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/WMBB.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Michael Paul Johnson",
-            "publisher": "eBible.org",
-            "summary": "The World Messianic Bible (British Edition), formerly known as the World English Bible British Edition, is a modern English translation of the Holy Bible based on the American Standard Version of 1901, revised using the Biblia Hebraica Stuttgartensia Old Testament and the Greek Majority Text New Testament. Its accompanying footnotes form a commentary layer that explains Hebrew and Greek word meanings, identifies textual variants between manuscript traditions (TR, NU, MT), clarifies weights, measures, and monetary values in their ancient context, and provides alternative renderings for difficult terms. This module presents those footnotes in a commentary format, making them accessible as a standalone reference for verse-by-verse study. The work is in the public domain and freely distributable, produced under the stewardship of eBible.org."
-          },
-          {
-            "title": "WPNT2.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/WPNT2.commentaries - StudioOneModernisedEditions.graphe",
-            "author": "Wilbur N. Pickering",
-            "summary": "Notes to Wilbur N. Pickering's English translation of the New Testament, which follows the Family 35 form of the Byzantine Greek text, in a modernised Studio One edition. The module holds about 3,900 notes on all 27 New Testament books."
-          },
-          {
-            "title": "WYC'2014.commentaries - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/WYC'2014.commentaries - StudioOneModernisedEditions.graphe",
-            "summary": "This module contains the annotation and commentary layer accompanying the StudioOne 2014 Modernised Edition of the Wycliffe Bible, the pioneering 14th-century English translation associated with John Wycliffe and his followers. The notes compare the Early and Late Versions of the Wycliffe Bible, explain significant translation choices (such as 'ark' versus 'ship' for Noah's vessel), and illuminate Hebrew wordplay behind proper names. Editorial remarks also draw comparisons with the King James Version and other modern translations, helping readers understand how Wycliffite renderings relate to later English Bible traditions. The commentary serves as a scholarly companion for students of medieval English Scripture and the history of Bible translation."
-          },
-          {
             "title": "Wells of Living Water - StudioOneModernEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -11603,15 +11279,6 @@
             "author": "Robert Edward Neighbour",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Original edition. Wells of Living Water is a multi-volume expository commentary series written by Dr. Robert Edward Neighbour (1866–1945), a Baptist pastor and evangelist. The series provides thematic and verse-by-verse exposition of Scripture, organized around devotional and doctrinal themes drawn…"
-          },
-          {
-            "title": "Wesley's Notes on the Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/Wesley's Notes on the Bible - StudioOneModernisedEditions.graphe",
-            "author": "John Wesley",
-            "publisher": "Wesleyan Methodist Book Room",
-            "summary": "Wesley's Notes on the Bible is John Wesley's concise verse-by-verse commentary covering the entire Scripture, originally published as 'Explanatory Notes upon the Old Testament' (1765) and 'Explanatory Notes upon the New Testament' (1755). Written for the edification of ordinary believers rather…"
           },
           {
             "title": "Whedon's Commentary on the Old and New Testaments - StudioOneEditions",
@@ -11675,13 +11342,6 @@
             "author": "Michael Paul Johnson",
             "publisher": "eBible.org",
             "summary": "The World English Bible (WEB) Marginal Notes comprise the footnotes, alternative readings, and cross-references embedded within the World English Bible translation. These notes include transliterated Hebrew and Greek terms with concise explanations, alternative renderings of key vocabulary, and…"
-          },
-          {
-            "title": "World Messianic Bible British Edition",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/World Messianic Bible British Edition.graphe",
-            "summary": "The World Messianic Bible British Edition (WMB) is a freely available, public domain revision of the World English Bible adapted to use British spelling conventions. It is a Messianic-oriented translation of the complete scriptures, rendering the divine name and Messianic terminology in ways meaningful to both Jewish and Christian readers. The edition retains the textual base of the World English Bible while adjusting vocabulary and spelling for British English audiences. This module contains the translator's footnotes accompanying the text, providing alternative renderings, manuscript variant notes (NU and TR sigla), transliterations of Hebrew and Greek terms, and unit conversions, making it a valuable companion for detailed study of the translation's textual decisions."
           },
           {
             "title": "World Messianic Bible British Edition Marginal Notes - StudioOneEditions",
@@ -12148,14 +11808,6 @@
             "summary": "Modernised edition. Richard Watson's Biblical and Theological Dictionary stands as a landmark reference work in Wesleyan-Arminian scholarship, first published in 1831 and offering comprehensive explanations of scriptural terms, theological concepts, biblical geography, and ecclesiastical history.…"
           },
           {
-            "title": "Bridge.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Bridge.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "Don Fleming",
-            "summary": "The Bridgeway Bible Dictionary by Don Fleming, first published in 1990, a plain-language dictionary of the people, places and themes of the Bible, in a modernised Studio One edition. The module has 847 entries."
-          },
-          {
             "title": "Bridgeway Bible Dictionary - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12208,15 +11860,6 @@
             "author": "John McClintock and James Strong",
             "publisher": "Harper & Brothers",
             "summary": "The Cyclopedia of Biblical, Theological and Ecclesiastical Literature is a comprehensive multi-volume reference encyclopedia covering persons, places, doctrines, institutions, and terms found in Scripture and in the history of the Christian church. Edited by John McClintock and James Strong, it…"
-          },
-          {
-            "title": "Cyclopedia of Biblical, Theological and Ecclesiastical Literature, Str",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Cyclopedia of Biblical, Theological and Ecclesiastical Literature, Str.graphe",
-            "author": "John McClintock and James Strong",
-            "publisher": "Harper & Brothers",
-            "summary": "The Cyclopedia of Biblical, Theological and Ecclesiastical Literature is a monumental multi-volume reference work first published between 1867 and 1887, compiled by Methodist scholars John McClintock and James Strong. It covers an encyclopaedic range of topics including biblical persons, places, and terminology, as well as theological doctrines, church history, and ecclesiastical biography across all major Christian traditions. The work draws on the full breadth of 19th-century biblical scholarship, citing sources in Hebrew, Greek, Latin, and modern European languages, making it an invaluable resource for serious students of Scripture and church history. Its comprehensiveness and depth made it the standard English-language theological encyclopedia of its era and it remains widely consulted in biblical and historical theology research today."
           },
           {
             "title": "Diccionario Bíblico Inglés-Español de Babilonia - StudioOneEditions",
@@ -12347,7 +11990,6 @@
             "type": "Dictionary",
             "extension": ".graphe",
             "path": "English/Dictionaries/en-fr - StudioOneEditions.graphe",
-            "publisher": "Studio One Editions",
             "summary": "This bilingual English-French dictionary module provides word-for-word translations between English and French, covering a broad general vocabulary useful for Bible study, translation comparison, and cross-linguistic reference. It enables users of Bible software to look up French equivalents of…"
           },
           {
@@ -12372,15 +12014,6 @@
             "author": "Dr. Michael S. Blekhman",
             "publisher": "Dr. Michael S. Blekhman",
             "summary": "The English-Ukrainian Lingvistica'98 Dictionary is a bilingual reference work providing Ukrainian translations and equivalents for English words and phrases. It was compiled by Dr. Michael S. Blekhman and covers a broad range of vocabulary including general, technical, and specialised terminology…"
-          },
-          {
-            "title": "Etym.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Etym.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "Douglas Harper",
-            "publisher": "Douglas Harper",
-            "summary": "The Online Etymology Dictionary, created and maintained by Douglas Harper, is a comprehensive reference work tracing the origins and historical development of English words. It provides dates of first recorded use, source languages, and semantic evolution for tens of thousands of English terms, drawing on scholarly linguistic sources. The dictionary covers Old English, Middle English, and modern borrowings from Latin, Greek, French, Germanic, and many other languages. It is widely used by students, writers, and scholars as an accessible yet rigorous guide to word history. Its systematic use of period abbreviations (O.E., M.E., P.Gmc., etc.) reflects a consistent etymological methodology aligned with academic linguistics."
           },
           {
             "title": "Fausset's Bible Dictionary - StudioOneEditions",
@@ -12435,13 +12068,6 @@
             "author": "E. W. Bullinger",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Figures of Speech Used in the Bible by E. W. Bullinger (1898) is a monumental reference work cataloguing over 200 distinct rhetorical and literary figures of speech found throughout the biblical text. Bullinger systematically defines each figure of speech, traces its Greek or…"
-          },
-          {
-            "title": "HBD.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/HBD.dictionary - StudioOneModernisedEditions.graphe",
-            "summary": "A selection of 569 articles from the Holman Bible Dictionary of 1991, on the people, places, books and terms of the Bible, in a modernised Studio One edition."
           },
           {
             "title": "Hawker's Poor Man's Concordance and Dictionary - StudioOneEditions",
@@ -12545,14 +12171,6 @@
             "summary": "Nave's Topical Bible is a comprehensive topical index and concordance of Scripture compiled by Orville J. Nave and first published in 1896. It organises the entire Bible into approximately 20,000 topics and subtopics, with over 100,000 Scripture references, making it one of the most exhaustive topical reference works ever produced for Bible study. Each entry groups relevant verses under a named subject, person, place, or theological concept, allowing readers to trace a theme throughout both the Old and New Testaments with ease. The work is especially valued by preachers, teachers, and students for its thoroughness and its ability to surface the full biblical witness on any given topic. It remains a standard reference tool in evangelical and Protestant scholarship and has been reprinted and digitised in numerous editions."
           },
           {
-            "title": "Nave's Topical Bible",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Nave's Topical Bible.graphe",
-            "author": "Orville James Nave",
-            "summary": "Nave's Topical Bible is a comprehensive topical index and concordance of the Bible, compiled by Orville James Nave and first published in 1896. It organises Scripture into over 20,000 topics and subtopics, providing references to approximately 100,000 Bible passages grouped thematically for rapid study. Each topic lists relevant verses in canonical order, often with brief descriptive headings to guide the reader through the subject matter. The work is widely regarded as one of the most exhaustive topical reference tools ever produced for English-speaking Bible students and preachers. Its breadth of coverage and ease of use have made it a standard resource in theological libraries and personal study collections for well over a century."
-          },
-          {
             "title": "Nave's Topical Bible - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12588,13 +12206,6 @@
             "summary": "The PAK English-Korean Dictionary (PAK 영한사전) by Chul-woo Pak is a bilingual reference dictionary providing Korean definitions and equivalents for English headwords. It contains 23,516 entries covering general vocabulary with phonetic transcriptions and Korean glosses across a broad range of fields…"
           },
           {
-            "title": "Patchworkid's Study Bible Dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/NSBD(T).dictionary - StudioOneModernisedEditions.graphe",
-            "summary": "A large compiled study dictionary known as Patchworkid's Study Bible Dictionary, joining articles on Bible people, places and themes with Hebrew and Greek word entries keyed to Strong's numbers, in a modernised Studio One edition. It has about 29,500 entries."
-          },
-          {
             "title": "People's Dictionary of the Bible - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12611,14 +12222,6 @@
             "author": "Edwin Wilbur Rice",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. People's Dictionary of the Bible by Edwin Wilbur Rice is a popular-level biblical reference work designed to make scriptural knowledge accessible to general readers and Sunday school teachers. It provides concise entries on biblical persons, places, customs, and theological…"
-          },
-          {
-            "title": "Perf.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Perf.dictionary - StudioOneModernisedEditions.graphe",
-            "publisher": "Tyndale House Publishers",
-            "summary": "Perfect Illustrations for Every Topic and Occasion is a topical sermon illustration resource published by Tyndale House, containing hundreds of real-life anecdotes, stories, and examples organized by subject with supporting Scripture references and cross-referenced related topics. Each entry provides a narrative illustration drawn from contemporary life, literature, or ministry experience, designed to make biblical truths vivid and accessible for preachers and teachers. The work is structured as a dictionary of topics, allowing users to quickly locate apt illustrations for sermons, lessons, or devotionals on a wide range of theological and practical subjects. It is valued by pastors and communicators for the quality and relevance of its illustrative material and the ease with which entries connect to specific biblical passages."
           },
           {
             "title": "Perfect Illustrations for Every Topic and Occasion - StudioOneEditions",
@@ -12647,15 +12250,6 @@
             "summary": "Smith's Bible Dictionary is a comprehensive reference work compiled by William Smith, covering persons, places, objects, and concepts found in the Bible. It provides detailed entries on biblical names and geography, drawing on scholarship of the mid-nineteenth century. The dictionary contains 4562…"
           },
           {
-            "title": "Smiths.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Smiths.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "William Smith",
-            "publisher": "John Murray",
-            "summary": "Smith's Bible Dictionary, originally edited by Sir William Smith and first published in 1863, is a comprehensive encyclopaedic reference work covering persons, places, objects, and events mentioned in the Old and New Testaments. The dictionary draws on the best nineteenth-century scholarship in biblical archaeology, geography, and philology to provide detailed articles on thousands of biblical subjects. Its entries integrate textual, historical, and geographical evidence, making it an enduring and widely consulted tool for clergy, students, and lay readers of Scripture. The work's breadth—spanning patriarchs, prophets, kings, towns, natural history, and customs—gives it particular value as a first-reference companion to biblical study. This module represents a modernised edition prepared for digital Bible software use."
-          },
-          {
             "title": "Synonyms of the Old Testament - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12672,15 +12266,6 @@
             "author": "Robert Baker Girdlestone",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. Synonyms of the Old Testament by Robert Baker Girdlestone (1836–1923) is a classic lexical reference work that examines the principal Hebrew and Chaldee words of the Old Testament, grouping synonymous terms and tracing their distinctive shades of meaning as reflected in the…"
-          },
-          {
-            "title": "TWOT.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/TWOT.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "R. Laird Harris, Gleason L. Archer Jr., Bruce K. Waltke",
-            "publisher": "Moody Press",
-            "summary": "The Theological Wordbook of the Old Testament (TWOT) is a comprehensive Hebrew lexicon and theological reference work covering every significant word in the Hebrew Old Testament. Each entry provides the Hebrew root, its derivatives, Strong's cross-references, and detailed theological analysis of the word's meaning and usage across the Old Testament corpus. The work is organised by root with numbered entries (TWOT numbers) that allow cross-referencing with Strong's Concordance and other standard tools. It is widely regarded as an essential resource for pastors, students, and scholars engaged in serious Old Testament exegesis. The 3,077 dictionary entries align with TWOT's coverage of Hebrew roots and their derivatives, confirming this module as a digitised edition of that standard reference."
           },
           {
             "title": "The Companion Bible Appendixes - StudioOneEditions",
@@ -12753,13 +12338,6 @@
             "summary": "The Theological Wordbook of the Old Testament (TWOT) is a two-volume Hebrew lexicon and theological reference work covering the vocabulary of the Old Testament. Each entry groups related Hebrew words under a root and provides exegetical and theological discussion of their meanings and usage. The…"
           },
           {
-            "title": "Thompson Chain Reference",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/Thompson Chain Reference.graphe",
-            "summary": "A topical index drawn from the Thompson Chain-Reference system devised by Frank Charles Thompson, listing names, places and subjects with their chains of verses. The module has about 1,700 entries."
-          },
-          {
             "title": "Thompson Chain Reference Bible - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12810,23 +12388,6 @@
             "author": "W. E. Vine",
             "publisher": "Thomas Nelson",
             "summary": "Vine's Expository Dictionary of Old Testament Words is a reference work providing detailed word studies of Hebrew terms found in the Old Testament. Each entry presents the original Hebrew word with its transliteration, Strong's number, part of speech, frequency of occurrence, and extended usage…"
-          },
-          {
-            "title": "VineNT.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/VineNT.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "W. E. Vine",
-            "publisher": "Oliphants Ltd",
-            "summary": "Vine's Expository Dictionary of New Testament Words is a comprehensive lexical reference work by W. E. Vine, first published in four volumes between 1939 and 1941, that provides detailed explanations of the Greek words underlying the English New Testament. Each entry examines the original Greek term, its etymology, range of meanings, and usage across New Testament passages, making it accessible to readers without formal training in biblical languages. The work also includes extended notes on key grammatical topics such as prepositions, verb forms, and particles, exemplified in this module by discussions of Greek prepositions like anti, huper, and apo. It has remained one of the most widely consulted word-study tools for English-speaking Bible students and preachers for over eight decades. Its enduring popularity has led to numerous reprints and expanded editions, including a combined Old and New Testament version produced in collaboration with Merrill Unger and William White Jr."
-          },
-          {
-            "title": "VineOT.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/VineOT.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "Merrill F. Unger; William White Jr.",
-            "summary": "The Old Testament part of Vine's Expository Dictionary, word studies of Hebrew terms edited by Merrill F. Unger and William White Jr., in a modernised Studio One edition. The module has 513 entries."
           },
           {
             "title": "Webster's Dictionary 1828 - StudioOneEditions",
@@ -12891,15 +12452,6 @@
             "summary": "WordNet is a large lexical database of English, developed at Princeton University. Nouns, verbs, adjectives, and adverbs are grouped into sets of cognitive synonyms called synsets, each expressing a distinct concept. Synsets are interlinked by conceptual-semantic and lexical relations including…"
           },
           {
-            "title": "WordNet.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/WordNet.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "George A. Miller",
-            "publisher": "Princeton University",
-            "summary": "WordNet is a large lexical database of English, developed at Princeton University's Cognitive Science Laboratory under the direction of George A. Miller. It groups English words into sets of synonyms called synsets, providing short, general definitions and recording the various semantic relations between these synonym sets. WordNet is widely used in computational linguistics, natural language processing, and information retrieval research. Its hierarchical structure of hypernyms, hyponyms, meronyms, and other lexical relations makes it a powerful tool for exploring the semantic organisation of the English language. Though not a theological resource per se, it is frequently bundled with Bible software to provide general English lexical and definitional support."
-          },
-          {
             "title": "en-ar.dictionary - StudioOneModernisedEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12933,37 +12485,6 @@
             "extension": ".graphe",
             "path": "English/Dictionaries/en-no.dictionary - StudioOneModernisedEditions.graphe",
             "summary": "This is a general-purpose bilingual English-to-Norwegian dictionary providing vocabulary equivalents across a broad range of everyday and academic terms. With approximately 6,027 entries spanning common nouns, verbs, adjectives, and cultural terms, it serves as a handy reference for readers working between English and Norwegian language texts. It is particularly useful when studying Norwegian Bible translations or theological works alongside English sources. The dictionary covers general vocabulary rather than specialised theological terminology. This edition has been prepared and modernised by StudioOne for use in Bible software environments."
-          },
-          {
-            "title": "en-ru-U.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/en-ru-U.dictionary - StudioOneModernisedEditions.graphe",
-            "author": "Vladimir Karlovich Müller",
-            "publisher": "Русский язык",
-            "summary": "Müller's English-Russian Dictionary is one of the most comprehensive and widely used English-Russian bilingual dictionaries, containing over 70,000–130,000 headwords depending on edition, with phonetic transcriptions, grammatical annotations, idiomatic expressions, and usage examples. Compiled originally by Vladimir Karlovich Müller, it has undergone numerous revised and expanded editions since the mid-twentieth century and remains a standard reference for Russian-speaking students and translators of English. The dictionary includes morphological entries for affixes and suffixes, illustrating their productive use in English word-formation. Its breadth of coverage spans general vocabulary, technical terminology, and colloquial usage, making it invaluable for translation and language study. Digital versions have been widely distributed in various Bible software and reference platforms."
-          },
-          {
-            "title": "en-uk-A.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/en-uk-A.dictionary - StudioOneModernisedEditions.graphe",
-            "summary": "A general English–Ukrainian dictionary giving Ukrainian equivalents for English words and phrases, in a modernised Studio One edition. It has about 131,600 entries."
-          },
-          {
-            "title": "en-uk.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/en-uk.dictionary - StudioOneModernisedEditions.graphe",
-            "summary": "This English–Ukrainian Dictionary is a comprehensive bilingual reference work providing Ukrainian equivalents for a large body of English vocabulary, including headwords, compound forms, and idiomatic expressions, each accompanied by IPA transcriptions. Originally compiled by Mykola Podvesko and published in Kyiv, it has long served as a standard reference for Ukrainian translators, students, and scholars working with English-language texts. The dictionary's coverage of affixed and compound entries (such as suffix-headed subentries) reflects the systematic lexicographical approach characteristic of Soviet-era Ukrainian academic lexicography. This modernised edition has been adapted to conform to contemporary Ukrainian orthographic standards. Its breadth of approximately 44,000 entries makes it a valuable tool for anyone engaged in English–Ukrainian translation or comparative linguistic study."
-          },
-          {
-            "title": "oxford.dictionary - StudioOneModernisedEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/oxford.dictionary - StudioOneModernisedEditions.graphe",
-            "publisher": "Oxford University Press",
-            "summary": "The Oxford Dictionary of Current English is a compact single-volume dictionary derived from the Oxford English Dictionary tradition, designed to provide authoritative definitions, pronunciations, parts of speech, and etymologies for contemporary English vocabulary. It covers a broad range of standard, colloquial, and idiomatic English with concise yet precise entries suited to everyday reference. The dictionary is notable for its clear labelling of register (e.g. 'colloq.', 'hist.', 'poet.') and its inclusion of variant forms and derivative words at the end of entries. For Scripture students and theological researchers, it serves as a reliable tool for clarifying the meaning of English words encountered in modern Bible translations, commentaries, and theological literature. Its compact format and comprehensive coverage make it a standard ready-reference work in English-language scholarship."
           },
           {
             "title": "yomu英和辞書",
@@ -13075,15 +12596,6 @@
           }
         ],
         "Encyclopedias": [
-          {
-            "title": "The Catholic Encyclopedia",
-            "type": "Encyclopedia",
-            "extension": ".graphe",
-            "path": "English/Encyclopedias/The Catholic Encyclopedia.graphe",
-            "author": "Charles G. Herbermann",
-            "publisher": "Robert Appleton Company",
-            "summary": "The Catholic Encyclopedia is a comprehensive English-language reference work published between 1907 and 1914, covering the history, doctrine, discipline, and arts of the Catholic Church across 15 volumes and over 11,000 articles. Edited by Charles G. Herbermann and a team of Catholic scholars, it addresses theology, philosophy, church history, canon law, hagiography, and biography, drawing on the full breadth of Catholic intellectual tradition. Its articles range from brief identifications of minor historical figures to extended treatises on major doctrinal and philosophical topics, making it an invaluable resource for students of Christian history and theology. For Scripture students it provides extensive background on biblical geography, patristic interpretation, conciliar decisions, and the history of the biblical canon within Catholic tradition. Though now a century old, it remains a foundational reference for understanding Catholic thought and the historical context of Christian doctrine."
-          },
           {
             "title": "The Catholic Encyclopedia - StudioOneEditions",
             "type": "Encyclopedia",
@@ -14753,68 +14265,6 @@
             "path": "English (United States)/Bibles/unfoldingWord Simplified Text, UST.graphe",
             "publisher": "unfoldingWord",
             "summary": "The unfoldingWord Simplified Text (UST) is an open-licensed English Bible translation produced by unfoldingWord, designed to make the meaning of the biblical text as clear and accessible as possible through natural, simplified language. Unlike formal-equivalence translations, the UST prioritises clarity of meaning over structural correspondence to the original Hebrew and Greek, making implicit information explicit and removing figures of speech that might obscure meaning in translation. It is intended primarily as a translation resource to help Bible translators worldwide understand the meaning of the text before rendering it into their target languages. The UST is part of a suite of open-licensed translation tools developed by unfoldingWord, complementing the unfoldingWord Literal Text (ULT) which adheres more closely to the form of the original languages. All content is released under a Creative Commons licence, making it freely available for use in Bible translation projects globally."
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "1599 Geneva Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/1599 Geneva Bible - StudioOneModernisedEditions.graphe",
-            "summary": "The 1599 Geneva Bible is one of the most historically significant English Bible translations, produced by Protestant reformers in Geneva and widely used before the King James Version supplanted it. It was the first English Bible to add numbered verses to each chapter, and it accompanied the text with extensive marginal notes reflecting Reformed theological commentary. The module presented here is a modernised-spelling edition, making the archaic early-modern English of the original more accessible to contemporary readers. The commentary rows in this module correspond to the rich marginal annotations—cross-references, explanatory glosses, and theological observations—that have long made the Geneva Bible a prized study resource. It remains a foundational document for understanding Reformation-era biblical interpretation and the development of English Protestant thought."
-          },
-          {
-            "title": "Easy-to-Read Version, 2006 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/Easy-to-Read Version, 2006 - StudioOneModernisedEditions.graphe",
-            "publisher": "World Bible Translation Center",
-            "summary": "The Easy-to-Read Version (ERV) is an English Bible translation produced by the World Bible Translation Center, designed to make Scripture accessible to readers with limited English proficiency, including those learning English as a second language. It uses simple vocabulary, short sentences, and clear phrasing to convey the meaning of the original Hebrew and Greek texts. The 2006 edition represents a significant revision of the earlier English Version for the Deaf. The ERV is widely used in literacy programmes, children's ministry, and missionary contexts where plain-language communication is essential. Its commentary-style module here includes explanatory footnotes and alternate renderings embedded alongside the biblical text."
-          },
-          {
-            "title": "New American Bible (Revised Edition) - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New American Bible (Revised Edition) - StudioOneModernisedEditions.graphe",
-            "summary": "The notes of the New American Bible, Revised Edition, the Catholic translation in American English, in a modernised Studio One edition. The module holds about 17,000 notes across 73 books and not the Bible text itself."
-          },
-          {
-            "title": "New Catholic Bible - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New Catholic Bible - StudioOneModernisedEditions.graphe",
-            "publisher": "Catholic Book Publishing Corp.",
-            "summary": "The New Catholic Bible (NCB) is a modern English Catholic Bible translation published by Catholic Book Publishing Corp. in 2019, featuring clear contemporary language suitable for personal study, liturgy, and catechesis. It includes extensive introductory essays for each book of the Bible, explanatory footnotes, and cross-references that reflect contemporary Catholic biblical scholarship. The commentary apparatus addresses literary genre, historical background, and theological significance, making it valuable for both lay readers and serious students of Scripture. Its notes frequently engage with ancient Near Eastern cultural context, patristic interpretation, and the Catholic doctrinal tradition."
-          },
-          {
-            "title": "New Century Version, 2005 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New Century Version, 2005 - StudioOneModernisedEditions.graphe",
-            "summary": "The footnotes of the New Century Version in its 2005 edition, in a modernised Studio One edition. The module holds 879 notes on 59 books and not the Bible text itself."
-          },
-          {
-            "title": "New English Translation, 2007 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/New English Translation, 2007 - StudioOneModernisedEditions.graphe",
-            "author": "Biblical Studies Press",
-            "publisher": "Biblical Studies Press",
-            "summary": "The NET Bible (New English Translation) notes apparatus is an extensive collection of translator's notes (tn) and study notes (sn) accompanying the NET Bible translation, originally published online in 1998 and revised significantly in 2007. The notes were produced by a team of more than 25 biblical scholars and are renowned for their transparency, explaining the textual, grammatical, and interpretive decisions behind each translation choice. The translator's notes engage directly with the original Hebrew, Aramaic, and Greek texts, making the work invaluable for students and scholars who wish to understand why specific renderings were chosen. The study notes provide cultural, historical, and theological background to aid comprehension of the biblical text. The NET Bible notes represent one of the most thorough publicly accessible scholarly commentary apparatuses attached to a modern English Bible translation."
-          },
-          {
-            "title": "The Holy Bible, New International Versio - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/The Holy Bible, New International Versio - StudioOneModernisedEditions.graphe",
-            "summary": "The footnotes of the New International Version: textual variants, alternative renderings and explanations of Hebrew and Greek terms, in a modernised Studio One edition. The module holds about 2,900 notes on all 66 books and not the Bible text itself."
-          },
-          {
-            "title": "Wycliffe Bible, 2014 - StudioOneModernisedEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English (United States)/Commentaries/Wycliffe Bible, 2014 - StudioOneModernisedEditions.graphe",
-            "summary": "Editorial notes from the 2014 modern-spelling edition of the Wycliffe Bible, the fourteenth-century Middle English translation, in a modernised Studio One edition. The module holds 728 notes on 61 books and not the Bible text itself."
           }
         ]
       }
@@ -43485,6 +42935,22 @@
             "path": "Wichí Lhamtés Güisnay/Commentaries/MZHB'02 [C] - StudioOneEditions.graphe",
             "publisher": "Sociedad Bíblica Argentina",
             "summary": "The Biblia Wichí (Dios Lhämtes tä Matchehen) is a translation of the Bible into Wichí Lhamtés Güisnay, published by the Argentine Bible Society. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering 36 of the 39 Old…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Wichí Lhamtés Nocten",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Silààt tà ‘is, tà ‘no’weenho wikyi’ - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Wichí Lhamtés Nocten/Bibles/MTPN'02 - StudioOneEditions.graphe",
+            "author": "Kenneth Claeson",
+            "publisher": "Sociedad Bíblica Boliviana",
+            "summary": "Silààt tà 'is, tà 'no'weenho wikyi' is the New Testament in Wichí Lhamtés Nocten (Weenhayek), a variety of Wichí spoken in Bolivia. It contains all 27 books of the New Testament. The translation was produced by Kenneth Claeson and published by the Bolivian Bible Society."
           }
         ]
       }
