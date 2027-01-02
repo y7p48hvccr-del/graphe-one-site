@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T07:32:16.202958",
+  "generated": "2027-01-02T09:43:44.448746",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -443,6 +443,24 @@
             "path": "Adyghe/Commentaries/ADYNT'14 [C] - StudioOneEditions.graphe",
             "publisher": "Institute for Bible Translation, Sweden",
             "summary": "This module contains the marginal notes, alternative readings, and cross-references of the Adyghe New Testament, known in Adyghe as Къэбарышӏур (Инджыл). The translation was produced under the auspices of the Institute for Bible Translation, Stockholm, Sweden. Notes are present for 26 of the 27 New…"
+          },
+          {
+            "title": "УблапІэ, Апэрэ Самуел, ЯтІонэрэ Самуел, Апэрэ тхылъыр, ЯтІонэрэ тхылъыр, ТхьэлІыкІоу Юныс, Рут, Эстэр, Ушъый гъэсэпэтхыдэхэр Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Adyghe/Commentaries/ADG [C] - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation",
+            "summary": "This module contains the marginal notes, alternative readings, and cross-references from the Adyghe Bible translation, covering 10 Old Testament books including Ruth, Esther, 1–2 Samuel, 1–2 Kings, Jonah, Psalms, and Proverbs. The notes explain Hebrew terminology, proper names, and textual variants…"
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "УблапІэ, Апэрэ Самуел, ЯтІонэрэ Самуел, Апэрэ тхылъыр, ЯтІонэрэ тхылъыр, ТхьэлІыкІоу Юныс, Рут, Эстэр, Ушъый гъэсэпэтхыдэхэр - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Adyghe/Dictionaries/ADG [D] - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation",
+            "summary": "This module is the Bible glossary accompanying the Adyghe (West Circassian) Bible translation published by the Institute for Bible Translation. It contains 63 dictionary entries explaining Hebrew and other biblical terms — including weights, measures, proper names, and festivals — rendered in the…"
           }
         ]
       }
@@ -502,6 +520,16 @@
             "extension": ".graphe",
             "path": "Afrikaans/Bibles/PWL - Peshitta in Afrikaans.graphe",
             "summary": "The Bible in Afrikaans translated from the Aramaic Peshitta, known as Pad van Waarheid tot die Lewe (PWL). The module holds all 66 books."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Afrikaans Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Afrikaans/Devotionals/WC-af - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Afrikaans Devotions is a collection of 113 devotional readings produced by World Challenge, the Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. The devotions are published under the motto \"Live a Better Life, Make a Better World Through Jesus Christ\"…"
           }
         ]
       }
@@ -858,6 +886,14 @@
             "summary": "The notes that go with the Bible in Amharic, the Catholic edition (Emmaus), from the Bible Society of Ethiopia. The module holds about 6,600 entries on 69 books, not the Bible text itself."
           },
           {
+            "title": "መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም (Amharic Bible: New Amharic Standard Version) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Amharic/Commentaries/NASV'01 [C] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "The New Amharic Standard Version (NASV), known in Amharic as መጽሐፍ ቅዱስ፥ አዲሱ መደበኛ ትርጒም, is a modern Amharic Bible translation published in 2001 by Biblica, Inc. This module contains the marginal notes of that translation — its footnotes, alternative readings, and textual annotations — covering all 39…"
+          },
+          {
             "title": "አማርኛ አዲሱ መደበኛ ትርጉም Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -1106,6 +1142,14 @@
             "author": "Brooke Foss Westcott and Fenton John Anthony Hort",
             "publisher": "Macmillan and Co.",
             "summary": "Ἐκδοσις κριτικὴ σημαντικὴ τοῦ Ἑλληνικοῦ Καινῆς Διαθήκης, πρῶτον ἐκδοθεῖσα ἔτει χιλιοστῷ ὀκτακοσιοστῷ ὀγδοηκοστῷ πρώτῳ, ἀποτελοῦσα τὴν κορυφὴν δεκαετιῶν ἐρευνῶν κριτικῶν περὶ κειμένου, ὑπὸ δυοῖν λογίοιν Καμβριδγίων οἳ συστηματικῶς τὰς μαρτυρίας τῶν χειρογράφων ἐξέτασαν ἵνα τὴν ἀρχαϊοτάτην…"
+          },
+          {
+            "title": "Interlinear Bible from the Greek (Vynokurov): Greek text with English word glosses - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ancient Greek/Bibles/VinG-en+ - StudioOneEditions.graphe",
+            "author": "Алексей Вячеславович Винокуров",
+            "summary": "This module is an interlinear translation of the whole Bible from the Greek, presenting the Septuagint text of the Old Testament and the Greek New Testament with an English gloss following each word. Strong's reference numbers accompany the Greek words throughout. The Old Testament portion includes…"
           },
           {
             "title": "KOINE GREEK BIBLE- Septuagint, New Testament, Apocrypha",
@@ -1382,6 +1426,14 @@
             "author": "Алексей Винокуров",
             "publisher": "Алексей Винокуров",
             "summary": "Подстрочный перевод Ветхого и Нового Заветов на русский язык (Greek-Russian Interlinear of the Old and New Testaments) is a word-for-word interlinear work by Aleksei Vinokurov presenting the Greek source text — Septuagint for the Old Testament and the Greek New Testament — with Russian glosses…"
+          },
+          {
+            "title": "Підрядковий переклад Біблії з грецької (Винокуров): грецький текст із перекладом слів українською - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ancient Greek/Bibles/VinG-uk+ - StudioOneEditions.graphe",
+            "author": "Алексей Вячеславович Винокуров",
+            "summary": "Підрядковий переклад Біблії з грецької (Vynokurov) is a Ukrainian interlinear translation of the Greek Bible, presenting the text of the Septuagint (Old Testament, including deuterocanonical books) and the Greek New Testament with a word-by-word Ukrainian gloss placed immediately after each Greek…"
           }
         ],
         "Commentaries": [
@@ -1422,6 +1474,15 @@
             "extension": ".graphe",
             "path": "Ancient Greek/Commentaries/Bunning Heuristic Prototype Greek New Testament (Medieval) [C].graphe",
             "summary": "Bunning, Alan, ed. (2017) Bunning Heuristic Protoype Greek New Testament. Preliminary Draft, December 29, 2017. The BHP text and all its additional features are made available under a CC-BY-SA License."
+          },
+          {
+            "title": "Byzantine Textform, Guardian Press 2026 (Robinson-Pierpont 2026 base text) with apparatus Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Ancient Greek/Commentaries/GPGNT [C] - StudioOneEditions.graphe",
+            "author": "Dodson, J. Jeffrey, and Dwayne Green",
+            "publisher": "Guardian Press",
+            "summary": "The Greek New Testament According to the Byzantine Text, edited by J. Jeffrey Dodson and Dwayne Green and published by Guardian Press in 2026, presents a Greek New Testament based on the Robinson-Pierpont Byzantine Textform. This module contains the textual apparatus of that edition, recording…"
           },
           {
             "title": "Codex Alexandrinus, designated by A or 02",
@@ -2128,6 +2189,23 @@
             "summary": "The commentaries of Benjamin Pinkerton, a Brethren missionary in Egypt, in Arabic. The module holds about 4,600 entries on six books."
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Arabic Devotionals | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Arabic/Devotionals/WC-ar - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Arabic Devotionals is a collection of 94 devotional entries published by World Challenge, the Colorado Springs-based ministry founded by David Wilkerson, operating under the motto \"Live a Better Life, Make a Better World Through Jesus Christ.\" The devotionals are written in Arabic and are intended…"
+          },
+          {
+            "title": "يوماً فيوماً - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Arabic/Devotionals/arDBD1 - StudioOneEditions.graphe",
+            "summary": "Yawman fa-Yawman (يومًا فيومًا, \"Day by Day\") is an Arabic daily devotional series covering the whole of Scripture. It is divided across five years, each year comprising four volumes of approximately three months each, yielding 365 brief meditations per annual volume. The series is designed for…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "قاموس الكتاب المقدس",
@@ -2682,6 +2760,14 @@
             "path": "Azerbaijani/Commentaries/AZJ'08 [C] - StudioOneEditions.graphe",
             "publisher": "United Bible Societies",
             "summary": "The Azərbaycan Bibliyası (Azerbaijani Bible) 2008 is a complete Bible translation in the Azerbaijani language published by the United Bible Societies. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering all 39…"
+          },
+          {
+            "title": "Uilyam Barklinin Əhdi-Cədidə dair şərhləri - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Azerbaijani/Commentaries/Barclay-az - StudioOneEditions.graphe",
+            "author": "William Barclay",
+            "summary": "This module contains William Barclay's commentaries on the New Testament, rendered in Azerbaijani under the title \"Uilyam Barklinin Əhdi-Cədidə dair şərhləri\". The module covers 9 of the 27 New Testament books, including Matthew, and presents Barclay's characteristic expository and devotional…"
           }
         ]
       }
@@ -3541,6 +3627,17 @@
             "summary": "This is a Belarusian Catholic translation of the Four Gospels and the Acts of the Apostles, prepared by the Roman Catholic priest Vincenty Hadleuski (Вінцэнты Гадлеўскі) and published in 1939. It represents one of the earliest and most significant translations of New Testament books into modern literary Belarusian, produced under the auspices of the Catholic Belarusian cultural movement of the interwar period. The translation employs classical Belarusian orthography of the pre-reform era and reflects a Catholic liturgical and scholarly approach to rendering the Greek text. It covers the four canonical Gospels (Matthew, Mark, Luke, and John) together with the Acts of the Apostles. The work remains an important historical and linguistic monument of Belarusian Christian literature."
           }
         ],
+        "Commentaries": [
+          {
+            "title": "Кнігі Святога Пісання - Біблія - Біблія — пераклад Чарняўскага (выданне 2017 года) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Belarusian/Commentaries/ББЧ'17 [C] - StudioOneEditions.graphe",
+            "author": "Чарняўскі",
+            "publisher": "Біблейскае таварыства ў Рэспубліцы Беларусь",
+            "summary": "This module contains the marginal notes, alternative readings, and cross-references from the Belarusian Bible translated by Čarniaŭski (Чарняўскі), in its 2017 edition, published under the title Кнігі Святога Пісання. The notes cover all 39 books of the Old Testament and all 27 books of the New…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Беларуска-Украінскі слоўнік",
@@ -3654,6 +3751,14 @@
             "path": "Bengali/Bibles/MBCL - StudioOneEditions.graphe",
             "publisher": "Bangladesh Bible Society",
             "summary": "Kitabul Mukkadas (কিতাবুল মুকাদ্দাস) is a Bengali Common Language Bible translation prepared for Muslim-background readers, rendered using Islamic idiom and vocabulary throughout. It employs terms familiar to Bengali Muslims, such as আল্লাহ্‌ for God and আসমান for heaven. The translation was…"
+          },
+          {
+            "title": "Pobitro Baibel - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Bengali/Bibles/SBCL - StudioOneEditions.graphe",
+            "publisher": "Bangladesh Bible Society",
+            "summary": "Pobitro Baibel (পবিত্র বাইবেল) is a Bengali translation of the complete Christian Bible, comprising all 66 books of the Old and New Testaments. It was produced under the auspices of the Bangladesh Bible Society and published in 2000. পবিত্র বাইবেল (পবিত্র বাইবেল) হলো সম্পূর্ণ খ্রিস্টীয় বাইবেলের…"
           },
           {
             "title": "কিতাবুল মোকাদ্দস - StudioOneEditions",
@@ -5673,6 +5778,20 @@
             "summary": "This module contains the Russian Orthodox Wenli New Testament (translated from the Greek, 1910) and the Mandarin Chinese translation of the Psalms (1910), both produced under the direction of Russian Orthodox Archimandrite Innokenty (Ivan Apollonovich Figurovsky), head of the Russian Orthodox…"
           },
           {
+            "title": "委辦譯本 - Delegates Version, 1858 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/委辦譯本 - StudioOneEditions.graphe",
+            "summary": "The 委辦譯本 (Delegates' Version) is a Chinese translation of the whole Bible produced by a committee of Protestant missionary delegates from five British and American missionary societies, completed in 1854 and published in 1858. The translation rendered the divine name as 上帝 and employed classical…"
+          },
+          {
+            "title": "文理和合本 - Chinese Union Version - Classical Chinese, 1919 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH CLASSICAL/Bibles/CUVC - StudioOneEditions.graphe",
+            "summary": "The 文理和合本 (Wénlǐ Héhéběn), known in English as the Chinese Union Version in Classical Chinese, is a translation of the whole Bible into Literary (Classical) Chinese completed in 1919. It was produced through a cooperative effort of Protestant missionary societies, including the American Bible…"
+          },
+          {
             "title": "新遺詔聖經, 1864",
             "type": "Bible",
             "extension": ".graphe",
@@ -6064,6 +6183,13 @@
             "summary": "启导本圣经注释 is the set of notes from the Chinese Annotated Bible (启导本), in simplified characters (ZH Simplified). The module holds about 10,300 notes covering the whole Bible, with book introductions."
           },
           {
+            "title": "和合本串珠 - Chinese Union Version Simplified with Cross References, 1919 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Commentaries/CUVS [C] - StudioOneEditions.graphe",
+            "summary": "和合本串珠 (Chinese Union Version Simplified with Cross References) Marginal Notes contains the marginal cross-references and notes accompanying the Chinese Union Version (Simplified script) of the Bible, first published in 1919. The module covers all 39 Old Testament books and all 27 New Testament…"
+          },
+          {
             "title": "和合本修订版 - Revised Chinese Union Version, 2010",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6275,6 +6401,357 @@
             "summary": "Cross-references of the Chinese Union Version with New Punctuation (新标点和合本) of 1988, in simplified characters (ZH Simplified). The module holds about 31,600 entries of linked passages covering all 66 books."
           }
         ],
+        "Devotionals": [
+          {
+            "title": "366中国成语典考灵训–黄瑞西牧师 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/成语灵训 - StudioOneEditions.graphe",
+            "author": "黄瑞西",
+            "summary": "366中国成语典考灵训 (366 Chinese Idiom Devotionals) by Pastor Huang Ruixi is a daily devotional work in Simplified Chinese containing 365 entries (one for each day of the year, with 366 in the full edition). Each entry pairs a classical Chinese chengyu (four-character idiom) with a Bible verse and a…"
+          },
+          {
+            "title": "Chinese Simplified Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/WC-zh Simplified - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Chinese Simplified Devotions is a collection of 449 devotional readings published by World Challenge, the ministry founded by David Wilkerson, whose tagline is \"Live a Better Life, Make a Better World Through Jesus Christ.\" The devotions are written in Simplified Chinese and are intended for daily…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2006年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传06 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2006. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2007年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传07 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2007. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2008年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传08 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2008. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2009年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传09 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2009. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2010年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传10 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2010. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2011年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传11 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2011. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2012年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传12 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 366 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2012. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2013年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传13 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2013. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2014年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传14 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2014. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日灵修小品–原载《传》双月刊2015年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/传15 - StudioOneEditions.graphe",
+            "publisher": "中国信徒布道会 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Simplified Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2015. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "以弗所书讲章–钟马田 Book of Ephesians, Martyn Lloyd-Jones - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/以弗所书 - StudioOneEditions.graphe",
+            "author": "Martyn Lloyd-Jones",
+            "publisher": "活泉出版社",
+            "summary": "以弗所书讲章 (An Exposition of Ephesians) is Martyn Lloyd-Jones's multi-volume expository sermon series on the Epistle to the Ephesians, translated into Chinese by 活泉出版社 (Living Springs Publishers, Taiwan). The series proceeds verse by verse through the epistle, treating themes such as God's eternal…"
+          },
+          {
+            "title": "喜乐的心–倪柝声 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/喜乐的心 - StudioOneEditions.graphe",
+            "author": "Watchman Nee",
+            "summary": "喜乐的心 (A Joyful Heart) is a 366-day Chinese devotional compiled from the writings of Watchman Nee (倪柝声, 1903–1972), the influential Chinese Christian teacher and church leader. Each entry pairs one or more Scripture passages with a brief expository meditation drawing on themes of spiritual life, the…"
+          },
+          {
+            "title": "大光人物读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光人物读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of the people of the Bible, published by 大光. It holds 1,096 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光信心读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光信心读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of faith, published by 大光. It holds 366 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光应许读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光应许读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of the promises of God, published by 大光. It holds 364 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光祷告读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光祷告读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of prayer, published by 大光. It holds 731 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光等候读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光等候读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of waiting on God, published by 大光. It holds 1,461 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光苦难读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光苦难读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of suffering, published by 大光. It holds 1,096 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光赞美读经日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/大光赞美读经 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Simplified Chinese on the theme of praise, published by 大光. It holds 630 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "天路历程(全译本)–本仁．约翰 The Pilgrim's Progress, John Bunyan, 1678-1684 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/天路历程全 - StudioOneEditions.graphe",
+            "author": "John Bunyan",
+            "summary": "天路历程 (The Pilgrim's Progress) is John Bunyan's allegorical narrative, originally published in two parts (1678 and 1684), recounting the journey of a protagonist named Christian from the City of Destruction to the Celestial City. This module contains a complete Chinese simplified-script translation…"
+          },
+          {
+            "title": "天路历程(新版)–本仁．约翰 The Pilgrim's Progress, John Bunyan, 1678-1684 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/天路历程新 - StudioOneEditions.graphe",
+            "author": "John Bunyan",
+            "summary": "天路历程 (The Pilgrim's Progress) is John Bunyan's allegorical narrative of the Christian life, originally published in two parts in 1678 and 1684. This module contains a Simplified Chinese translation by Hu Lixin (胡立新), a Chinese-American writer, presented as a new rendering of the classic work. The…"
+          },
+          {
+            "title": "奔向日出–考门夫人 Traveling toward sunrise, Mrs.Charles E.Cowman - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/奔向日出(简) - StudioOneEditions.graphe",
+            "author": "Lettie B. Cowman",
+            "summary": "奔向日出 (Traveling toward Sunrise) is a Chinese-language daily devotional by Mrs. Charles E. Cowman (Lettie B. Cowman), containing 366 daily readings in Simplified Chinese. The work draws on Scripture and meditative prose to encourage readers to press forward in faith, using the image of journeying…"
+          },
+          {
+            "title": "新旧约福音讲章-钟马田, D. Martyn Lloyd-Jones - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/新旧约 - StudioOneEditions.graphe",
+            "author": "D. Martyn Lloyd-Jones",
+            "publisher": "活泉出版社",
+            "summary": "新旧约福音讲章 (Old and New Testament Evangelistic Sermons) is a Simplified Chinese translation of two companion volumes of evangelistic sermons by D. Martyn Lloyd-Jones (钟马田), one drawn from Old Testament texts and one from New Testament texts. Unlike his expository series addressed to congregations…"
+          },
+          {
+            "title": "旷野的筵席–倪柝声 A Table in the Wilderness Simplified, Watchman Nee, 1975 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/旷野的筵席 - StudioOneEditions.graphe",
+            "author": "Watchman Nee",
+            "summary": "旷野的筵席 (A Table in the Wilderness) is a devotional work by Watchman Nee (倪柝声) consisting of 365 daily readings, one for each day of the year. Each entry pairs a Scripture text with a short meditation drawing on Nee's characteristic themes of spiritual life, union with Christ, and the inner…"
+          },
+          {
+            "title": "晨星歌唱–莱尔 Daily Readings from All Four Gospels: For Morning, John Charles Ryle, 1816-1900 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/晨星歌唱簡 - StudioOneEditions.graphe",
+            "author": "John Charles Ryle",
+            "summary": "晨星歌唱 (Morning Stars Sing) is a Chinese translation of J. C. Ryle's devotional work Daily Readings from All Four Gospels: For Morning and Evening. The module contains 366 daily readings drawn from all four Gospels, each entry pairing a primary Gospel passage with a cross-reference reading and…"
+          },
+          {
+            "title": "暗夜大光–莱尔 Daily Readings from All Four Gospels: For Evening, John Charles Ryle, 1816-1900 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/暗夜大光簡 - StudioOneEditions.graphe",
+            "author": "John Charles Ryle",
+            "summary": "暗夜大光 (\"Great Light in the Dark Night\") is a Simplified Chinese translation of J. C. Ryle's devotional work Daily Readings from All Four Gospels: For Evening. It provides 366 evening devotional readings drawn from the four Gospels, with exposition and reflection in the style of Ryle's evangelical…"
+          },
+          {
+            "title": "每日天粮 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/每日天粮 - StudioOneEditions.graphe",
+            "summary": "每日天粮 (Daily Heavenly Bread) is a Simplified Chinese daily devotional comprising 365 readings, one for each day of the year. Each entry takes a key Bible verse as its theme and offers an expository reflection designed to nurture the reader's faith and daily walk.…"
+          },
+          {
+            "title": "每日灵修–慕安德烈 God's Best Secrets Simplified, Andrew Murray - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/每日灵修 - StudioOneEditions.graphe",
+            "author": "Andrew Murray",
+            "summary": "每日灵修–慕安德烈 (God's Best Secrets Simplified) is a Simplified Chinese devotional adaptation of Andrew Murray's work God's Best Secrets, rendered as 慕安德烈 in Chinese. The module contains 371 daily devotional readings, each built around a scripture passage and a reflection on themes central to Murray's…"
+          },
+          {
+            "title": "每日经历神 Experiencing God Day by Day Simplified, Henry T. Blackaby & Richard Blackaby - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/每日经历神 - StudioOneEditions.graphe",
+            "author": "Henry T. Blackaby & Richard Blackaby",
+            "summary": "每日经历神 (Experiencing God Day by Day) is a daily devotional by Henry T. Blackaby and Richard Blackaby, presented here in Simplified Chinese. The work contains 365 daily readings designed to guide readers into a deeper personal experience of God, drawing on scriptural passages and reflective…"
+          },
+          {
+            "title": "活水–张家坤 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/活水(简) - StudioOneEditions.graphe",
+            "author": "张家坤",
+            "summary": "活水 (Living Water) is a 365-day Chinese devotional by Zhang Jiakun (张家坤), providing a daily reading for each day of the year. Each entry meditates on a scripture passage and draws out its spiritual meaning for the reader's personal walk with Christ. The module is in Simplified Chinese. 《活水》（Living…"
+          },
+          {
+            "title": "清晨甘露–司布真 Morning by Morning Simplified, Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/清晨甘露(简) - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "清晨甘露 (Morning by Morning) is a Chinese simplified-script translation of Charles Haddon Spurgeon's daily devotional Morning by Morning, arranged as 366 readings for each day of the year. Each entry opens with a Scripture text and develops a brief evangelical meditation drawing on biblical themes of…"
+          },
+          {
+            "title": "灵修日课–贾玉铭, 1925 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/灵修日课 - StudioOneEditions.graphe",
+            "author": "贾玉铭",
+            "summary": "灵修日课 (Spiritual Cultivation Daily Lessons) is a Chinese devotional work by Jia Yuming (贾玉铭), first published in 1925. It provides 364 daily devotional readings structured around biblical scripture references, guiding readers through themes of Christian discipleship, spiritual growth, and the nature…"
+          },
+          {
+            "title": "爱的根基–劳伦斯 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/爱的根基 - StudioOneEditions.graphe",
+            "author": "劳伦斯",
+            "summary": "爱的根基 (Foundation of Love) is a Chinese-language devotional work by 劳伦斯 (Lawrence), containing 30 devotional readings. Each entry centres on the scriptural theme of being rooted and grounded in God's love, drawing on Romans 8:39, Galatians 2:20, and Ephesians 3:17, and explores the believer's union…"
+          },
+          {
+            "title": "珍贵的片刻–迈尔 Our Daily Homily Simplified, Frederick Brotherton Meyer - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/珍贵的片刻 - StudioOneEditions.graphe",
+            "author": "Frederick Brotherton Meyer",
+            "summary": "珍贵的片刻 (Precious Moments) is a Simplified Chinese rendering of F. B. Meyer's Our Daily Homily, a devotional work that provides a brief meditative homily for each of the 1,189 chapters of the Bible. Meyer proceeds book by book and chapter by chapter, offering reflective commentary and spiritual…"
+          },
+          {
+            "title": "生命隽语 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/生命隽语 - StudioOneEditions.graphe",
+            "summary": "生命隽语 (Shēngmìng juànyǔ, \"Gems of Life\") is a 365-day Chinese Christian devotional, providing one reading for each day of the year. Each entry pairs a Scripture reference with a reflective meditation on themes drawn from nature, character, and the spiritual life. The work is written in Simplified…"
+          },
+          {
+            "title": "真道分解每日灵修–圣贤脚踪 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/圣贤脚踪 - StudioOneEditions.graphe",
+            "summary": "圣贤脚踪 (Shèngxián Jiāozōng, \"Footsteps of the Saints\") is a Chinese-language daily devotional providing 365 readings, each focused on a biblical figure. Every entry presents a selected Scripture passage featuring that person, followed by a biographical and devotional reflection drawing out spiritual…"
+          },
+          {
+            "title": "真道分解每日灵修–清晨吗哪 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/清晨吗哪 - StudioOneEditions.graphe",
+            "summary": "清晨吗哪 (Morning Manna), subtitled 真道分解每日灵修 (Rightly Dividing the Word Daily Devotional), is a Simplified Chinese daily devotional comprising 365 entries. Each entry follows a three-part structure: a selected scripture passage, an exposition of key terms in the original biblical languages (Hebrew or…"
+          },
+          {
+            "title": "竭诚为主–章伯斯 My Utmost for His Highest Simplified, Oswald Chambers - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/竭诚为主 - StudioOneEditions.graphe",
+            "author": "Oswald Chambers",
+            "summary": "竭诚为主 (My Utmost for His Highest) is a classic daily devotional by Oswald Chambers, here presented in Simplified Chinese translation with 365 daily readings. Originally compiled from Chambers's lectures and talks by his wife Gertrude Chambers after his death, the work calls believers to total…"
+          },
+          {
+            "title": "荒漠甘泉–考门夫人 Stream in the Desert Simplified, Mrs.Charles E.Cowman - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/荒漠甘泉(简) - StudioOneEditions.graphe",
+            "author": "Lettie B. Cowman",
+            "summary": "荒漠甘泉 (Stream in the Desert) is a classic daily devotional by Mrs. Charles E. Cowman, presented here in Simplified Chinese. It contains 366 daily readings, each built around a scripture passage followed by devotional reflections drawn from hymns, poetry, and prose, designed to encourage readers…"
+          },
+          {
+            "title": "跟随耶稣每日灵修 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/跟随耶稣 - StudioOneEditions.graphe",
+            "summary": "跟随耶稣每日灵修 (Follow Jesus Daily Devotional) is a Chinese-language daily devotional containing 366 entries. Each entry presents a scripture passage from the New Testament Gospels and poses a series of reflective questions for meditative study, guiding readers through close reading of the biblical text.…"
+          },
+          {
+            "title": "静夜亮光–司布真 Evening By Evening Simplified, Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/静夜亮光 - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "静夜亮光 (Evening by Evening) is a Simplified Chinese translation of Charles Haddon Spurgeon's devotional work \"Evening by Evening,\" comprising 366 daily evening readings. Each entry presents a Scripture text followed by Spurgeon's meditative exposition, here rendered in Simplified Chinese for…"
+          },
+          {
+            "title": "默想圣经人物–华思德 Daily Thoughts on Bible Characters Simplified, Harry Foster - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH SIMPLIFIED/Devotionals/默想圣经人物 - StudioOneEditions.graphe",
+            "author": "Harry Foster",
+            "summary": "默想圣经人物 (Daily Thoughts on Bible Characters) is a 365-entry daily devotional by Harry Foster presenting meditations on characters drawn from throughout the Bible. Each entry takes a named biblical figure as its subject, pairs it with a scripture reference, and draws out spiritual lessons for the…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "圣经人地名意义汇编 陈瑞庭, 1998",
@@ -6412,6 +6889,13 @@
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Bibles/中文標準譯本 - Chinese Standard Bible, Red letter edition, 2011.graphe",
             "summary": "《中文標準譯本》 是一本全新的中文聖經譯本；是從聖經原文（希伯來文、亞蘭文和希臘文）直接翻譯過來，最大程度上忠實於原文，保持原有的語言風格，符合現代漢語規範，適合於各種文化程度的人士；是現今最為準確、可讀性最強的中文聖經譯本之一。《中文標準譯本》是由全球聖經促進會 (Global Bible Initiative) 和霍爾曼聖經出版社 (Holman Bible Publishers) 組織的海內外聖經學者和語言專家團隊，配合先進的電腦技術，傾注多年心血的項目。"
+          },
+          {
+            "title": "中文欽定本上帝版 - Chinese King James Version - Shang-Di - Traditional Chinese - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Bibles/CKJVsd - StudioOneEditions.graphe",
+            "summary": "中文欽定本上帝版 (Chinese King James Version, Shang-Di Edition) is a Traditional Chinese translation of the whole Bible, all 66 books, rendered in a style modelled on the King James Version. It uses the term 上帝 (Shang-Di) as the rendering for God throughout, distinguishing it from editions that use 神…"
           },
           {
             "title": "中文英王欽定本 - Chinese King James Version",
@@ -6674,6 +7158,13 @@
             "summary": "Translator's footnotes of the Lü Zhenzhong Version (呂振中譯本) of 1970, a literal Chinese translation by Lü Zhenzhong, here in the ZH Traditional section. The module holds about 5,100 notes on 65 books."
           },
           {
+            "title": "和合本串珠 - Chinese Union Version with Cross References, 1919 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Commentaries/CUV [C] - StudioOneEditions.graphe",
+            "summary": "和合本串珠 (Chinese Union Version with Cross References) Marginal Notes contains the marginal cross-references and notes accompanying the Chinese Union Version (和合本, CUV) of 1919. The module covers all 39 Old Testament books and all 27 New Testament books, providing scripture cross-references keyed to…"
+          },
+          {
             "title": "和合本修訂版 - Revised Chinese Union Version, 2010",
             "type": "Commentary",
             "extension": ".graphe",
@@ -6871,6 +7362,429 @@
             "extension": ".graphe",
             "path": "ZH TRADITIONAL/Cross-References/聖經恢復本串珠 - Recovery Version Cross References, 2003 [CR].graphe",
             "summary": "Cross-references of the Chinese Recovery Version (聖經恢復本) of 2003, in traditional characters (ZH Traditional). The module holds about 41,500 entries of linked passages covering all 66 books."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "366中國成語典考靈訓–黃瑞西牧師 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/成語靈訓 - StudioOneEditions.graphe",
+            "author": "黃瑞西",
+            "summary": "366中國成語典考靈訓 (366 Chinese Idiom Studies and Spiritual Devotions) is a daily devotional work by Pastor 黃瑞西 (Huang Ruixi). Each entry pairs a traditional Chinese idiom (成語) with a Bible verse and a narrative account of the idiom's classical historical origin, drawing a spiritual lesson from the…"
+          },
+          {
+            "title": "Chinese Traditional Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/WC-zh Traditional - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Chinese Traditional Devotions is a collection of 453 devotional readings published by World Challenge, a Christian ministry based in Colorado Springs, Colorado. The devotionals are presented in Traditional Chinese and reflect World Challenge's mission of promoting life change through Jesus Christ.…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2006年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳06 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2006. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2007年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳07 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2007. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2008年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳08 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2008. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2009年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳09 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2009. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2010年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳10 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2010. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2011年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳11 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2011. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2012年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳12 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 366 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2012. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2013年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳13 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2013. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2014年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳14 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2014. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2015年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳15 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2015. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2016年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳16 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 366 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2016. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2017年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳17 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2017. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2018年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳18 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2018. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2019年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳19 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2019. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2020年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳20 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 366 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2020. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2021年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳21 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2021. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "中信每日靈修小品–原載《傳》雙月刊2022年 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/傳22 - StudioOneEditions.graphe",
+            "publisher": "中國信徒佈道會 (Chinese Christian Mission)",
+            "summary": "This is a collection of 365 short daily devotionals in Traditional Chinese, first printed in the bimonthly issues of the magazine 《傳》 (Chuan) during 2022. The magazine is published by the Chinese Christian Mission (中國信徒佈道會, or 中信 for short). Each reading gives a passage of Scripture followed by a…"
+          },
+          {
+            "title": "以弗所書講章–鐘馬田 Book of Ephesians, Martyn Lloyd-Jones - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/以弗所書 - StudioOneEditions.graphe",
+            "author": "Martyn Lloyd-Jones",
+            "publisher": "活泉出版社",
+            "summary": "以弗所書講章 (Sermons on Ephesians) is Martyn Lloyd-Jones's expository sermon series on the Epistle to the Ephesians, translated into Traditional Chinese. The series proceeds verse by verse through Ephesians, with the first volume focusing on Ephesians 1 under the theme of God's ultimate purpose. This…"
+          },
+          {
+            "title": "信心的支票簿–司布真 Faith's Checkbook, Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/信心的支票簿 - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "Faith's Checkbook (信心的支票簿) is a daily devotional by Charles Haddon Spurgeon consisting of 366 entries, each centred on a specific biblical promise. For each day Spurgeon selects a scripture passage and expounds how the believer may draw on that divine promise by faith, after the analogy of…"
+          },
+          {
+            "title": "喜樂的心–倪柝聲 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/喜樂的心 - StudioOneEditions.graphe",
+            "author": "Watchman Nee",
+            "summary": "喜樂的心 (A Joyful Heart) is a 366-entry Traditional Chinese daily devotional compiled from the writings of Watchman Nee (倪柝聲, 1903–1972), the influential Chinese Christian minister and author. Each entry pairs a scripture text with a short reflection drawn from Nee's broader body of teaching, covering…"
+          },
+          {
+            "title": "大光人物讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光人物讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of the people of the Bible, published by 大光. It holds 1,096 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光信心讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光信心讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of faith, published by 大光. It holds 366 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光應許讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光應許讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of the promises of God, published by 大光. It holds 364 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光禱告讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光禱告讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of prayer, published by 大光. It holds 731 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光等候讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光等候讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of waiting on God, published by 大光. It holds 1,461 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光苦難讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光苦難讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of suffering, published by 大光. It holds 1,096 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "大光讚美讀經日程 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/大光讚美讀經 - StudioOneEditions.graphe",
+            "publisher": "大光",
+            "summary": "This is a daily Bible reading course in Traditional Chinese on the theme of praise, published by 大光. It holds 630 readings. Each one gives a Scripture passage, a key verse and further references, followed by a summary to guide meditation and application.…"
+          },
+          {
+            "title": "天路歷程(全譯本)–本仁．約翰 The Pilgrim's Progress, John Bunyan, 1678-1684 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/天路歷程全 - StudioOneEditions.graphe",
+            "author": "John Bunyan",
+            "summary": "天路歷程 (The Pilgrim's Progress) is John Bunyan's allegorical narrative, originally published in two parts in 1678 and 1684, following the journey of a protagonist named Christian from the City of Destruction to the Celestial City. This module contains a complete Traditional Chinese translation of…"
+          },
+          {
+            "title": "天路歷程(新版)–本仁．約翰 The Pilgrim's Progress, John Bunyan, 1678-1684 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/天路歷程新 - StudioOneEditions.graphe",
+            "author": "John Bunyan",
+            "summary": "天路歷程 (The Pilgrim's Progress) is John Bunyan's allegorical novel, originally published in two parts (1678 and 1684), recounting the journey of a protagonist named Christian from the City of Destruction to the Celestial City. This module presents a Modern Chinese (Traditional) translation by Hu…"
+          },
+          {
+            "title": "奔向日出–考門夫人 Traveling toward sunrise, Mrs.Charles E.Cowman - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/奔向日出 - StudioOneEditions.graphe",
+            "author": "Lettie B. Cowman",
+            "summary": "奔向日出 (Traveling toward Sunrise) is a Traditional Chinese devotional work attributed to Mrs. Charles E. Cowman (Lettie B. Cowman), presenting 366 daily readings. Each entry pairs a scripture passage with a reflective meditation, drawing on themes of pilgrimage, perseverance, and hope, in the…"
+          },
+          {
+            "title": "愛的根基–勞倫斯 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/愛的根基 - StudioOneEditions.graphe",
+            "author": "勞倫斯",
+            "summary": "愛的根基 (The Foundation of Love) by 勞倫斯 is a devotional work in Traditional Chinese comprising 30 meditations. The devotions centre on the love of God in Christ Jesus, drawing on key Pauline passages (Romans 8:39, Galatians 2:20, Ephesians 3:17) to explore the believer's union with Christ as the basis…"
+          },
+          {
+            "title": "新舊約福音講章-鐘馬田, D. Martyn Lloyd-Jones - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/新舊約 - StudioOneEditions.graphe",
+            "author": "D. Martyn Lloyd-Jones",
+            "publisher": "活泉出版社",
+            "summary": "新舊約福音講章 (Old and New Testament Gospel Sermons) by D. Martyn Lloyd-Jones (鐘馬田) is a collection of evangelistic sermons drawn from both the Old and New Testaments, addressed primarily to unbelievers. This module contains 44 devotional entries drawn from the combined Old and New Testament volumes.…"
+          },
+          {
+            "title": "晨星歌唱–萊爾 Daily Readings from All Four Gospels: For Morning, John Charles Ryle, 1816-1900 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/晨星歌唱 - StudioOneEditions.graphe",
+            "author": "John Charles Ryle",
+            "summary": "晨星歌唱 (Morning Stars Singing) is a Traditional Chinese devotional work based on John Charles Ryle's daily readings from all four Gospels, arranged as 366 entries for the year. Ryle (1816–1900), the first Bishop of Liverpool in the Church of England, drew these meditations from his Expository…"
+          },
+          {
+            "title": "暗夜大光–萊爾 Daily Readings from All Four Gospels: For Evening, John Charles Ryle, 1816-1900 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/暗夜大光 - StudioOneEditions.graphe",
+            "author": "John Charles Ryle",
+            "summary": "暗夜大光 (\"Great Light in the Dark Night\") is a Traditional Chinese translation of J. C. Ryle's daily devotional readings drawn from all four Gospels, comprising the evening readings for the full year. Ryle (1816–1900) was an Anglican bishop and the first Bishop of Liverpool, known for his expository…"
+          },
+          {
+            "title": "曠野的筵席–倪柝聲 A Table in the Wilderness, Watchman Nee, 1975 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/曠野的筵席 - StudioOneEditions.graphe",
+            "author": "Watchman Nee",
+            "summary": "曠野的筵席 (A Table in the Wilderness) is a devotional book by Watchman Nee (倪柝聲) containing 366 daily readings drawn from his writings and messages. Each entry pairs a scripture text with a short meditation intended to nourish the believer's spiritual life throughout the year. 《曠野的筵席》是倪柝聲（Watchman…"
+          },
+          {
+            "title": "歲首到年終–黃瑞西牧師 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/歲首到年終 - StudioOneEditions.graphe",
+            "author": "黃瑞西",
+            "summary": "歲首到年終 (From Year's Beginning to Year's End) is a 365-day Chinese devotional by Pastor 黃瑞西 (Huang Ruixi), providing one devotional reading for each day of the year. Each entry is structured around a well-known hymn — identified by its Chinese title, English title, and original author with dates —…"
+          },
+          {
+            "title": "每日天糧 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/每日天糧 - StudioOneEditions.graphe",
+            "summary": "每日天糧 (Daily Manna) is a Chinese devotional work containing 365 daily readings in Traditional Chinese. Each reading meditates on a scripture verse and develops a short theological or practical reflection, covering themes such as the nature of God, the Kingdom of Heaven, and the human relationship to…"
+          },
+          {
+            "title": "每日經歷神 Experiencing God Day by Day, Henry T. Blackaby & Richard Blackaby - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/每日經歷神 - StudioOneEditions.graphe",
+            "author": "Henry T. Blackaby & Richard Blackaby",
+            "summary": "每日經歷神 (Experiencing God Day by Day) is a Traditional Chinese devotional by Henry T. Blackaby and Richard Blackaby, comprising 365 daily readings drawn from their broader Experiencing God materials. Each entry pairs a scripture passage with reflective commentary designed to guide readers into a…"
+          },
+          {
+            "title": "每日靈修–慕安德烈 God's Best Secrets, Andrew Murray - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/每日靈修 - StudioOneEditions.graphe",
+            "author": "Andrew Murray",
+            "summary": "每日靈修–慕安德烈 (God's Best Secrets) is a Traditional Chinese translation of Andrew Murray's devotional work God's Best Secrets, arranged as daily readings. Each entry pairs a scripture verse with a meditation on themes such as communion with God, abiding in Christ, and the life of prayer. The work is…"
+          },
+          {
+            "title": "活水–張家坤 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/活水 - StudioOneEditions.graphe",
+            "author": "張家坤",
+            "summary": "活水 (Living Water) is a 365-day daily devotional in Traditional Chinese written by Zhang Jiakun. Each entry pairs a Scripture passage with extended spiritual reflection, drawing readers into contemplation of Christ and the riches available to believers in Him. The work covers the full year with one…"
+          },
+          {
+            "title": "清晨甘露–司布真 Morning by Morning, Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/清晨甘露 - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "清晨甘露 (Morning by Morning) is a Chinese traditional-script devotional translation of Charles Haddon Spurgeon's Morning by Morning, a collection of 366 daily morning meditations drawn from Scripture. Each entry opens with a Bible verse and develops a devotional reflection in Spurgeon's characteristic…"
+          },
+          {
+            "title": "珍貴的片刻–邁爾 Our Daily Homily, Frederick Brotherton Meyer - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/珍貴的片刻 - StudioOneEditions.graphe",
+            "author": "Frederick Brotherton Meyer",
+            "summary": "珍貴的片刻 (Precious Moments) is a Traditional Chinese rendering of F. B. Meyer's Our Daily Homily, a devotional work that provides a brief meditative homily for each of the 1,189 chapters of the Bible. Meyer proceeds book by book and chapter by chapter, offering reflective commentary and spiritual…"
+          },
+          {
+            "title": "生命雋語 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/生命雋語 - StudioOneEditions.graphe",
+            "summary": "生命雋語 (Life Gems) is a 365-day Traditional Chinese Christian devotional anthology. Each daily entry presents a scripture verse followed by a narrative reflection drawing on nature, personal experience, and the writings of well-known Christian figures. The work is intended to nurture the spiritual…"
+          },
+          {
+            "title": "真道分解每日靈修–清晨嗎哪 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/清晨嗎哪 - StudioOneEditions.graphe",
+            "summary": "清晨嗎哪 (Morning Manna), subtitled 真道分解每日靈修 (Rightly Dividing the Word of Truth Daily Devotional), is a Traditional Chinese daily devotional comprising 365 entries for the full year. Each entry presents a selected Scripture passage, an exposition of key terms in the biblical source languages (Hebrew…"
+          },
+          {
+            "title": "真道分解每日靈修–聖賢腳蹤 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/聖賢腳蹤 - StudioOneEditions.graphe",
+            "summary": "聖賢腳蹤 (Footsteps of the Saints) is a 365-day Traditional Chinese daily devotional titled 真道分解每日靈修–聖賢腳蹤. Each daily reading presents a biblical figure — such as the Apostle John, Adam, or Matthew — with a selected scripture passage, a biographical introduction, and reflections on how that person's…"
+          },
+          {
+            "title": "竭誠為主–章伯斯 My Utmost for His Highest, Oswald Chambers - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/竭誠為主 - StudioOneEditions.graphe",
+            "author": "Oswald Chambers",
+            "summary": "竭誠為主 is the Traditional Chinese translation of Oswald Chambers's devotional classic My Utmost for His Highest. The module contains 365 daily readings compiled from Chambers's talks and notes by his wife Gertrude Hobbs Chambers after his death, each centred on a scripture passage followed by an…"
+          },
+          {
+            "title": "荒漠甘泉–考門夫人 Stream in the Desert, Mrs.Charles E.Cowman - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/荒漠甘泉 - StudioOneEditions.graphe",
+            "author": "Lettie B. Cowman",
+            "summary": "荒漠甘泉 (Stream in the Desert) is a classic daily devotional by Mrs. Charles E. Cowman (Lettie B. Cowman), translated into Traditional Chinese. This module contains 366 daily devotional readings drawing on Scripture, poetry, and prose meditations intended to encourage and sustain readers through…"
+          },
+          {
+            "title": "跟隨耶穌每日靈修 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/跟隨耶穌 - StudioOneEditions.graphe",
+            "summary": "跟隨耶穌每日靈修 (Following Jesus Daily Devotional) is a Chinese-language daily devotional work in Traditional Chinese. It contains 366 daily readings structured around meditative questions on biblical passages, guiding readers through reflective study of Scripture passage by passage. 跟隨耶穌每日靈修 (Following…"
+          },
+          {
+            "title": "靈修日課–賈玉銘, 1925 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/靈修日課 - StudioOneEditions.graphe",
+            "author": "賈玉銘",
+            "summary": "靈修日課 (Spiritual Daily Lessons) is a Chinese-language daily devotional work by the prominent Chinese theologian Jia Yuming (賈玉銘), published in 1925. The module contains 364 devotional entries arranged for daily reading throughout the year. Each entry pairs scriptural references with meditative…"
+          },
+          {
+            "title": "靜夜亮光–司布真 Evening By Evening, Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/靜夜亮光 - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "靜夜亮光 (Evening by Evening) is a Traditional Chinese translation of Charles Haddon Spurgeon's devotional work \"Evening by Evening,\" containing 366 daily evening readings. Each entry opens with a scripture text and offers an expository meditation drawing on Spurgeon's characteristic evangelical and…"
+          },
+          {
+            "title": "默想聖經人物–華思德 Daily Thoughts on Bible Characters, Harry Foster - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "ZH TRADITIONAL/Devotionals/默想聖經人物 - StudioOneEditions.graphe",
+            "author": "Harry Foster",
+            "summary": "默想聖經人物 (Daily Thoughts on Bible Characters) by Harry Foster is a Chinese-language devotional work containing 365 daily readings, each meditating on a character from the Bible. The entries draw spiritual lessons from the lives of biblical figures, pairing each reflection with a scripture reference…"
           }
         ],
         "Dictionaries": [
@@ -7782,6 +8696,16 @@
             "summary": "Knjiga O Kristu is a Croatian translation of the New Testament published under the title meaning \"Book of Christ.\" This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering 26 of the 27 New Testament books. The…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Croatian Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Croatian/Devotionals/WC-hr - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Croatian Devotions is a collection of 452 devotional readings published by World Challenge, the Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. The devotions are produced under World Challenge's tagline \"Live a Better Life, Make a Better World Through…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Biblijske zemljopisne karte - StudioOneEditions",
@@ -8025,6 +8949,16 @@
             "path": "Czech/Commentaries/Český studijní překlad Miloše Pavlíka [C].graphe",
             "author": "Miloš Pavlík",
             "summary": "The Český studijní překlad (Czech Study Translation) is a detailed, philologically rigorous Czech translation of the Bible prepared by Miloš Pavlík, designed to bring the reader as close as possible to the original Hebrew, Aramaic, and Greek texts. This module contains the extensive footnotes and commentary apparatus accompanying the translation, providing textual, grammatical, and exegetical annotations on individual verses. The notes frequently discuss alternative renderings, manuscript variants, and the semantic range of key terms, making this an invaluable resource for Czech-speaking students of Scripture. The commentary reflects a commitment to formal equivalence and transparency about translation decisions, often citing parallel passages and noting philological nuances. It serves as both a translator's workshop record and a scholarly reference tool for readers seeking to understand the textual basis of the translation."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Czech/Devotionals/WC-cs - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains devotional content published by World Challenge, a Christian ministry founded by David Wilkerson and based in Colorado Springs, Colorado, operating under the tagline \"Live a Better Life, Make a Better World Through Jesus Christ.\" It comprises 407 devotional entries intended to…"
           }
         ],
         "Dictionaries": [
@@ -8330,6 +9264,16 @@
             "path": "Danish/Commentaries/Danske Bibel 1871-1907 [C].graphe",
             "publisher": "Det Danske Bibelselskab",
             "summary": "This module contains the marginal footnotes and cross-references of the authorized Danish Bible translation, with the Old Testament text established in 1871 and the New Testament in 1907. The footnotes provide explanatory glosses (introduced by 'd. e.' for 'det er,' meaning 'that is'), geographical identifications, and an extensive network of Scripture cross-references throughout both Testaments. This edition represented the standard authorized Danish Bible used in Lutheran churches and homes in Denmark during the late nineteenth and early twentieth centuries. The footnote apparatus is a valuable aid for understanding the translators' interpretive decisions and the biblical text's intertextual connections as understood in that era."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Dagens Ord | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Danish/Devotionals/WC-da - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Dagens Ord (\"Word of Today\") is a Danish-language devotional published by World Challenge, the ministry founded by David Wilkerson. The module contains 45 devotional entries drawn from World Challenge's evangelistic and discipleship materials, presented under the tagline \"Live a Better Life, Make a…"
           }
         ],
         "Dictionaries": [
@@ -8683,6 +9627,16 @@
             "extension": ".graphe",
             "path": "Dutch/Commentaries/Statenvertaling Jongbloed-editie [C].graphe",
             "summary": "States General Version (edition Jongbloed 1995) – Statenvertaling Jongbloed-editie De Statenvertaling is een tekst uit het publieke domein. Deze digitale editie van de historische tekst is gemaakt en wordt onderhouden door Royal Jongbloed, Heerenveen, Nederland, 2018. Dutch — Nederlands"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Dutch Devotionals | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Dutch/Devotionals/WC-nl - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Dutch Devotionals is a collection of 162 devotional entries published by World Challenge, a Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado, operating under the motto 'Live a Better Life, Make a Better World Through Jesus Christ.' The devotionals are…"
           }
         ],
         "Dictionaries": [
@@ -9426,6 +10380,14 @@
             "summary": "A Textual Commentary on the Greek New Testament by Bruce M. Metzger provides a companion volume to the United Bible Societies' Greek New Testament, explaining the textual decisions made by the editorial committee for each variant reading across all 27 books of the New Testament. For each passage…"
           },
           {
+            "title": "Abbott's Illustrated New Testament, 1841 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/ILL-NT - StudioOneEditions.graphe",
+            "author": "John S. C. Abbott, Jacob Abbott",
+            "summary": "Abbott's Illustrated New Testament is a commentary on all 27 books of the New Testament by the American brothers John S. C. Abbott and Jacob Abbott. Its short notes explain words, customs, places and difficult passages in plain language, for general readers, families and teachers."
+          },
+          {
             "title": "An Exposition of the Epistle to the Hebrews - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9553,6 +10515,14 @@
             "path": "English/Commentaries/Berean Standard Bible Marginal Notes - StudioOneEditions.graphe",
             "publisher": "Bible Hub",
             "summary": "The Berean Standard Bible (BSB) Marginal Notes constitute the full textual apparatus accompanying the BSB translation produced by Bible Hub, encompassing footnotes, alternative renderings, and manuscript references drawn from the Masoretic Text (MT), Septuagint (LXX), Syriac Peshitta, Dead Sea…"
+          },
+          {
+            "title": "Bonnell's Combined Word Book Commentary - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Bonnell - StudioOneEditions.graphe",
+            "author": "Bonnell",
+            "summary": "Bonnell's Combined Word Book Commentary is a word-study reference work covering all 39 books of the Old Testament and all 27 books of the New Testament. For each biblical book it tabulates word frequencies and multi-word phrase counts, recording the first and last occurrences of significant words…"
           },
           {
             "title": "Box-c.commentaries - StudioOneModernisedEditions",
@@ -9692,6 +10662,14 @@
             "path": "English/Commentaries/CSB'17 - StudioOneEditions.graphe",
             "publisher": "Holman Bible Publishers",
             "summary": "The Christian Standard Bible Marginal Notes contain the footnotes, alternative readings, and cross-references printed in the margins of the Christian Standard Bible (CSB). The notes cover all 39 books of the Old Testament and all 27 books of the New Testament. They include textual notes such as…"
+          },
+          {
+            "title": "Christology of the Old Testament - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Hengs - StudioOneEditions.graphe",
+            "author": "Ernst Wilhelm Hengstenberg",
+            "summary": "Christology of the Old Testament: And a Commentary on the Messianic Predictions is a scholarly theological work by Ernst Wilhelm Hengstenberg examining the messianic prophecies and Christological content of the Old Testament. The work provides detailed exegetical commentary on select Old Testament…"
           },
           {
             "title": "Clarke's Commentary and Critical Notes on the Bible - StudioOneEditions",
@@ -10713,6 +11691,14 @@
             "summary": "Modernised edition. Notes on the Pentateuch is a classic devotional and expository commentary by Charles Henry Mackintosh (C.H.M.), covering Genesis through Deuteronomy in six volumes, first published between 1858 and 1880. Written from a Plymouth Brethren perspective, the work is characterised by…"
           },
           {
+            "title": "Notes to Darby's Translation of the Bible - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/DTN - StudioOneEditions.graphe",
+            "author": "Darby, John Nelson",
+            "summary": "This module contains the translational and explanatory notes accompanying John Nelson Darby's English translation of the Bible. The notes are keyed to specific words and phrases throughout the Old and New Testaments, providing textual, grammatical, and lexical commentary on Darby's rendering…"
+          },
+          {
             "title": "Open English Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10770,12 +11756,29 @@
             "summary": "Modernised edition. Peake's Commentary on the Bible, first published in 1919 and edited by Arthur Samuel Peake, is a one-volume scholarly commentary covering the entire Christian Bible. It was groundbreaking in bringing the results of modern critical biblical scholarship to a broad readership, integrating historical…"
           },
           {
+            "title": "Peter Pett's Commentary on the Bible - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Pett - StudioOneEditions.graphe",
+            "author": "Peter Pett",
+            "publisher": "Bluebox Publishing",
+            "summary": "Peter Pett's Commentary on the Bible is a verse-by-verse evangelical commentary covering all 39 Old Testament books and all 27 New Testament books. Written by Peter Pett, individual volumes were published by Bluebox Publishing and made available through Amazon and other booksellers. The commentary…"
+          },
+          {
             "title": "Plain English Version Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "English/Commentaries/PEV'21 - StudioOneEditions.graphe",
             "publisher": "Wycliffe Bible Translators, Inc.",
             "summary": "The Plain English Version (PEV) is an English Bible translation produced for Aboriginal Australian readers, rendered in simple, accessible English. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of the 2021 edition of that translation.…"
+          },
+          {
+            "title": "Poor Man's Commentary - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Hawk - StudioOneEditions.graphe",
+            "author": "Robert Hawker",
+            "summary": "The Poor Man's Commentary is a devotional and expository commentary on the entire Bible by Robert Hawker (1753–1827), a Calvinist Anglican clergyman. Originally published in twelve volumes in 1816, it covers all 39 books of the Old Testament and all 27 books of the New Testament. Hawker's approach…"
           },
           {
             "title": "Pulpit-c.commentaries - StudioOneModernisedEditions",
@@ -10957,6 +11960,22 @@
             "summary": "Modernised edition. Sutcliffe's Commentary on the Old and New Testaments is a comprehensive biblical commentary written by Joseph Sutcliffe, a Methodist minister and biblical scholar. First published in the early nineteenth century and reissued in subsequent editions, the work provides…"
           },
           {
+            "title": "Synopsis of the Books of the Bible - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/DBY - StudioOneEditions.graphe",
+            "author": "John Nelson Darby",
+            "summary": "Synopsis of the Books of the Bible is a five-volume expository commentary by John Nelson Darby covering all sixty-six books of the Bible. Darby approaches each book with an analysis of its distinctive character and spiritual principles, tracing the unfolding of God's relationships with humanity…"
+          },
+          {
+            "title": "The Annotated Bible - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/AB - StudioOneEditions.graphe",
+            "author": "Arno Clemens Gaebelein",
+            "summary": "The Annotated Bible is a multi-volume commentary on the entire Bible by Arno Clemens Gaebelein, covering all 39 books of the Old Testament and all 27 books of the New Testament. It provides introductions and verse-by-verse annotations from a dispensationalist perspective. The work is written in…"
+          },
+          {
             "title": "The Bible Study New Testament - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10975,6 +11994,15 @@
             "summary": "Modernised edition. John Wesley's Explanatory Notes upon the New Testament, first published in 1755 (with a commonly cited edition of 1765), is a verse-by-verse commentary on the entire New Testament drawn largely from Wesley's study of Bengel's Gnomon and other Reformed sources, synthesised with…"
           },
           {
+            "title": "The Biblical Illustrator - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/BI - StudioOneEditions.graphe",
+            "author": "Joseph Samuel Exell",
+            "publisher": "Fleming H. Revell",
+            "summary": "The Biblical Illustrator is a large homiletical commentary compiled by Joseph Samuel Exell, providing extensive illustrative and expository material for every book of the Old and New Testaments. It draws together anecdotes, analogies, quotations from theologians and preachers, and sermon outlines…"
+          },
+          {
             "title": "The Children's Great Texts of the Bible - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -10991,6 +12019,14 @@
             "author": "James Hastings",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. The Children's Great Texts of the Bible is a multi-volume devotional and expository series by James Hastings, first published in the early twentieth century, designed to present the great scriptural passages to young readers in an accessible and spiritually enriching manner.…"
+          },
+          {
+            "title": "The Church Pulpit Commentary - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/Pulpit - StudioOneEditions.graphe",
+            "publisher": "James Nisbet & Co.",
+            "summary": "The Church Pulpit Commentary is a homiletical commentary covering all 66 books of the Bible, providing sermon outlines and expository notes drawn from Anglican pulpit tradition. Published by James Nisbet & Co. in 1908, it is arranged book by book and verse by verse, offering preachers concise…"
           },
           {
             "title": "The Companion Bible - StudioOneEditions",
@@ -11319,6 +12355,14 @@
             "author": "R.A. Torrey",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. The Treasury of Scripture Knowledge is a comprehensive Bible cross-reference work originally compiled by the editors of the Comprehensive Bible (1827) and later associated with R.A. Torrey, containing approximately 500,000 scriptural cross-references linking every verse of the…"
+          },
+          {
+            "title": "Treasury of Scripture Knowledge, 2 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/TSK2 - StudioOneEditions.graphe",
+            "author": "R.A. Torrey",
+            "summary": "The Treasury of Scripture Knowledge is a comprehensive Bible cross-reference work, originally compiled by the editors of the Comprehensive Bible and later expanded by R.A. Torrey, providing extensive chains of parallel and related Scripture references for every verse of the Bible. This module…"
           },
           {
             "title": "Tree of Life Version Marginal Notes - StudioOneEditions",
@@ -11690,6 +12734,14 @@
             "summary": "Music for the Soul is a devotional work by Alexander Maclaren (1826–1910), the celebrated Scottish Baptist preacher renowned for his expository depth and literary elegance. The collection presents 366 daily devotional readings drawn from Maclaren's meditations on Scripture, covering texts from across both Testaments. Each entry reflects Maclaren's characteristic blend of careful biblical exposition, pastoral warmth, and devotional application. The work is valued by students of Scripture for its accessible yet theologically substantive engagement with the biblical text, making it suitable for both personal devotion and homiletical study. As a product of the nineteenth century, it stands alongside Maclaren's larger Expositions of Holy Scripture as a testament to his enduring influence on evangelical preaching and devotional literature."
           },
           {
+            "title": "My Daily Meditation for the Circling Year - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "English/Devotionals/MDM - StudioOneEditions.graphe",
+            "author": "John Henry Jowett",
+            "summary": "My Daily Meditation for the Circling Year is a devotional work by the British preacher and author John Henry Jowett (1864–1923), containing 366 daily readings drawn from Scripture. Each entry pairs a biblical text with a short reflective meditation designed to guide the reader through spiritual…"
+          },
+          {
             "title": "One Day at a Time - StudioOneEditions",
             "type": "Devotional",
             "extension": ".graphe",
@@ -11746,6 +12798,22 @@
             "path": "English/Devotionals/Yu - StudioOneEditions.graphe",
             "author": "Jomin Yu",
             "summary": "It contains 26 devotional entries drawing on scriptural passages, including from Proverbs, to explore themes of wisdom, correction, and spiritual seeking."
+          },
+          {
+            "title": "Seventh-day Adventist Church Sabbath School lessons for adults, 2019 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "English/Devotionals/SS-en-ad'19 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Sabbath School lessons for adults of the Seventh-day Adventist Church for all four quarters of 2019: The Book of Revelation, Family Seasons, The Least of These, and Ezra and Nehemiah. Each weekly lesson is divided into daily readings for personal study and for discussion in…"
+          },
+          {
+            "title": "Seventh-day Adventist Church Sabbath School lessons for adults, 2020, quarters 1 and 2 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "English/Devotionals/SS-en-ad'20 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "The Sabbath School Quarterly for Adults is a series of Bible study guides produced by the General Conference of Seventh-day Adventists for use in weekly Sabbath School classes. Each quarter covers a distinct biblical or doctrinal theme through daily readings and discussion questions. This module…"
           },
           {
             "title": "The Bent-Knee Time, Samuel Dickey Gordondescription",
@@ -11889,6 +12957,14 @@
             "path": "English/Dictionaries/en-pt-B - StudioOneEditions.graphe",
             "publisher": "Babylon Ltd.",
             "summary": "The Babylon English-Portuguese Dictionary is a comprehensive bilingual reference work providing translations, definitions, phrases, abbreviations, and acronyms across a wide range of subject fields including Medicine, Electronics, Zoology, Business, and Computing. It was adapted to conform to the…"
+          },
+          {
+            "title": "Bible Maps - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/LDS-en - StudioOneEditions.graphe",
+            "publisher": "Intellectual Reserve, Inc.",
+            "summary": "Bible Maps is a collection of 374 geographical map entries accompanying the Latter-day Saint scriptures, published by Intellectual Reserve, Inc. The maps cover large regions and narrowly focused areas of the Holy Land and surrounding territories relevant to scriptural events, including the Exodus…"
           },
           {
             "title": "Bible Types - StudioOneEditions",
@@ -12195,6 +13271,14 @@
             "summary": "Hawker's Poor Man's Concordance and Dictionary is a devotional biblical reference work by the Calvinist Anglican minister Robert Hawker (1753–1827), written to make Scripture study accessible to ordinary readers. The work combines concordance-style word listings with dictionary-style expositions…"
           },
           {
+            "title": "Hitchcock's Bible Names Dictionary - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/HBN - StudioOneEditions.graphe",
+            "author": "Roswell D. Hitchcock",
+            "summary": "Hitchcock's Bible Names Dictionary is a reference work listing the meanings and etymologies of proper names appearing in the Bible. Each entry provides the Hebrew, Greek, or Aramaic name alongside a concise explanation of its meaning or derivation. The dictionary covers personal names, place names…"
+          },
+          {
             "title": "Holman Bible Dictionary - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12393,6 +13477,15 @@
             "author": "Ethelbert William Bullinger",
             "publisher": "Studio Graphē One Ltd",
             "summary": "Modernised edition. The Companion Bible Appendixes are a collection of 198 scholarly appendixes compiled by E. W. Bullinger as supplementary material to his annotated study Bible, The Companion Bible, first published in parts between 1909 and 1922. Each appendix addresses a specific topic of…"
+          },
+          {
+            "title": "The Kingdom New Testament: A Contemporary Translation - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/KingNT'11 [D] - StudioOneEditions.graphe",
+            "author": "N. T. Wright",
+            "publisher": "HarperOne",
+            "summary": "The Kingdom New Testament is a contemporary English translation of the New Testament by N. T. Wright, scholar and theologian, first published in 2011. This module is the glossary or dictionary companion to that translation, containing 49 entries associated with the work."
           },
           {
             "title": "The New Unger's Bible Dictionary - StudioOneEditions",
@@ -13020,6 +14113,14 @@
             "author": "Fred R. Coulter",
             "publisher": "York Publishing Company",
             "summary": "A Faithful Version is an English translation of the Bible produced by Fred R. Coulter and published by York Publishing Company of Hollister, California. It aims to render the Hebrew and Greek source texts with close fidelity to the original languages while remaining readable in modern English. The…"
+          },
+          {
+            "title": "A Voice in the Wilderness Holy Scriptures - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/VW - StudioOneEditions.graphe",
+            "publisher": "A Voice in the Wilderness",
+            "summary": "The A Voice in the Wilderness Holy Scriptures is an English translation of the whole Bible produced from the Masoretic Text and the Textus Receptus. It aims to be a literal translation while retaining the readability of translations such as the NKJV or MKJV."
           },
           {
             "title": "American King James Version with embedded Strong's Numbers, Red letter",
@@ -14587,6 +15688,16 @@
             "summary": "The Estonian Contemporary Version (Pühakiri kaasaegses eesti keeles™) is a modern Estonian translation of the Bible produced by Biblica, Inc. This module contains the marginal notes, alternative readings, and explanatory footnotes accompanying the New Testament of the 2022 edition, covering 14 of…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Estonian Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Estonian/Devotionals/WC-et - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "World Challenge Devotions is a collection of 400 devotional readings published by World Challenge, a Christian ministry based in Colorado Springs, Colorado. The devotions carry the tagline \"Live a Better Life, Make a Better World Through Jesus Christ\" and are presented here in the Estonian language."
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Piibli kaardid ja fotod - StudioOneEditions",
@@ -14881,6 +15992,16 @@
             "publisher": "Bible Society of the South Pacific",
             "summary": "The Fijian New Version (Vakavakadewa Vou kei na iVola tale eso) is a Fijian-language Bible translation including the Deuterocanonical books, published by the Bible Society of the South Pacific. This module contains the marginal notes, alternative readings, and cross-references found in the…"
           }
+        ],
+        "Dictionaries": [
+          {
+            "title": "Mape ni iVolatabu - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Fijian/Dictionaries/LDS-fj - StudioOneEditions.graphe",
+            "publisher": "The Church of Jesus Christ of Latter-day Saints",
+            "summary": "Mape ni iVolatabu (Maps of the Scriptures) is a Fijian-language scripture maps reference compiled by The Church of Jesus Christ of Latter-day Saints. It contains 371 geographical entries serving as a glossary and index to the maps accompanying the Fijian edition of the Latter-day Saint scriptures.…"
+          }
         ]
       }
     },
@@ -15074,6 +16195,13 @@
             "summary": "This Finnish New Testament translation was produced by Aapeli Saarisalo (1896–1986), a prominent Finnish Old Testament scholar, archaeologist, and Bible translator. The 1969 edition is distinguished by its inclusion of scholarly footnotes ('alaviitteineen'), which provide textual, linguistic, and interpretive commentary to assist readers in understanding the biblical text. Saarisalo's translation aimed to render the Greek New Testament into clear, accessible Finnish while maintaining fidelity to the original texts. The footnotes make this edition particularly valuable for students of Scripture who wish to engage with critical and explanatory annotation alongside the biblical narrative."
           },
           {
+            "title": "Avoin Raamatunkäännös - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Finnish/Bibles/FIARK - StudioOneEditions.graphe",
+            "summary": "Avoin Raamatunkäännös (ARK) is a Finnish Bible translation holding the complete Bible in 66 books. It is based on the Finnish Church Bible of 1933/38, with corrections of earlier errors, updated language, and a New Testament revised to reflect the Byzantine majority text tradition. Avoin…"
+          },
+          {
             "title": "Biblia 1776 alaviitteineen apokryfit",
             "type": "Bible",
             "extension": ".graphe",
@@ -15224,6 +16352,16 @@
             "extension": ".graphe",
             "path": "Finnish/Commentaries/Pyhä Raamattu (STLK 2017) [C].graphe",
             "summary": "The notes that go with the Finnish Bible of the Confessional Lutheran Church of Finland (STLK), 2017. The module holds 464 entries on 55 books, not the Bible text itself."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Finnish Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Finnish/Devotionals/WC-fi - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "World Challenge Finnish Devotions is a collection of 394 devotional entries published by World Challenge, a Christian ministry based in Colorado Springs, Colorado, whose tagline is \"Live a Better Life, Make a Better World Through Jesus Christ.\" The devotions are written in Finnish and are made…"
           }
         ],
         "Dictionaries": [
@@ -15710,6 +16848,16 @@
             "summary": "This module contains the translator's footnotes accompanying John Nelson Darby's 1881 French Bible translation, known as the 'Nouvelle Version de la Bible' or the Darby French Bible. Darby, the influential Plymouth Brethren theologian and father of dispensationalism, produced meticulous translations in French, English, and German, notable for their rigorous literal fidelity to the original Hebrew and Greek texts. The footnotes (notes de traduction) supply lexical, grammatical, and textual annotations that illuminate the translation choices made throughout the Old and New Testaments, often citing Hebrew and Greek terms alongside alternative renderings. These notes are of particular value to students of biblical languages, Reformed and Brethren theology, and the history of French Bible translation. The 7,514 commentary rows correspond to the extensive apparatus Darby appended to assist readers in understanding the precise meaning and nuance of the sacred text."
           }
         ],
+        "Devotionals": [
+          {
+            "title": "French Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "French/Devotionals/WC-fr - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains French-language devotional content produced by World Challenge, a Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. The ministry's stated mission is helping people live better lives and build a better world through Jesus Christ. The…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Cartes bibliques",
@@ -15762,6 +16910,13 @@
             "path": "French/Dictionaries/GBDM1 - StudioOneEditions.graphe",
             "author": "David Martin",
             "summary": "The Glossaire de la Bible by David Martin is an eighteenth-century French reference work providing concise definitions of biblical terms drawn from Hebrew, Greek, and ecclesiastical vocabulary. Published posthumously in 1744, it accompanies Martin's celebrated French Protestant Bible translation…"
+          },
+          {
+            "title": "Noms et termes bibliques - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "French/Dictionaries/FreGBM - StudioOneEditions.graphe",
+            "summary": "Noms et termes bibliques (Biblical Names and Terms) is a French-language biblical dictionary containing 1,074 entries that define and explain names, places, and theological terms found in the Bible. Each entry provides a concise French definition, covering topics ranging from proper names and…"
           },
           {
             "title": "Un Dictionnaire biblique française - 1849 - StudioGraphēEditions",
@@ -16425,6 +17580,13 @@
             "summary": "This module contains the German New Testament translated by the Württemberg Lutheran pietist and pioneering textual critic Johann Albrecht Bengel (1687–1752), first published posthumously in Stuttgart in 1753. Bengel translated from his own critically revised Greek text and aimed at close, literal fidelity to the original wording rather than at the familiar phrasing of Luther's version. The original edition carried the title \"Das Neue Testament zum Wachsthum in der Gnade und der Erkänntniß des Herrn Jesu Christi\" and was accompanied by brief explanatory notes. The module holds all 27 New Testament books and no Old Testament, and its spelling appears to follow a later modernised printing. For students of Scripture it gives a precise German rendering by the author of the Gnomon Novi Testamenti and shows an early application of textual criticism to vernacular translation."
           },
           {
+            "title": "Die Bibel (NMÜ) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/NMU - StudioOneEditions.graphe",
+            "summary": "The Bible (NMÜ – New Majority Text Translation) is a German translation of the New Testament based on the Majority Text according to Robinson-Pierpont 2018, produced with reference to many other translations. This module contains the complete New Testament (27 books) and 3 books of the Old…"
+          },
+          {
             "title": "Die Bibel in deutscher Fassung",
             "type": "Bible",
             "extension": ".graphe",
@@ -16567,6 +17729,15 @@
             "extension": ".graphe",
             "path": "German/Bibles/Jantzen NT.graphe",
             "summary": "The New Testament in German translated by Herbert Jantzen, 2007. The module holds all 27 New Testament books."
+          },
+          {
+            "title": "Jantzen-Jettel Breitrand-Ausgabe 2026 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/NTTJ'26 [B] - StudioOneEditions.graphe",
+            "author": "Thomas Jettel",
+            "publisher": "Thomas Jettel",
+            "summary": "Das Neue Testament Jantzen-Jettel Breitrand-Ausgabe is a German translation of the New Testament, rendered by Thomas Jettel, and presented in a wide-margin (Breitrand) edition. This module contains the complete New Testament in 27 books. The version dated 20 May 2026 is noted as more current than…"
           },
           {
             "title": "Katholische Pattloch Bibel, 1980",
@@ -16859,6 +18030,15 @@
             "summary": "The John MacArthur Studienbibel is the German edition of the study notes from The MacArthur Study Bible, written by the American pastor and expositor John MacArthur and first published in English in 1997. This module holds 1255 commentary entries; the sample shows an introduction to the Gospels, a table of the parables of Jesus, and verse notes beginning in Matthew. The notes follow a literal, grammatical-historical method and explain historical background, word meanings, and doctrinal points from a conservative evangelical, Reformed-leaning and dispensational perspective. For students of Scripture it offers concise verse-by-verse explanation together with introductions, tables and cross-references."
           },
           {
+            "title": "Jantzen-Jettel Breitrand-Ausgabe 2026 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "German/Commentaries/NTTJ'26 [C] - StudioOneEditions.graphe",
+            "author": "Thomas Jettel",
+            "publisher": "Thomas Jettel",
+            "summary": "This module contains the marginal notes, alternative readings, and cross-references from the Jantzen-Jettel Breitrand-Ausgabe (wide-margin edition) of the New Testament, a German translation for which Thomas Jettel bears responsibility. The notes accompany all 27 books of the New Testament and…"
+          },
+          {
             "title": "Kingcomments. Bible Study and Topics. Author Ger de Koning",
             "type": "Commentary",
             "extension": ".graphe",
@@ -16967,6 +18147,32 @@
             "author": "Evangelisch-reformierte Landeskirche des Kantons Zürich",
             "publisher": "Theologischer Verlag Zürich",
             "summary": "This module contains the footnote apparatus of the Zürcher Bibel in its 2007 revision, not the translation text itself; it holds 20,284 note entries keyed to verses. Judging by the sample, the entries consist largely of cross-references to parallel and related passages, and the printed edition's notes also include brief translation remarks. The Zürcher Bibel is the German-language translation of the Swiss Reformed tradition, going back to Zwingli's Zurich Reformation; the 2007 edition was the result of a revision commissioned by the Zurich church synod in 1984. The translation is known for its philological precision and closeness to the Hebrew and Greek source texts. For Scripture students, the notes offer a network of cross-references for tracing quotations, allusions, and thematic links between biblical books."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Andachtsbuch \"Tägliches Seelenbrot\" von Mag. Carl Olof Rosenius (1816-1868) www.rosenius.de - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "German/Devotionals/Seelbd - StudioOneEditions.graphe",
+            "author": "Carl Olof Rosenius",
+            "summary": "Tägliches Seelenbrot (Daily Soul Bread) is a German-language daily devotional by the Swedish Lutheran revivalist Carl Olof Rosenius (1816–1868), providing 366 daily meditations drawn from Scripture. Each entry opens with a biblical text and offers an extended devotional reflection in the pietist…"
+          },
+          {
+            "title": "German Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "German/Devotionals/WC-de - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains German-language devotional content produced by World Challenge, a Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado, operating under the motto \"Live a Better Life, Make a Better World Through Jesus Christ.\" It comprises 86 devotional…"
+          },
+          {
+            "title": "Kleinode göttlicher Verheißungen von Charles Haddon Spurgeon - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "German/Devotionals/Klei - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "Kleinode göttlicher Verheißungen (Jewels of Divine Promises) is a German-language daily devotional by Charles Haddon Spurgeon containing 366 entries, each built around a biblical promise or verse with brief meditative commentary. The work follows the tradition of Spurgeon's promise-based…"
           }
         ],
         "Dictionaries": [
@@ -17499,6 +18705,16 @@
             "path": "Greek/Commentaries/LMGNT'21 [C] - StudioOneEditions.graphe",
             "publisher": "LOGOS, AMG International",
             "summary": "The Νεοελληνική Μετάφραση Λόγου (LMGNT) is a Modern Greek New Testament translation published by LOGOS and AMG International. This module contains the marginal notes, footnotes, and explanatory cross-references accompanying that translation, covering 3 books of the New Testament. The notes are…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Greek Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Greek/Devotionals/WC-el - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains Greek-language devotional content published by World Challenge, a Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado, whose tagline is 'Live a Better Life, Make a Better World Through Jesus Christ.' It comprises 27 devotional entries…"
           }
         ],
         "Other": [
@@ -18162,6 +19378,37 @@
             "extension": ".graphe",
             "path": "Hazaragi/Bibles/Hazaragi Bible — د هزارګی مقدس کتاب.graphe",
             "summary": "This module contains portions of Scripture translated into Hazaragi, the Persian variety spoken by the Hazara people of central Afghanistan and by diaspora communities in Pakistan and Iran. It holds only three books: Proverbs from the Old Testament and the Gospels of Matthew and Mark from the New Testament. The text is written in Perso-Arabic script with full vowel pointing, which helps readers pronounce distinctively Hazaragi forms. It is a modern, meaning-based translation in everyday spoken idiom rather than literary Dari or Persian. For Scripture students it offers a rare vernacular witness in Hazaragi and a useful point of comparison with Dari and Persian versions."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Hebrew",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Interlinear Old Testament from the Hebrew (Vynokurov): Hebrew text with English word glosses - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Hebrew/Bibles/VinH-en+ - StudioOneEditions.graphe",
+            "author": "Алексей Вячеславович Винокуров",
+            "summary": "This module contains an interlinear rendering of the Old Testament in which the Masoretic Hebrew text is accompanied by English word glosses and Strong's numbers. Each gloss follows its Hebrew word. The work covers all 39 books of the Old Testament. התרגום הזה כולל הצגה בין-שורתית של המקרא העברי…"
+          },
+          {
+            "title": "Подстрочный перевод Ветхого Завета с еврейского (Винокуров): еврейский текст с переводом слов на русский - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Hebrew/Bibles/VinH-ru+ - StudioOneEditions.graphe",
+            "author": "Алексей Вячеславович Винокуров",
+            "summary": "Подстрочный перевод Ветхого Завета с еврейского (Vinokurov's Hebrew–Russian Interlinear Old Testament) presents the Masoretic Hebrew text of the thirty-nine books of the Old Testament with a word-for-word Russian gloss placed immediately after each Hebrew word. Each word is also keyed to its…"
+          },
+          {
+            "title": "Підрядковий переклад Старого Завіту з єврейської (Винокуров): єврейський текст із перекладом слів українською - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Hebrew/Bibles/VinH-uk+ - StudioOneEditions.graphe",
+            "author": "Алексей Вячеславович Винокуров",
+            "summary": "Підрядковий переклад Старого Завіту з єврейської (Vynokurov) is a Ukrainian interlinear rendering of the Hebrew Old Testament. Each Hebrew word of the Masoretic Text is followed immediately by its Ukrainian equivalent, formatted as an inline gloss. Strong's numbers accompany each Hebrew word…"
           }
         ]
       }
@@ -19910,6 +21157,16 @@
             "summary": "The Traduzione Interconfessionale in Lingua Corrente (TILC) is an Italian interconfessional Bible translation in contemporary language, produced jointly by Catholic and Protestant scholars. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Italian Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Italian/Devotionals/WC-it - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains Italian-language devotional content produced by World Challenge, the ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. World Challenge publishes devotionals under the motto \"Live a Better Life, Make a Better World Through Jesus Christ\" and…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Cartine relative alla Bibbia",
@@ -20218,6 +21475,13 @@
             "summary": "The Japanese Living Bible (リビングバイブル), also known as the Japanese Contemporary Bible (JCB), is a modern-language Japanese rendering of the whole Bible, with the complete Old and New Testaments first published in 1978. It follows the thought-for-thought, paraphrastic approach of Kenneth N. Taylor's English Living Bible, aiming to convey the meaning of Scripture in plain, everyday Japanese rather than in formal or literary style. This module contains all 66 books of the Protestant canon. Its free and readable phrasing makes it useful for new readers, devotional reading, and comparison alongside more literal Japanese versions such as the Shinkaiyaku or Kyodoyaku translations. The text is now maintained and licensed by Biblica, which has issued later revisions."
           },
           {
+            "title": "リビングバイブル, Japanese Living Bible, 2011 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Japanese/Bibles/JLB - StudioOneEditions.graphe",
+            "summary": "リビングバイブル (Japanese Living Bible) is a Japanese-language paraphrase of the entire Christian Bible, rendering all 66 books of the Old and New Testaments in contemporary, accessible Japanese. It follows the tradition of Kenneth Taylor's Living Bible paraphrase, adapted for Japanese readers. This is…"
+          },
+          {
             "title": "前田護郎訳聖書, 1983",
             "type": "Bible",
             "extension": ".graphe",
@@ -20364,6 +21628,24 @@
             "path": "Japanese/Commentaries/正之訳：グノーモン新約聖書註解（ベンゲル）.graphe",
             "author": "Johann Albrecht Bengel",
             "summary": "Japanese translation of Johann Albrecht Bengel's Gnomon Novi Testamenti (1742), a classic Lutheran Pietist commentary on the New Testament; the filename credits the translation to \"Masayuki\" (正之訳). Bengel comments concisely, phrase by phrase, on the Greek text, attending to grammar, word order, emphasis and the internal connections of Scripture, as the sample's notes on the genealogy in Matthew 1 illustrate. The work is prized for its brevity, its philological precision and its devotional insight, and it strongly influenced later commentators, including John Wesley in his Explanatory Notes upon the New Testament. This module contains 7,123 commentary entries keyed to New Testament passages. It gives Japanese-reading students access to one of the most influential exegetical works of the eighteenth century."
+          },
+          {
+            "title": "黒崎幸吉著 註解 - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Japanese/Commentaries/黒崎 - StudioOneEditions.graphe",
+            "author": "黒崎幸吉",
+            "summary": "新約聖書註解 (Commentary on the New Testament) by Kurosaki Kōkichi (黒崎幸吉) is a Japanese-language exegetical commentary covering all 27 books of the New Testament. The work provides detailed word studies (辞解), thematic explanations (要義), and verse-level annotations (註解), drawing on both the Greek text and…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "天路歷程–ジヨン・バンヤン(1628-88)作, 松本雲舟(1882-1948)譯 The Pilgrim's Progress, John Bunyan, 1678-1684 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Japanese/Devotionals/天路歷程日 - StudioOneEditions.graphe",
+            "author": "John Bunyan",
+            "summary": "天路歷程 (Tenro Rekitei) is the Japanese translation of John Bunyan's allegorical work The Pilgrim's Progress (1678–1684), here translated by Matsumoto Unshū (1882–1948). This module presents the work in a 31-day devotional format. The text includes a preface discussing the history of Japanese…"
           }
         ],
         "Dictionaries": [
@@ -21568,6 +22850,13 @@
             "summary": "Қазақ тіліндегі Библия (Kazakh Bible) is a translation of the complete Christian Bible — both Old and New Testaments, 66 books — into the Kazakh language. The 2019 edition was prepared by an editorial board that adopted the internationally recognised title «Библия» for the collection of books of…"
           },
           {
+            "title": "Қазақ тіліндегі Библия, 2022 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Kazakh/Bibles/KTB'22 - StudioOneEditions.graphe",
+            "summary": "Қазақ тіліндегі Библия (Kazakh Bible, KTB) is a translation of the complete Christian Bible into the Kazakh language, holding all 66 books of the Old and New Testaments. The 2022 edition is a revised version of the KTB 2019 translation, with substantial reworking carried out in the books of the New…"
+          },
+          {
             "title": "Қазақ тіліндегі Библия, 2023 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -22615,6 +23904,16 @@
             "summary": "현대인의 성경 (Korean Living Bible) Marginal Notes contains the footnotes, alternative readings, and marginal cross-references accompanying the Korean Living Bible translation. The notes cover all 39 Old Testament books and 26 of the 27 New Testament books. The Korean Living Bible is a meaning-based…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Korean Devotionals | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Korean/Devotionals/WC-ko - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Korean Devotionals is a collection of 215 devotional readings published by World Challenge, the ministry founded by David Wilkerson, whose stated mission is to help people live a better life and make a better world through Jesus Christ. The devotionals are written in Korean and distributed through…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Babylon Korean-English",
@@ -22870,6 +24169,14 @@
             "summary": "The New Testament in the Kurmanji Kurdish of the Caucasus, in Latin letters, from the Institute for Bible Translation, Moscow, 2000 and 2011. The module holds all 27 New Testament books."
           },
           {
+            "title": "Мьзгини, 2011 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Kurdish/Bibles/KKD [B] - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation, Moscow",
+            "summary": "This is the New Testament in Kurmanji Kurdish, written in the Cyrillic alphabet, published in 2011 by the Institute for Bible Translation in Moscow. It contains all 27 books."
+          },
+          {
             "title": "Пәймана Ну (Инщил)",
             "type": "Bible",
             "extension": ".graphe",
@@ -22905,6 +24212,15 @@
             "extension": ".graphe",
             "path": "Kurdish/Commentaries/Пәймана Ну (Инщил) [C].graphe",
             "summary": "The notes that go with the New Testament in the Kurmanji Kurdish of the Caucasus, in Cyrillic letters, from the Institute for Bible Translation, Moscow, 2000 and 2011. The module holds about 1,300 entries on 26 books, not the Bible text itself."
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "ФӘРҺӘНГОК - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Kurdish/Dictionaries/KKD [D] - StudioOneEditions.graphe",
+            "summary": "Ferhengok (ФӘРҺӘНГОК) is a small glossary accompanying a Kurmanji Kurdish Bible written in Cyrillic script, intended to help readers understand difficult or unfamiliar words found in the Holy Bible. It contains 339 entries covering biblical terms, proper names, and concepts drawn from both the Old…"
           }
         ]
       }
@@ -23588,6 +24904,15 @@
             "extension": ".graphe",
             "path": "Latin/Dictionaries/Латино-русский словарь.graphe",
             "summary": "A Latin–Russian dictionary of 7,898 entries, giving Latin headwords with their basic grammatical forms (genitive endings, adjective endings, principal parts of verbs, case government of prepositions) followed by short Russian glosses. Alongside classical vocabulary it includes ecclesiastical and medieval Latin terms such as abba (abbot), zelator (zealot) and xerophagi, which makes it suited to reading the Vulgate, liturgical texts, and patristic and scholastic writers. The entries are concise equivalents rather than full lexical articles with citations. The compiler and original publication of this particular word list are not stated in the module and could not be identified from the evidence. For Russian-speaking students of Scripture and church history it serves as a quick reference when working with Latin sources."
+          },
+          {
+            "title": "Латинско-русский словарь. © «Русский язык-Медиа», 2005, Дворецкий И.Х. 200 тыс. слов и словосочетаний. - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Latin/Dictionaries/la-ru-D - StudioOneEditions.graphe",
+            "author": "Дворецкий И.Х.",
+            "publisher": "Русский язык-Медиа",
+            "summary": "Латинско-русский словарь (Latin-Russian Dictionary) by I.Kh. Dvoretsky is a comprehensive Latin-to-Russian dictionary containing approximately 200,000 words and expressions. It is one of the most authoritative and detailed Latin-Russian reference works available, covering classical and…"
           }
         ],
         "Other": [
@@ -29160,6 +30485,14 @@
             "extension": ".graphe",
             "path": "Ossetian/Commentaries/Ирон æвзаг, Райдиан, Псаломтае [C].graphe",
             "summary": "This module contains the translators' footnotes to a modern Ossetian (Iron dialect) translation of Genesis (Райдиан) and the Psalms (Псаломтӕ); it does not contain the biblical text itself. Its 24 notes briefly explain place names, Hebrew terms and ancient Jewish customs, for example Zion as the mountain of the Jerusalem Temple, hyssop and its use in purification rites, Sinai, and the divine title \"Shaddai\" rendered as \"Almighty\". Some notes also offer alternative renderings of difficult passages and clarify expressions such as \"daughter of Zion\" or \"daughters of Judah\". The notes help Ossetian readers with the cultural and linguistic background of these two Old Testament books. The translator and publisher are not named in the module and could not be established from the evidence."
+          },
+          {
+            "title": "Хуыцауы Дзырд иронау. Осетинская Библия. Канонические книги Ветхого и Нового Заветов Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Ossetian/Commentaries/OSSB'18 [C] - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation",
+            "summary": "The Осетинская Библия (Ossetian Bible, \"Хуыцауы Дзырд иронау\") is a translation of the canonical books of the Old and New Testaments into the Iron dialect of Ossetian, produced by a team of translators and editors with the support of the Russian Bible Society and the Institute for Bible…"
           }
         ]
       }
@@ -29638,6 +30971,13 @@
       "language": "Persian فارسی",
       "categories": {
         "Bibles": [
+          {
+            "title": "Farsi Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Persian/Bibles/FB - StudioOneEditions.graphe",
+            "summary": "The Farsi Bible (Ketāb-e Moqaddas) is the classic Protestant translation of the complete Christian scriptures into Persian (Farsi), covering all 66 canonical books from Genesis through Revelation. The translation employs traditional Persian literary language and has served Persian-speaking…"
+          },
           {
             "title": "Old Persian Version, 1895, ترجمه قدیم",
             "type": "Bible",
@@ -30290,11 +31630,28 @@
             "summary": "The notes that go with the Bible in Polish, a modern evangelical translation, from the Evangelical Bible Institute (EIB), 2018. The module holds about 40,400 entries covering all 66 books, not the Bible text itself."
           },
           {
+            "title": "Komentarz Praktyczny do NT - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Polish/Commentaries/KPNT - StudioOneEditions.graphe",
+            "summary": "Practical Commentary on the New Testament (Komentarz Praktyczny do Nowego Testamentu) is a Polish-language commentary covering all 27 books of the New Testament. It provides exegetical and practical notes on the text, including discussion of authorship traditions, genealogies, and historical…"
+          },
+          {
             "title": "Tłumaczenie toruńskie Nowego Testamentu oraz Ksiąg - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Polish/Commentaries/Tłumaczenie toruńskie Nowego Testamentu oraz Ksiąg - StudioOneEditions.graphe",
             "summary": "Tłumaczenie toruńskie (Przekład toruński) to polski naukowy projekt tłumaczenia Biblii obejmujący Nowy Testament, Księgi Mądrości, Pięcioksiąg Megilot i Proroków Mniejszych. Tłumaczenie wyróżnia się filogicznie precyzyjnym oddaniem oryginału hebrajskiego i greckiego, wraz z adnotacjami…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Polish Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Polish/Devotionals/WC-pl - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains Polish-language devotional content published by World Challenge, a Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado, operating under the motto \"Live a Better Life, Make a Better World Through Jesus Christ.\" It comprises 446…"
           }
         ],
         "Dictionaries": [
@@ -30304,6 +31661,13 @@
             "extension": ".graphe",
             "path": "Polish/Dictionaries/Babylon Polish-English.graphe",
             "summary": "This comprehensive Polish-English dictionary contains words, phrases, abbreviations & acronyms. It includes terms from a vast variety of subjects, such as Medicine, Electronics, Zoology, Business, Computers, Religion, etc. This Polish-English dictionary provides all Parts of Speech, Feminine and…"
+          },
+          {
+            "title": "Słownik polsko-rosyjski - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Polish/Dictionaries/pl-ru - StudioOneEditions.graphe",
+            "summary": "Słownik polsko-rosyjski is a Polish-to-Russian dictionary. It contains approximately 12,789 headword entries mapping Polish words and phrases to their Russian equivalents. Słownik polsko-rosyjski to słownik tłumaczący polskie wyrazy i wyrażenia na ich rosyjskie odpowiedniki. Zawiera około 12 789…"
           },
           {
             "title": "Słownik polsko-ukraiński",
@@ -31062,6 +32426,15 @@
             "summary": "The notes that go with the Bible in Brazilian Portuguese, the Easy-to-Read Version, from Bible League International. The module holds about 2,700 entries covering all 66 books, not the Bible text itself."
           },
           {
+            "title": "Kingcomments. Estudos Bíblicos e Temas. Autor: Ger de Koning. - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Portuguese/Commentaries/KC-pt - StudioOneEditions.graphe",
+            "author": "Ger de Koning",
+            "publisher": "Ger de Koning",
+            "summary": "Kingcomments (Kingcomments. Bible Studies and Topics) is a verse-by-verse commentary on all 66 books of the Old and New Testaments, written by Ger de Koning and originally published on the website www.kingcomments.com. The commentary is written in accessible language with the aim of encouraging…"
+          },
+          {
             "title": "Lucas - O Evangelho em Carne e Osso - Flavio Gouvea de Oliveira",
             "type": "Commentary",
             "extension": ".graphe",
@@ -31177,6 +32550,40 @@
             "path": "Portuguese/Commentaries/BPT'09 [C] - StudioOneEditions.graphe",
             "publisher": "Sociedade Bíblica de Portugal",
             "summary": "A Bíblia para Todos (The Bible for Everyone) is a Portuguese-language Bible translation published by the Sociedade Bíblica de Portugal. This module contains the marginal notes of that translation — including footnotes, alternative readings, and cross-references — covering all 39 Old Testament books…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Devocionais Charles Spurgeon (MANHÃ) - 1868 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Portuguese/Devotionals/Spurgeon-manhã-pt - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "Meditações Matinais (Morning and Evening) is a devotional work by Charles Haddon Spurgeon containing 365 morning reflections drawn from Scripture. This Portuguese-language edition presents the morning portion of Spurgeon's classic devotional, translated by Hiroshi Togashi in 2015. Meditações…"
+          },
+          {
+            "title": "Devocionais Charles Spurgeon (NOITE) - 1868 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Portuguese/Devotionals/Spurgeon-noite-pt - StudioOneEditions.graphe",
+            "author": "Charles Haddon Spurgeon",
+            "summary": "This module contains the evening devotional readings from Charles Spurgeon's classic work \"Morning and Evening\" (\"Manhã e Noite\"), comprising 365 nightly readings drawn from Scripture and Spurgeon's meditations. The text is a Portuguese translation by Hiroshi Togashi, completed in 2015. Each…"
+          },
+          {
+            "title": "Devocionais Oswald Chambers - MEU MELHOR PARA ELE - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Portuguese/Devotionals/OswaldChambers-pt - StudioOneEditions.graphe",
+            "author": "Oswald Chambers",
+            "summary": "Meu Melhor para Ele is a Portuguese translation of Oswald Chambers's classic daily devotional My Utmost for His Highest, containing 366 daily readings drawn from his talks and sermons. Each entry pairs a scripture reference with a short meditation calling readers to total surrender and…"
+          },
+          {
+            "title": "Portuguese Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Portuguese/Devotionals/WC-pt - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains Portuguese-language devotional content produced by World Challenge, a Christian ministry based in Colorado Springs, Colorado, whose tagline is \"Live a Better Life, Make a Better World Through Jesus Christ.\" It comprises 315 devotional entries intended to encourage readers in…"
           }
         ],
         "Dictionaries": [
@@ -32517,6 +33924,16 @@
             "extension": ".graphe",
             "path": "Romanian/Commentaries/Библия Думитру Корнилеску 1924 [C].graphe",
             "summary": "The notes that go with the Cornilescu Bible in Romanian, Dumitru Cornilescu's translation of 1924, in the Cyrillic script of Moldova. The module holds about 31,600 entries covering all 66 books, not the Bible text itself."
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Romanian Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Romanian/Devotionals/WC-ro - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Romanian Devotions is a collection of 335 devotional readings published by World Challenge, the ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. The devotions are produced under World Challenge's tagline \"Live a Better Life, Make a Better World Through Jesus…"
           }
         ],
         "Dictionaries": [
@@ -34050,6 +35467,15 @@
             "summary": "This work contains commentaries by Rabbi Alexander Blend on selected books of the New Testament, written in Russian. The author approaches the New Testament texts from an explicitly Jewish rabbinical perspective, offering interpretations grounded in traditional Jewish teaching and hermeneutics. The…"
           },
           {
+            "title": "Комментарий к Новому Завету Н.Т.Райта - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Russian/Commentaries/Н.Т.Райт - StudioOneEditions.graphe",
+            "author": "N.T. Wright",
+            "publisher": "SPCK",
+            "summary": "«Новый Завет для каждого» (New Testament for Everyone) is N.T. Wright's popular-level commentary series covering all 27 books of the New Testament, offering accessible exegesis and exposition for general readers. The Russian translation, issued under the series title «Читая Библию» (Reading the…"
+          },
+          {
             "title": "Литературный перевод Ветхого Завета с греческого (Винокуров) с номерами Стронга Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -34125,6 +35551,13 @@
             "extension": ".graphe",
             "path": "Russian/Commentaries/Новый лингвистический и экзегетический ключ к греческому Новому Завету.graphe",
             "summary": "The New Linguistic and Exegetical Key to the Greek New Testament by Cleon L. Rogers Jr. and Cleon L. Rogers III, in Russian, 2001. The module holds about 8,500 entries covering all 27 New Testament books."
+          },
+          {
+            "title": "Новый Завет. Штайнер - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Russian/Commentaries/Steiner-к - StudioOneEditions.graphe",
+            "summary": "This is a Russian rendering of the whole New Testament, one entry for each of its 260 chapters, with the translator’s comments. It follows the explanations of Rudolf Steiner (1861–1925), founder of anthroposophy, whose lectures it cites, and it also refers to the translation by Emil Bock. Its…"
           },
           {
             "title": "Новый Русский Перевод (НРП) Marginal Notes - StudioOneEditions",
@@ -34429,6 +35862,187 @@
             "summary": "The Cassian New Testament (перевод Еп. Кассиана) is a Russian translation of the New Testament made by Bishop Kassian (Bezobrazov) and published by the British and Foreign Bible Society in 1970. This module contains the marginal notes and footnotes accompanying that translation, including…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Библиология, Гордон Аддингтон - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Гордон - StudioOneEditions.graphe",
+            "author": "Gordon L. Addington",
+            "publisher": "Триада",
+            "summary": "Библиология (Bibliologiya) by Gordon L. Addington is a 365-entry Russian-language annual Bible reading plan with daily devotional commentary. Each entry guides the reader through a passage of Scripture and provides reflective exposition, covering the full year. The work was published in Russian by…"
+          },
+          {
+            "title": "Все, что могу, - во славу Его, Освальд Чеймберс - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/ВЧМ-ч - StudioOneEditions.graphe",
+            "author": "Oswald Chambers",
+            "summary": "\"Все, что могу, — во славу Его\" (My Utmost for His Highest) is a Russian-language edition of Oswald Chambers's celebrated daily devotional, containing 363 daily readings. Each entry draws on Chambers's talks and writings to call believers toward wholehearted surrender to God, exploring themes of…"
+          },
+          {
+            "title": "ДЕНЬ за ДНЕМ - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/ДЗД-ч - StudioOneEditions.graphe",
+            "summary": "Day by Day, the diary of an Orthodox priest, is a Russian daily devotional by an unknown author, first printed in St Petersburg around 1908. It has 366 readings, one for each day of the year. Each takes a verse of Scripture and reflects on repentance, trust in God and the Christian life. «День за…"
+          },
+          {
+            "title": "Дневник Благодати, Филип Янси - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Янси-ч - StudioOneEditions.graphe",
+            "author": "Philip Yancey",
+            "summary": "Дневник Благодати (Grace Notes) is a Russian-language devotional by Philip Yancey, subtitled «Путевые заметки пилигрима» (Pilgrim's Travel Notes). The module contains 366 daily devotional entries drawn from Yancey's writings, inviting readers to reflect on grace, faith, and the nature of God. Each…"
+          },
+          {
+            "title": "Ежедневное исповедание держит дьявола на расстоянии, Френсис Хантер - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/ДДНР-ч - StudioOneEditions.graphe",
+            "author": "Frances Hunter",
+            "summary": "\"Ежедневное исповедание держит дьявола на расстоянии\" (Daily Confession Keeps the Devil at Bay) by Frances Hunter is a devotional work structured around monthly themes including the Word, Faith, Prosperity, the Name of Jesus, Blessings, Love, Freedom from Fear, Healing, and general topics. Each…"
+          },
+          {
+            "title": "Ежедневные чтения | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/WC-ru - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Ежедневные чтения (Daily Readings) is a devotional publication produced by World Challenge, the Christian ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. It provides daily devotional readings in Russian for personal spiritual formation, drawing on the ministry's…"
+          },
+          {
+            "title": "Краткие проповеди, Чарлз Сперджен, часть 1 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/КП1-ч - StudioOneEditions.graphe",
+            "author": "Charles Spurgeon",
+            "summary": "Краткие проповеди (Brief Sermons), Part 1, is a Russian-language devotional collection of short sermons by Charles Haddon Spurgeon, comprising 365 entries. Each entry pairs a Scripture text with a brief homiletical meditation, following Spurgeon's characteristic expository and evangelistic style.…"
+          },
+          {
+            "title": "Краткие проповеди, Чарлз Сперджен, часть 2 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/КП2-ч - StudioOneEditions.graphe",
+            "author": "Charles Spurgeon",
+            "summary": "This module contains the second part of \"Краткие проповеди\" (Brief Sermons), a Russian-language collection of short devotional sermons by Charles Haddon Spurgeon, comprising 365 entries intended for daily reading. Each entry meditates on a Scripture text and draws practical and spiritual…"
+          },
+          {
+            "title": "Краткие проповеди, Чарлз Сперджен, часть 3 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/КП3-ч - StudioOneEditions.graphe",
+            "author": "Charles Spurgeon",
+            "summary": "This module contains the third part of \"Краткие проповеди\" (Brief Sermons), a Russian-language devotional collection of short sermons by Charles Haddon Spurgeon. It comprises 365 daily readings, each opening with a scripture verse and offering a brief homiletical meditation. The work belongs to the…"
+          },
+          {
+            "title": "Краткие проповеди, Чарлз Сперджен, часть 4 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/КП4-ч - StudioOneEditions.graphe",
+            "author": "Charles Spurgeon",
+            "summary": "\"Краткие проповеди\" (Brief Sermons) is a Russian-language collection of short devotional sermons by Charles Haddon Spurgeon, arranged in 365 daily readings. This fourth part continues the series, with each entry built around a scripture text and a concise homiletical meditation intended for…"
+          },
+          {
+            "title": "Краткие проповеди, Чарлз Сперджен, часть 5 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/КП5-ч - StudioOneEditions.graphe",
+            "author": "Charles Spurgeon",
+            "summary": "This module contains the fifth part of «Краткие проповеди» (Brief Sermons), a Russian-language collection of short devotional sermons by Charles Haddon Spurgeon. Each entry pairs a Scripture text with a concise homiletical exposition, covering passages from both the Old and New Testaments. The…"
+          },
+          {
+            "title": "Плетт И.П. Капля росы. Чтение на каждый день. 2014 г. - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Плетт - StudioOneEditions.graphe",
+            "author": "Иван Петрович Плетт",
+            "publisher": "Христианин (МСЦ ЕХБ)",
+            "summary": "Капля росы (A Drop of Dew) by Ivan Petrovich Plett is a Russian-language daily devotional comprising 365 readings, one for each day of the year. Each entry is keyed to a Scripture passage and offers a short meditation on faith, trust in God, and Christian life. The module is a copy of the edition…"
+          },
+          {
+            "title": "Пособие по изучению Библии в Субботней школе церкви Христиан адвентистов седьмого дня для взрослых 2019-04 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/SS-ru-ad'19 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Russian-language Seventh-day Adventist Adult Sabbath School Bible Study Guide (Пособие по изучению Библии в Субботней школе церкви Христиан адвентистов седьмого дня для взрослых) for all four quarters of 2019. The quarterly guides provide structured weekly devotional…"
+          },
+          {
+            "title": "Пособие по изучению Библии в Субботней школе церкви Христиан адвентистов седьмого дня для взрослых 2020-01 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/SS-ru-ad'20 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Russian-language Seventh-day Adventist Adult Sabbath School Bible Study Guide for the first quarter of 2020, covering the Book of Daniel. It provides daily study lessons structured by week and day, guiding readers through the themes, prophecies, and contemporary relevance…"
+          },
+          {
+            "title": "Пособие по изучению Библии в Субботней школе церкви Христиан адвентистов седьмого дня для молодёжи 2019-03 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/SS-ru-ay'19 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Russian Sabbath School Bible study guide for young people of the Seventh-day Adventist Church for the first three quarters of 2019: the Book of Revelation, the seasons of family life, and service to those in need (“My Brothers”). Each weekly lesson is divided into daily…"
+          },
+          {
+            "title": "Потоки в степи, Л.Б. Кауман - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Поток-ч - StudioOneEditions.graphe",
+            "author": "Lettie B. Cowman",
+            "summary": "Потоки в пустыне (Streams in the Desert) is a classic daily devotional by L. B. Cowman, here in Russian translation under the title «Потоки в степи». The module contains 366 daily devotional readings drawing on Scripture, poetry, and prose to encourage believers through hardship and spiritual…"
+          },
+          {
+            "title": "Путь мудрости и вдохновения, Алехандро Буйон - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Буйон - StudioOneEditions.graphe",
+            "author": "Алехандро Буйон",
+            "summary": "Путь мудрости и вдохновения (The Path of Wisdom and Inspiration) by Alejandro Bullón is a devotional work in Russian comprising 365 morning readings intended for family use. Each entry offers a short narrative reflection drawing on personal experience and moral illustration, suitable for daily…"
+          },
+          {
+            "title": "Свет на каждый день. Вечерние лучи - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Свет-В-ч - StudioOneEditions.graphe",
+            "author": "Samuel Bagster",
+            "publisher": "Samuel Bagster",
+            "summary": "Свет на каждый день (Daily Light on the Daily Path) is a devotional work first published by Samuel Bagster, consisting entirely of scripture verses arranged thematically for morning and evening reading for each day of the year. This module contains the evening readings (Вечерние лучи, \"Evening…"
+          },
+          {
+            "title": "Свет на каждый день. Утренние лучи - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Свет-У-ч - StudioOneEditions.graphe",
+            "author": "Samuel Bagster",
+            "publisher": "Samuel Bagster",
+            "summary": "Свет на каждый день. Утренние лучи (Daily Light on the Daily Path — Morning) is a daily devotional first published in 1794 by Samuel Bagster, consisting entirely of Bible verses arranged for morning reading for each day of the year, including leap day. This module contains the Russian translation…"
+          },
+          {
+            "title": "Со дня на день обновляясь, Эйден Уилсон Тозер - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Tozer-ru - StudioOneEditions.graphe",
+            "author": "Aiden Wilson Tozer",
+            "summary": "Со дня на день обновляясь (Day by Day with A. W. Tozer) is a Russian-language devotional by Aiden Wilson Tozer, providing 366 daily readings drawn from his writings and sermons. Each entry offers a brief spiritual meditation intended to guide readers through the full calendar year, including leap…"
+          },
+          {
+            "title": "Христианское чтение на каждый день, Шатров - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/Шатр-ч - StudioOneEditions.graphe",
+            "author": "Шатров",
+            "summary": "Христианское чтение на каждый день (Christian Reading for Every Day) by Shatrov is a Russian-language daily devotional containing 365 entries, one for each day of the year. Each entry pairs a Scripture verse with a short reflective meditation on a theme such as honesty, reward, or the hands of…"
+          },
+          {
+            "title": "Шаг за шагом, Уильям Макдональд - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Russian/Devotionals/ШЗШ-ч - StudioOneEditions.graphe",
+            "author": "William MacDonald",
+            "summary": "Шаг за шагом (Step by Step) is a Russian-language daily devotional by William MacDonald, a prolific Plymouth Brethren author. The work provides 366 devotional readings, each anchored to a Scripture passage and offering brief expository and practical commentary. It is designed to guide readers…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Babylon Russian-English",
@@ -34570,6 +36184,14 @@
             "author": "Walter A. Elwell, Philip W. Comfort",
             "publisher": "Tyndale House Publishers",
             "summary": "This is the Russian translation of the Tyndale Bible Dictionary, edited by Walter A. Elwell and Philip W. Comfort, first published in English by Tyndale House Publishers in 2001 and issued in Russian by the publishing house Bibliya dlya vsekh (St. Petersburg) in 2005. The module contains 4,875 dictionary entries covering biblical persons, places, books, customs, theological concepts and historical background. Its articles are written from an evangelical scholarly perspective and typically give the meaning of a name, a summary of the subject and its treatment in the biblical text, as in the opening entry on Aaron. The work is valued by students of Scripture as a comprehensive yet accessible one-volume reference that condenses material from the larger Baker Encyclopedia of the Bible."
+          },
+          {
+            "title": "Граммемы к аналитическому тексту Ветхого Завета (Analytical) - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Russian/Dictionaries/AnaParRu - StudioOneEditions.graphe",
+            "publisher": "Библия Он-Лайн",
+            "summary": "This dictionary module, titled «Граммемы к аналитическому тексту Ветхого Завета (Analytical)», is a Russian-language translation of the grammatical parsing key originally distributed as the AnalyticalParsings module within the Библия Он-Лайн (Bible Online) project. It contains 829 entries decoding…"
           },
           {
             "title": "Евангельский словарь библейского богословия, ред. У. Элуэлл, 2000 - StudioOneEditions",
@@ -34734,6 +36356,14 @@
             "extension": ".graphe",
             "path": "Russian/Dictionaries/Словарь редких и заимствованных слов к Синодальному переводу Библии.graphe",
             "summary": "This is a Russian-language glossary of rare, archaic and borrowed words found in the Russian Synodal translation of the Bible. The module contains 770 entries. They explain Church Slavonic expressions, Hebrew and Greek loanwords, proper names and divine titles such as \"Господь\" (Lord), \"Ветхий днями\" (Ancient of Days) and \"Голгофа\" (Golgotha). Entries typically give the literal meaning, the original-language background and a Scripture reference. It helps modern readers with the nineteenth-century vocabulary of the Synodal text. The compiler and original publisher are not named in the module and could not be established with certainty."
+          },
+          {
+            "title": "Современный толковый словарь, Изд. 'Большая Советская Энциклопедия', 1998 - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "Russian/Dictionaries/Толк - StudioOneEditions.graphe",
+            "publisher": "Большая Советская Энциклопедия",
+            "summary": "Современный толковый словарь (Modern Explanatory Dictionary) is a general-purpose Russian-language encyclopaedic dictionary published by Bolshaya Sovetskaya Entsiklopediya. It contains concise explanatory entries covering persons, places, terms, and concepts across a wide range of subjects…"
           },
           {
             "title": "Татарско-русский большой словарь",
@@ -35038,6 +36668,41 @@
             "extension": ".graphe",
             "path": "SÉNOUFO, TAGWANA/Commentaries/NYƐʔƐLƐ LI KÀYORO [C].graphe",
             "summary": "The notes that go with the Bible in Tagbana (Tagwana Sénoufo), a language of Côte d'Ivoire, from the Bible Society of Côte d'Ivoire, 2010. The module holds about 2,400 entries covering all 66 books, not the Bible text itself."
+          }
+        ]
+      }
+    },
+    {
+      "language": "SMALL LANGUAGES",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Сыйлы Китап. Янгы разилешивню. Къумукъча таржумасы. 2007 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Bibles/KUM [B] - StudioOneEditions.graphe",
+            "publisher": "Библияны Таржумасыны институту (Institute for Bible Translation), Москва",
+            "summary": "Сыйлы Китап. Янгы разилешивню. Къумукъча таржумасы (Holy Scriptures. New Testament. Kumyk Translation) is a translation of the New Testament into the Kumyk language, a Turkic language spoken primarily in Dagestan, Russia. This module contains the complete New Testament (27 books) together with 2…"
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Сыйлы Китап. Янгы разилешивню. Къумукъча таржумасы. 2007 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Commentaries/KUM [C] - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation, Moscow",
+            "summary": "The Сыйлы Китап (\"Holy Book\") is a Kumyk-language translation of the New Testament prepared by the Institute for Bible Translation, Moscow, and published in 2007. This module contains the marginal notes, alternative readings, and explanatory footnotes accompanying that translation, covering…"
+          }
+        ],
+        "Dictionaries": [
+          {
+            "title": "Сыйлы Китап. Янгы разилешивню. Къумукъча таржумасы. 2007 - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "SMALL LANGUAGES/Dictionaries/KUM [D] - StudioOneEditions.graphe",
+            "publisher": "Библияны Таржумасыны институту (Institute for Bible Translation), Москва",
+            "summary": "This module is the glossary accompanying the Kumyk New Testament, «Сыйлы Китап. Янгы разилешивню. Къумукъча таржумасы» (Holy Scripture: New Testament, Kumyk Translation), published by the Institute for Bible Translation (IBT) in Moscow in 2007. It contains 45 dictionary entries defining biblical…"
           }
         ]
       }
@@ -36720,6 +38385,16 @@
             "extension": ".graphe",
             "path": "Slovak/Commentaries/Verné komentáre o neverných prekladoch.graphe",
             "summary": "Komentáre na Ekumenický, Roháčkov, Evanjelický, Katolícky a Botekov preklad a na Kralickú bibliu z roku 1579 a 1613. Upozornenia na miesta, kde sa významom odlišujú od prijatého textu, kde prekladajú zbytočne príliš voľne, a na miesta, kde nasledujú kritický text. Minimum výkladu, a to iba v…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Devotions | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Slovak/Devotionals/WC-sk - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "This module contains the Slovak-language edition of devotional writings published by World Challenge, a Christian ministry based in Colorado Springs, Colorado. It presents 407 devotional entries under the ministry's tagline 'Live a Better Life, Make a Better World Through Jesus Christ.' World…"
           }
         ]
       }
@@ -38514,6 +40189,40 @@
             "summary": "This module contains the marginal notes, alternative readings, and cross-references of the Sagrada Biblia, the official Spanish Bible translation produced by the Conferencia Episcopal Española (Spanish Episcopal Conference) and published by the Biblioteca de Autores Cristianos in Madrid. The notes…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Confesión de Fe de Westminster - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Spanish/Devotionals/WCF-es - StudioOneEditions.graphe",
+            "author": "Asamblea de Westminster",
+            "summary": "The Westminster Confession of Faith (Confesión de Fe de Westminster) is a Reformed confession of faith produced by the Westminster Assembly between 1643 and 1649 in England. It consists of 33 chapters covering foundational Christian doctrines including Scripture, God, the decrees of God, creation…"
+          },
+          {
+            "title": "Devociones en Español | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Spanish/Devotionals/WC-es - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Devociones en Español is a Spanish-language daily devotional resource produced by World Challenge, the ministry founded by David Wilkerson and headquartered in Colorado Springs, Colorado. It presents devotional readings centred on Christian living and faith in Jesus Christ, following the ministry's…"
+          },
+          {
+            "title": "Lecciones de la Escuela Sabática de la Iglesia Adventista del Séptimo Día para adultos 2019-04 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Spanish/Devotionals/SS-es-ad'19 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the 2019 Spanish-language Adult Sabbath School Lesson quarterlies (\"Lecciones de la Escuela Sabática de la Iglesia Adventista del Séptimo Día para adultos\") produced by the General Conference of Seventh-day Adventists. The lessons provide daily study material organised by…"
+          },
+          {
+            "title": "Lecciones de la Escuela Sabática de la Iglesia Adventista del Séptimo Día para adultos 2020-02 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Spanish/Devotionals/SS-es-ad'20 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "Sabbath School Lessons of the Seventh-day Adventist Church for Adults 2020 is the official Spanish-language adult Sabbath School lesson quarterly produced by the Seventh-day Adventist Church for the first two quarters of 2020. The first quarter focuses on the book of Daniel and its contemporary…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Babylon Spanish-English",
@@ -39346,6 +41055,16 @@
             "summary": "The Swahili Revised Union Version (SUV), published in 2005, is a revised Swahili Bible translation produced jointly by the Bible Society of Kenya and the Bible Society of Tanzania. This module contains the marginal notes of that translation, comprising footnotes, alternative readings, and…"
           }
         ],
+        "Devotionals": [
+          {
+            "title": "Swahili Devotionals | World Challenge - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Swahili/Devotionals/WC-sw - StudioOneEditions.graphe",
+            "publisher": "World Challenge",
+            "summary": "Swahili Devotionals is a collection of 289 devotional readings published by World Challenge, a Christian ministry based in Colorado Springs, Colorado, whose tagline is \"Live a Better Life, Make a Better World Through Jesus Christ.\" The devotionals are produced in Swahili for Swahili-speaking…"
+          }
+        ],
         "Dictionaries": [
           {
             "title": "Ramani na Picha Zilizoko katika Biblia - 2004 - StudioGraphēEditions",
@@ -39938,6 +41657,13 @@
             "summary": "The Thiruviviliam, the Tamil common language Bible, 1995. The module holds all 66 books."
           },
           {
+            "title": "தேவனின் எபிரேயப் பெயர்கள் பதிப்பு - Hebrew Names OF God Version in Tamil - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tamil/Bibles/THNGV - StudioOneEditions.graphe",
+            "summary": "The Hebrew Names of God Version in Tamil (THNGV) is a Tamil-language Bible containing all 66 canonical books of the Old and New Testaments. It renders the Hebrew divine names and titles — such as Elohim (ஏலோஹிம்) and others — in transliterated Hebrew form within the Tamil text, rather than…"
+          },
+          {
             "title": "பரிசுத்த பைபிள் - Tamil Easy-to-Read Version - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -39969,6 +41695,21 @@
           }
         ],
         "Commentaries": [
+          {
+            "title": "Bible Commentary Tamil - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Tamil/Commentaries/TAMBC - StudioOneEditions.graphe",
+            "summary": "This is a commentary on the Bible in Tamil. It holds 4,119 entries covering 65 of the 66 books of the Old and New Testaments. Each entry is placed at the first Bible reference it mentions."
+          },
+          {
+            "title": "இந்திய சமகால தமிழ் மொழிப்பெயர்ப்பு 2020 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Tamil/Commentaries/TAMCV'20 [C] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "The Indian Tamil Contemporary Version (இந்திய சமகால தமிழ் மொழிப்பெயர்ப்பு, TAMCV) is a Tamil Bible translation published by Biblica, Inc. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of the 2020 edition, covering 17 of the 27 New…"
+          },
           {
             "title": "இந்திய சமகால தமிழ் மொழிப்பெயர்ப்பு 2022 Marginal Notes - StudioOneEditions",
             "type": "Commentary",
@@ -42163,6 +43904,14 @@
             "summary": "The notes that go with the Bible in modern Ukrainian (USP), the Easy-to-Read Version, from Bible League International, 1996 and 2019. The module holds about 3,600 entries covering all 66 books, not the Bible text itself."
           },
           {
+            "title": "Тлумачення Далласької богословської семінарії - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Ukrainian/Commentaries/ДС-укр - StudioOneEditions.graphe",
+            "publisher": "Dallas Theological Seminary",
+            "summary": "Тлумачення Далласької богословської семінарії (Dallas Theological Seminary Commentary) is a Ukrainian-language Bible commentary covering all 39 Old Testament books and all 27 New Testament books. It was produced and edited exclusively by faculty of Dallas Theological Seminary using a…"
+          },
+          {
             "title": "Українська Біблія LXX УБТ Рафаїла Турконяка (2011) 77 книг Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -42170,6 +43919,32 @@
             "author": "Rafail (Roman) Turkoniak",
             "publisher": "Українське Біблійне Товариство",
             "summary": "This module contains the marginal notes of the Ukrainian LXX Bible (Українська Біблія LXX УБТ Рафаїла Турконяка), a translation of the Holy Scriptures into modern Ukrainian rendered from the Septuagint by Hieromonk Father Rafail (Roman Turkoniak) and published by the Ukrainian Bible Society in…"
+          }
+        ],
+        "Devotionals": [
+          {
+            "title": "Оновлюючись день у день, Ейден Вілсон Тозер - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Ukrainian/Devotionals/Tozer-uk - StudioOneEditions.graphe",
+            "author": "Aiden Wilson Tozer",
+            "summary": "Оновлюючись день у день (Renewing Day by Day) is a Ukrainian-language daily devotional by A. W. Tozer, arranged as 366 readings for the calendar year. Each entry offers a brief reflection on a theological theme drawn from Tozer's writings, intended for personal spiritual formation. The 2019 edition…"
+          },
+          {
+            "title": "Посібник з вивчення Біблії в Суботній школі церкви адвентистів сьомого дня для дорослих 2019-04 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Ukrainian/Devotionals/SS-uk-ad'19 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Ukrainian Sabbath School Bible study guide for adults of the Seventh-day Adventist Church for all four quarters of 2019: the Book of Revelation, the seasons of family life, service to those in need, and the books of Ezra and Nehemiah. Each weekly lesson is divided into…"
+          },
+          {
+            "title": "Посібник з вивчення Біблії в Суботній школі церкви адвентистів сьомого дня для дорослих 2020-02 - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "Ukrainian/Devotionals/SS-uk-ad'20 - StudioOneEditions.graphe",
+            "publisher": "General Conference of Seventh-day Adventists",
+            "summary": "This module contains the Ukrainian-language Seventh-day Adventist Adult Sabbath School Bible Study Guide for 2020, quarters 1 and 2. Quarter 1 covers the Book of Daniel and quarter 2 addresses the interpretation of Scripture. The guide provides daily devotional readings and weekly lesson studies…"
           }
         ],
         "Dictionaries": [
