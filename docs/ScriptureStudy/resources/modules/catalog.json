@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T22:23:43.463575",
+  "generated": "2027-01-02T07:32:16.202958",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -8072,31 +8072,6 @@
       }
     },
     {
-      "language": "DAGARA, NORTHERN",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "A SƐB-SÕW - StudioOneEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "DAGARA, NORTHERN/Bibles/DGID'13 [B] - StudioOneEditions.graphe",
-            "publisher": "Alliance Biblique du Burkina Faso",
-            "summary": "A SƐB-SÕW is a Bible translation in Dagara, published by the Bible Society of Burkina Faso. The module contains the complete New Testament (27 books), 38 of the 39 Old Testament books, and 7 deuterocanonical books."
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "A SƐB-SÕW Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "DAGARA, NORTHERN/Commentaries/DGID'13 [C] - StudioOneEditions.graphe",
-            "publisher": "Alliance Biblique du Burkina Faso",
-            "summary": "A SƐB-SÕW (La Bible en Dagara) is a translation of the Bible into Dagara, Northern (Dagra), published by the Bible Society of Burkina Faso in 2013. This module contains the marginal notes, alternative readings, and cross-references that accompany the translation, covering 38 of the 39 Old Testament…"
-          }
-        ]
-      }
-    },
-    {
       "language": "DAHSEYÉ",
       "categories": {
         "Bibles": [
@@ -9411,15 +9386,6 @@
             "title": "A Faithful Version Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/AFV'20 - StudioOneEditions.graphe",
-            "author": "Fred R. Coulter",
-            "publisher": "York Publishing Company",
-            "summary": "A Faithful Version Marginal Notes contains the footnotes, alternative readings, and marginal cross-references accompanying the A Faithful Version (AFV) of the Bible, translated by Fred R. Coulter. The notes cover 25 of the 39 Old Testament books and 19 of the 27 New Testament books. They include…"
-          },
-          {
-            "title": "A Faithful Version Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
             "path": "English/Commentaries/AFV'20 [C] - StudioOneEditions.graphe",
             "author": "Fred R. Coulter",
             "publisher": "York Publishing Company",
@@ -9878,14 +9844,6 @@
             "summary": "The Concordant Commentary on the New Testament is a verse-by-verse commentary on all twenty-seven books of the New Testament, written by Adolph Ernst Knoch and published posthumously by Concordant Publishing Concern in 1968. It reflects the distinctive exegetical and theological approach of the…"
           },
           {
-            "title": "Contemporary English Version Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/CEV'95 [C2] - StudioOneEditions.graphe",
-            "publisher": "American Bible Society",
-            "summary": "The Contemporary English Version (CEV) Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the CEV Bible translation published in 1995. These notes cover all 39 books of the Old Testament and all 27 books of the New Testament. They provide textual…"
-          },
-          {
             "title": "Contemporary English Version with Apocrypha, 2006 Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9950,15 +9908,6 @@
             "title": "Disciples' Literal New Testament Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/DLNT - StudioOneEditions.graphe",
-            "author": "Michael J. Magill",
-            "publisher": "Reyma Publishing",
-            "summary": "The Disciples' Literal New Testament (DLNT), translated by Michael J. Magill and published by Reyma Publishing, is a translation of the New Testament aimed at rendering the Greek text with close attention to the writing style and literary features of the ancient authors. This module contains the…"
-          },
-          {
-            "title": "Disciples' Literal New Testament Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
             "path": "English/Commentaries/DLNT [C] - StudioOneEditions.graphe",
             "author": "Michael J. Magill",
             "publisher": "Reyma Publishing",
@@ -9996,14 +9945,6 @@
             "author": "Eep Talstra Centre for Bible and Computer (ETCBC)",
             "publisher": "Vrije Universiteit Amsterdam",
             "summary": "The ETCBC Hebrew Bible dataset provides the full text of the Hebrew Bible (Biblia Hebraica Stuttgartensia, 5th edition) with detailed linguistic annotations. Each word is tagged with morphology, transliteration, and lexical gloss, and each clause is analysed for syntactic type and function. This…"
-          },
-          {
-            "title": "ETCBC data on Hebrew bible (BHS, 5th ed.) - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/EDHBB5E [C] - StudioOneEditions.graphe",
-            "author": "Eep Talstra Centre for Bible and Computer",
-            "summary": "This module contains the ETCBC (Eep Talstra Centre for Bible and Computer) linguistic database of the Hebrew Bible (BHS, 5th edition), version 4c, covering all 39 books of the Old Testament. It provides detailed morphological, syntactic, and clause-level annotations for every word and phrase in the…"
           },
           {
             "title": "Easy-to-Read Version Marginal Notes - StudioOneEditions",
@@ -10073,15 +10014,6 @@
             "author": "Gary H. Everett",
             "publisher": "Gary H. Everett",
             "summary": "Everett's Study Notes on the Holy Scriptures is a multi-volume commentary by Gary H. Everett covering all 39 books of the Old Testament and all 27 books of the New Testament. The work offers detailed expository and theological notes intended to illuminate the biblical text for students and teachers…"
-          },
-          {
-            "title": "Everett's Study Notes on the Holy Scriptures - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/ESNHS [C] - StudioOneEditions.graphe",
-            "author": "Gary H. Everett",
-            "publisher": "Gary H. Everett",
-            "summary": "Everett's Study Notes on the Holy Scriptures is a multi-volume commentary by Gary H. Everett covering all 66 books of the Old and New Testaments. The work approaches Scripture from a verse-by-verse and thematic standpoint, with extended introductory and expository notes on each book. It was issued…"
           },
           {
             "title": "Exposition of the Entire Bible - StudioOneEditions",
@@ -10190,14 +10122,6 @@
             "author": "Dr. Jonathan Gallagher",
             "publisher": "Free Bible Ministry",
             "summary": "The Free Bible Version New Testament Marginal Notes contains the footnotes, alternative readings, and cross-references accompanying the Free Bible Version New Testament, a modern English translation produced by Free Bible Ministry. The notes cover all 27 books of the New Testament and one Old…"
-          },
-          {
-            "title": "GOD'S WORD Translation Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "English/Commentaries/GW'20 - StudioOneEditions.graphe",
-            "publisher": "God's Word to the Nations Mission Society",
-            "summary": "This module contains the marginal notes of the GOD'S WORD Translation (GW), including footnotes, alternative readings, and cross-references as printed in the 2020 edition. The notes accompany the complete Protestant canon, covering all 39 Old Testament books and all 27 New Testament books. They…"
           },
           {
             "title": "GOD'S WORD Translation Marginal Notes - StudioOneEditions",
@@ -11530,15 +11454,6 @@
             "title": "Wycliffe Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
-            "path": "English/Commentaries/WYC'2014 [C2] - StudioOneEditions.graphe",
-            "author": "Terence P. Noble",
-            "publisher": "Terence P. Noble",
-            "summary": "This module contains the marginal notes, alternative readings, and explanatory footnotes accompanying Terence P. Noble's modern-spelling edition of the Wycliffe Bible, a rendering of the 14th-century Middle English translation associated with John Wycliffe and John Purvey. The notes cover 29 of the…"
-          },
-          {
-            "title": "Wycliffe Bible Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
             "path": "English/Commentaries/WYC'2014 [C] - StudioOneEditions.graphe",
             "author": "Terence P. Noble",
             "publisher": "Terence P. Noble",
@@ -12489,15 +12404,6 @@
             "summary": "The New Unger's Bible Dictionary is a comprehensive Bible dictionary containing 6,614 entries covering persons, places, objects, and concepts found in Scripture. It was originally compiled by Merrill F. Unger and subsequently revised and updated under the editorship of R. K. Harrison, with Howard…"
           },
           {
-            "title": "The New Unger's Bible Dictionary - StudioOneEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/NUBD [D] - StudioOneEditions.graphe",
-            "author": "Merrill F. Unger",
-            "publisher": "Moody Press",
-            "summary": "The New Unger's Bible Dictionary is a comprehensive English-language Bible dictionary originally compiled by Merrill F. Unger and revised and updated under the editorship of R. K. Harrison, with Howard F. Vos and Cyril J. Barber as contributing editors. It defines and clarifies names, places…"
-          },
-          {
             "title": "The Popular Cyclopedia of Biblical Literature - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12530,15 +12436,6 @@
             "author": "Gerhard Kittel",
             "publisher": "Wm. B. Eerdmans Publishing Co.",
             "summary": "The Theological Dictionary of the New Testament (Abridged), edited by Gerhard Kittel and Gerhard Friedrich and abridged by Geoffrey W. Bromiley, is a condensed English version of the ten-volume Theologisches Wörterbuch zum Neuen Testament. It provides concise theological and linguistic analysis of…"
-          },
-          {
-            "title": "Theological Dictionary of the New Testament (Abridged) - StudioOneEditions",
-            "type": "Dictionary",
-            "extension": ".graphe",
-            "path": "English/Dictionaries/TDNT [D] - StudioOneEditions.graphe",
-            "author": "Gerhard Kittel",
-            "publisher": "William B. Eerdmans Publishing Company",
-            "summary": "The Theological Dictionary of the New Testament (Abridged), edited by Gerhard Kittel and Gerhard Friedrich and abridged by Geoffrey W. Bromiley, is a condensed one-volume edition of the ten-volume reference work on the Greek vocabulary of the New Testament. It provides concise theological and…"
           },
           {
             "title": "Theological Wordbook of the Old Testament - StudioOneEditions",
@@ -14207,7 +14104,9 @@
             "title": "The Interlinear English-Greek New Testament (ESV and Tyndale House GNT) - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
-            "path": "English (United States)/Bibles/iESVTH+ - StudioOneEditions.graphe"
+            "path": "English (United States)/Bibles/iESVTH+ - StudioOneEditions.graphe",
+            "author": "Dirk Jongkind, Peter Williams",
+            "summary": "This module contains an interlinear English-Greek New Testament of 27 books. It pairs the English Standard Version with the Greek New Testament produced at Tyndale House, Cambridge, edited by Dirk Jongkind and Peter Williams. Each English word or phrase is followed by the Greek word behind it…"
           },
           {
             "title": "The Kingdom New Testament: A Contemporary Translation - StudioOneEditions",
@@ -14350,15 +14249,6 @@
             "path": "English (United States)/Bibles/TNIV - StudioOneEditions.graphe",
             "publisher": "International Bible Society",
             "summary": "Today's New International Version (TNIV) is an English Bible translation produced by the Committee on Bible Translation and published by the International Bible Society and Zondervan. It was designed as an update to the New International Version, using gender-inclusive language and drawing on more…"
-          },
-          {
-            "title": "Translation for Translators - StudioOneEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "English (United States)/Bibles/t4t [B] - StudioOneEditions.graphe",
-            "author": "Ellis W. Deibler, Jr.",
-            "publisher": "Ellis W. Deibler, Jr.",
-            "summary": "Translation for Translators (T4T) is an English Bible translation prepared by Ellis W. Deibler, Jr. as a tool for Bible translators. It makes implied information explicit within the text so that translators working into other languages can more readily identify the meaning intended by each passage.…"
           },
           {
             "title": "Tree of Life Version - StudioOneEditions",
@@ -25823,31 +25713,6 @@
       }
     },
     {
-      "language": "Maru",
-      "categories": {
-        "Bibles": [
-          {
-            "title": "Lhaovo Common Language Bible - StudioOneEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Maru/Bibles/MHXB'09 [B] - StudioOneEditions.graphe",
-            "publisher": "Bible Society of Myanmar",
-            "summary": "The Lhaovo Common Language Bible (also known as the Maru Common Language Bible) is a translation of the whole Bible into Lhaovo (Lhao Vo), a Tibeto-Burman language spoken primarily in Myanmar. It was produced under the auspices of the Bible Society of Myanmar and published in 2009."
-          }
-        ],
-        "Commentaries": [
-          {
-            "title": "Lhaovo Common Language Bible Marginal Notes - StudioOneEditions",
-            "type": "Commentary",
-            "extension": ".graphe",
-            "path": "Maru/Commentaries/MHXB'09 [C] - StudioOneEditions.graphe",
-            "publisher": "Bible Society of Myanmar",
-            "summary": "The Lhaovo Common Language Bible (Maru — Lhao Vo) is a translation of the Bible into Lhaovo, a Tibeto-Burman language spoken in Myanmar. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering notes on 3 Old Testament…"
-          }
-        ]
-      }
-    },
-    {
       "language": "Masaaba",
       "categories": {
         "Bibles": [
@@ -30107,14 +29972,6 @@
             "summary": "The Bible in Polish, the Catholic Millennium Bible (Biblia Tysiąclecia), fourth edition, from Pallottinum. The module holds all 66 books and the deuterocanonical books."
           },
           {
-            "title": "Biblia Tysiąclecia II, 1971 - StudioOneEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Polish/Bibles/BT'71 - StudioOneEditions.graphe",
-            "publisher": "Pallottinum",
-            "summary": "Biblia Tysiąclecia (\"Millennium Bible\") is a Polish Catholic translation of the whole Bible, comprising all 66 canonical books, produced under the auspices of the Benedictines of Tyniec and published by Pallottinum. The second edition, issued in 1971, revised the text of the first edition to bring…"
-          },
-          {
             "title": "Biblia Tysiąclecia III, 1976 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -33470,9 +33327,9 @@
             "type": "Bible",
             "extension": ".graphe",
             "path": "Russian/Bibles/VinLXX+ [B] - StudioOneEditions.graphe",
-            "author": "Евгений Винокуров",
-            "publisher": "Евгений Винокуров",
-            "summary": "This module contains a Russian literary translation of the Old Testament from the Greek Septuagint (LXX), prepared by Evgeny Vinokurov. The translation is derived from an interlinear also produced by the same author, with each Russian word linked to its corresponding Greek source word by Strong's…"
+            "author": "Алексей Винокуров",
+            "publisher": "Алексей Винокуров",
+            "summary": "This module contains a Russian literary translation of the Old Testament from the Greek Septuagint (LXX), prepared by Alexey Vinokurov. The translation is derived from an interlinear also produced by the same author, with each Russian word linked to its corresponding Greek source word by Strong's…"
           },
           {
             "title": "Научные переводы Ветхого Завета",
@@ -34197,9 +34054,9 @@
             "type": "Commentary",
             "extension": ".graphe",
             "path": "Russian/Commentaries/VinLXX+ [C] - StudioOneEditions.graphe",
-            "author": "Михаил Винокуров",
-            "publisher": "Михаил Винокуров",
-            "summary": "This module contains the marginal notes of the Russian literary translation of the Old Testament from the Greek Septuagint (LXX) by Mikhail Vinokurov (Литературный перевод Ветхого Завета с греческого, Винокуров). The notes provide alternative renderings and variant readings for the translated text…"
+            "author": "Алексей Винокуров",
+            "publisher": "Алексей Винокуров",
+            "summary": "This module contains the marginal notes of the Russian literary translation of the Old Testament from the Greek Septuagint (LXX) by Alexey Vinokurov (Литературный перевод Ветхого Завета с греческого, Винокуров). The notes provide alternative renderings and variant readings for the translated text…"
           },
           {
             "title": "Мень. Читая Апокалипсис",
@@ -39933,14 +39790,6 @@
             "path": "Tajik/Bibles/TgNT [B] - StudioOneEditions.graphe",
             "publisher": "Missionswerk Friedensstimme",
             "summary": "Инҷил – Аҳди Нав is a Tajik-language New Testament, containing all 27 books of the New Testament in the Tajik language using Cyrillic script. It was published by Missionswerk Friedensstimme, a German Christian mission organisation based in Marienheide, Germany."
-          },
-          {
-            "title": "Китоби Мукаддас Ахди Чадид, 1993 - StudioOneEditions",
-            "type": "Bible",
-            "extension": ".graphe",
-            "path": "Tajik/Bibles/TJNT - StudioOneEditions.graphe",
-            "publisher": "Institute for Bible Translation",
-            "summary": "Китоби Мукаддас Ахди Чадид (Holy Scripture: New Testament) is a Tajik-language translation of the New Testament in Cyrillic script, published in 1993. It contains all 27 books of the New Testament in the Tajik language as spoken in Tajikistan and neighbouring regions."
           },
           {
             "title": "Китоби Муқаддас 1992, 2016 - StudioOneEditions",
