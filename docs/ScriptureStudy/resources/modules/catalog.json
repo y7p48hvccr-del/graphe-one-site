@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T19:32:08.314805",
+  "generated": "2027-01-01T22:23:43.463575",
   "source": "r2:modules-studioeditions/GrapheModules/",
   "languages": [
     {
@@ -1309,6 +1309,15 @@
             "author": "Michael W. Holmes",
             "publisher": "Society of Biblical Literature and Logos Bible Software",
             "summary": "The Greek New Testament: SBL Edition (SBLGNT) is a critical edition of the Greek New Testament edited by Michael W. Holmes, containing all 27 books of the New Testament in Koine Greek. Holmes drew on a wide range of manuscript evidence and earlier critical editions to establish the text, and the…"
+          },
+          {
+            "title": "The Interlinear Greek-English New Testament (Tyndale House GNT and ESV) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ancient Greek/Bibles/iTHESV+ - StudioOneEditions.graphe",
+            "author": "Dirk Jongkind, Peter Williams",
+            "publisher": "Crossway",
+            "summary": "This module contains an interlinear Greek-English New Testament pairing the Tyndale House Greek New Testament with the English Standard Version. For each Greek word it supplies the Strong's number, morphological parsing, transliteration, and an English gloss drawn from the ESV. The Tyndale House…"
           },
           {
             "title": "The New Testament in the Original Greek - StudioGraphēEditions",
@@ -7139,6 +7148,31 @@
       }
     },
     {
+      "language": "Chopi",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Bhiblia Yo Sawuleka - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Chopi/Bibles/CCEB'16 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society in Mozambique",
+            "summary": "Bhiblia Yo Sawuleka is a complete translation of the Bible into Txitxopi (Chopi), a Bantu language spoken in southern Mozambique. It contains all 66 books of the Old and New Testaments. The translation was produced under the auspices of the Bible Society in Mozambique and published in 2016."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Bhiblia Yo Sawuleka Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Chopi/Commentaries/CCEB'16 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society in Mozambique",
+            "summary": "The Bhiblia Yo Sawuleka (A Bíblia em Txitxopi) is the Chopi-language Bible published by the Bible Society in Mozambique. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering all 39 books of the Old Testament and all…"
+          }
+        ]
+      }
+    },
+    {
       "language": "Chothe Naga",
       "categories": {
         "Bibles": [
@@ -8033,6 +8067,31 @@
             "extension": ".graphe",
             "path": "Czech/Lexicons/Řecko-český slovník prof. Tichého.graphe",
             "summary": "The Greek-Czech dictionary of the New Testament by Professor Tichý, with Strong's numbers added by Martin Volný. It has about 5,500 entries."
+          }
+        ]
+      }
+    },
+    {
+      "language": "DAGARA, NORTHERN",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "A SƐB-SÕW - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "DAGARA, NORTHERN/Bibles/DGID'13 [B] - StudioOneEditions.graphe",
+            "publisher": "Alliance Biblique du Burkina Faso",
+            "summary": "A SƐB-SÕW is a Bible translation in Dagara, published by the Bible Society of Burkina Faso. The module contains the complete New Testament (27 books), 38 of the 39 Old Testament books, and 7 deuterocanonical books."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "A SƐB-SÕW Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "DAGARA, NORTHERN/Commentaries/DGID'13 [C] - StudioOneEditions.graphe",
+            "publisher": "Alliance Biblique du Burkina Faso",
+            "summary": "A SƐB-SÕW (La Bible en Dagara) is a translation of the Bible into Dagara, Northern (Dagra), published by the Bible Society of Burkina Faso in 2013. This module contains the marginal notes, alternative readings, and cross-references that accompany the translation, covering 38 of the 39 Old Testament…"
           }
         ]
       }
@@ -9352,6 +9411,15 @@
             "title": "A Faithful Version Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
+            "path": "English/Commentaries/AFV'20 - StudioOneEditions.graphe",
+            "author": "Fred R. Coulter",
+            "publisher": "York Publishing Company",
+            "summary": "A Faithful Version Marginal Notes contains the footnotes, alternative readings, and marginal cross-references accompanying the A Faithful Version (AFV) of the Bible, translated by Fred R. Coulter. The notes cover 25 of the 39 Old Testament books and 19 of the 27 New Testament books. They include…"
+          },
+          {
+            "title": "A Faithful Version Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
             "path": "English/Commentaries/AFV'20 [C] - StudioOneEditions.graphe",
             "author": "Fred R. Coulter",
             "publisher": "York Publishing Company",
@@ -9810,6 +9878,14 @@
             "summary": "The Concordant Commentary on the New Testament is a verse-by-verse commentary on all twenty-seven books of the New Testament, written by Adolph Ernst Knoch and published posthumously by Concordant Publishing Concern in 1968. It reflects the distinctive exegetical and theological approach of the…"
           },
           {
+            "title": "Contemporary English Version Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/CEV'95 [C2] - StudioOneEditions.graphe",
+            "publisher": "American Bible Society",
+            "summary": "The Contemporary English Version (CEV) Marginal Notes contain the footnotes, alternative readings, and cross-references accompanying the CEV Bible translation published in 1995. These notes cover all 39 books of the Old Testament and all 27 books of the New Testament. They provide textual…"
+          },
+          {
             "title": "Contemporary English Version with Apocrypha, 2006 Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -9874,6 +9950,15 @@
             "title": "Disciples' Literal New Testament Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
+            "path": "English/Commentaries/DLNT - StudioOneEditions.graphe",
+            "author": "Michael J. Magill",
+            "publisher": "Reyma Publishing",
+            "summary": "The Disciples' Literal New Testament (DLNT), translated by Michael J. Magill and published by Reyma Publishing, is a translation of the New Testament aimed at rendering the Greek text with close attention to the writing style and literary features of the ancient authors. This module contains the…"
+          },
+          {
+            "title": "Disciples' Literal New Testament Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
             "path": "English/Commentaries/DLNT [C] - StudioOneEditions.graphe",
             "author": "Michael J. Magill",
             "publisher": "Reyma Publishing",
@@ -9911,6 +9996,14 @@
             "author": "Eep Talstra Centre for Bible and Computer (ETCBC)",
             "publisher": "Vrije Universiteit Amsterdam",
             "summary": "The ETCBC Hebrew Bible dataset provides the full text of the Hebrew Bible (Biblia Hebraica Stuttgartensia, 5th edition) with detailed linguistic annotations. Each word is tagged with morphology, transliteration, and lexical gloss, and each clause is analysed for syntactic type and function. This…"
+          },
+          {
+            "title": "ETCBC data on Hebrew bible (BHS, 5th ed.) - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/EDHBB5E [C] - StudioOneEditions.graphe",
+            "author": "Eep Talstra Centre for Bible and Computer",
+            "summary": "This module contains the ETCBC (Eep Talstra Centre for Bible and Computer) linguistic database of the Hebrew Bible (BHS, 5th edition), version 4c, covering all 39 books of the Old Testament. It provides detailed morphological, syntactic, and clause-level annotations for every word and phrase in the…"
           },
           {
             "title": "Easy-to-Read Version Marginal Notes - StudioOneEditions",
@@ -9980,6 +10073,15 @@
             "author": "Gary H. Everett",
             "publisher": "Gary H. Everett",
             "summary": "Everett's Study Notes on the Holy Scriptures is a multi-volume commentary by Gary H. Everett covering all 39 books of the Old Testament and all 27 books of the New Testament. The work offers detailed expository and theological notes intended to illuminate the biblical text for students and teachers…"
+          },
+          {
+            "title": "Everett's Study Notes on the Holy Scriptures - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/ESNHS [C] - StudioOneEditions.graphe",
+            "author": "Gary H. Everett",
+            "publisher": "Gary H. Everett",
+            "summary": "Everett's Study Notes on the Holy Scriptures is a multi-volume commentary by Gary H. Everett covering all 66 books of the Old and New Testaments. The work approaches Scripture from a verse-by-verse and thematic standpoint, with extended introductory and expository notes on each book. It was issued…"
           },
           {
             "title": "Exposition of the Entire Bible - StudioOneEditions",
@@ -10088,6 +10190,14 @@
             "author": "Dr. Jonathan Gallagher",
             "publisher": "Free Bible Ministry",
             "summary": "The Free Bible Version New Testament Marginal Notes contains the footnotes, alternative readings, and cross-references accompanying the Free Bible Version New Testament, a modern English translation produced by Free Bible Ministry. The notes cover all 27 books of the New Testament and one Old…"
+          },
+          {
+            "title": "GOD'S WORD Translation Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English/Commentaries/GW'20 - StudioOneEditions.graphe",
+            "publisher": "God's Word to the Nations Mission Society",
+            "summary": "This module contains the marginal notes of the GOD'S WORD Translation (GW), including footnotes, alternative readings, and cross-references as printed in the 2020 edition. The notes accompany the complete Protestant canon, covering all 39 Old Testament books and all 27 New Testament books. They…"
           },
           {
             "title": "GOD'S WORD Translation Marginal Notes - StudioOneEditions",
@@ -11420,6 +11530,15 @@
             "title": "Wycliffe Bible Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
+            "path": "English/Commentaries/WYC'2014 [C2] - StudioOneEditions.graphe",
+            "author": "Terence P. Noble",
+            "publisher": "Terence P. Noble",
+            "summary": "This module contains the marginal notes, alternative readings, and explanatory footnotes accompanying Terence P. Noble's modern-spelling edition of the Wycliffe Bible, a rendering of the 14th-century Middle English translation associated with John Wycliffe and John Purvey. The notes cover 29 of the…"
+          },
+          {
+            "title": "Wycliffe Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
             "path": "English/Commentaries/WYC'2014 [C] - StudioOneEditions.graphe",
             "author": "Terence P. Noble",
             "publisher": "Terence P. Noble",
@@ -11704,6 +11823,14 @@
             "author": "F. B. Meyer",
             "publisher": "Marshall, Morgan & Scott",
             "summary": "Our Daily Walk is a classic daily devotional by Frederick Brotherton Meyer (1847–1929), a prominent British Baptist pastor and evangelist closely associated with the Keswick Convention holiness movement. The work provides 366 daily readings — one for each day of the year including leap years — drawing on Scripture to guide believers toward a deeper, more consecrated Christian life. Each entry pairs a key biblical text with practical, spiritually warm exposition designed to encourage personal holiness, faith, and intimate fellowship with Christ. Meyer's devotional writings are prized for their pastoral warmth, accessibility, and their consistent emphasis on the believer's moment-by-moment dependence on the Holy Spirit. This volume remains a valued resource for personal devotion and for understanding the late-nineteenth and early-twentieth century evangelical piety tradition."
+          },
+          {
+            "title": "Sample-Journal - StudioOneEditions",
+            "type": "Devotional",
+            "extension": ".graphe",
+            "path": "English/Devotionals/Yu - StudioOneEditions.graphe",
+            "author": "Jomin Yu",
+            "summary": "It contains 26 devotional entries drawing on scriptural passages, including from Proverbs, to explore themes of wisdom, correction, and spiritual seeking."
           },
           {
             "title": "The Bent-Knee Time, Samuel Dickey Gordondescription",
@@ -12362,6 +12489,15 @@
             "summary": "The New Unger's Bible Dictionary is a comprehensive Bible dictionary containing 6,614 entries covering persons, places, objects, and concepts found in Scripture. It was originally compiled by Merrill F. Unger and subsequently revised and updated under the editorship of R. K. Harrison, with Howard…"
           },
           {
+            "title": "The New Unger's Bible Dictionary - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/NUBD [D] - StudioOneEditions.graphe",
+            "author": "Merrill F. Unger",
+            "publisher": "Moody Press",
+            "summary": "The New Unger's Bible Dictionary is a comprehensive English-language Bible dictionary originally compiled by Merrill F. Unger and revised and updated under the editorship of R. K. Harrison, with Howard F. Vos and Cyril J. Barber as contributing editors. It defines and clarifies names, places…"
+          },
+          {
             "title": "The Popular Cyclopedia of Biblical Literature - StudioOneEditions",
             "type": "Dictionary",
             "extension": ".graphe",
@@ -12394,6 +12530,15 @@
             "author": "Gerhard Kittel",
             "publisher": "Wm. B. Eerdmans Publishing Co.",
             "summary": "The Theological Dictionary of the New Testament (Abridged), edited by Gerhard Kittel and Gerhard Friedrich and abridged by Geoffrey W. Bromiley, is a condensed English version of the ten-volume Theologisches Wörterbuch zum Neuen Testament. It provides concise theological and linguistic analysis of…"
+          },
+          {
+            "title": "Theological Dictionary of the New Testament (Abridged) - StudioOneEditions",
+            "type": "Dictionary",
+            "extension": ".graphe",
+            "path": "English/Dictionaries/TDNT [D] - StudioOneEditions.graphe",
+            "author": "Gerhard Kittel",
+            "publisher": "William B. Eerdmans Publishing Company",
+            "summary": "The Theological Dictionary of the New Testament (Abridged), edited by Gerhard Kittel and Gerhard Friedrich and abridged by Geoffrey W. Bromiley, is a condensed one-volume edition of the ten-volume reference work on the Greek vocabulary of the New Testament. It provides concise theological and…"
           },
           {
             "title": "Theological Wordbook of the Old Testament - StudioOneEditions",
@@ -13003,6 +13148,22 @@
             "summary": "The American Standard Version was published in 1901 and is in the public domain in the United States. Applying Strong's to the text was done as part of the \"Cross Word Project\" and is copyright Wade Maxfield and released by him for any purpose."
           },
           {
+            "title": "Amplified Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/AMP [B] - StudioOneEditions.graphe",
+            "publisher": "The Lockman Foundation",
+            "summary": "The Amplified Bible is an English translation produced by The Lockman Foundation that expands on key words and phrases by inserting explanatory words and synonyms within brackets, enabling readers to grasp the fuller shades of meaning present in the original biblical languages. This module contains…"
+          },
+          {
+            "title": "Amplified Bible, Classic Edition - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/AMPC [B] - StudioOneEditions.graphe",
+            "publisher": "The Lockman Foundation",
+            "summary": "The Amplified Bible, Classic Edition is an English translation of the whole Bible produced by The Lockman Foundation. It employs an amplification method that inserts explanatory words and phrases in parentheses and brackets within the text to bring out shades of meaning present in the original…"
+          },
+          {
             "title": "An Understandable Version - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -13194,6 +13355,14 @@
             "path": "English (United States)/Bibles/EasyEnglish Bible.graphe",
             "publisher": "Wycliffe Associates (UK)",
             "summary": "The EasyEnglish Bible is a simplified English translation of the entire Bible produced by Wycliffe Associates (UK), designed to be accessible to readers with a limited English vocabulary of approximately 1,200 words. It aims to make Scripture understandable for those with learning difficulties, non-native English speakers, and new readers, using short sentences and straightforward language while remaining faithful to the original texts. The translation covers all 66 canonical books of the Old and New Testaments and is accompanied by explanatory notes in many editions. Its plain-language approach makes it a valuable tool for literacy programmes, mission contexts, and Bible study with less confident readers. The EasyEnglish project also produced commentaries and study helps in the same controlled vocabulary style."
+          },
+          {
+            "title": "EasyEnglish Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/Easy [B] - StudioOneEditions.graphe",
+            "publisher": "MissionAssist",
+            "summary": "The EasyEnglish Bible is a translation of the Bible into simplified English, produced by MissionAssist, designed to be accessible to readers with limited English literacy or learning difficulties. This module contains the whole New Testament, comprising 27 books. The translation uses a controlled…"
           },
           {
             "title": "English Jubilee 2000 Bible",
@@ -13602,6 +13771,14 @@
             "summary": "The New American Standard Bible (NASB) is an English translation of the Bible produced by The Lockman Foundation, a non-profit organisation based in La Habra, California. It aims for a formal equivalence (word-for-word) approach to translation, rendering the Hebrew, Aramaic, and Greek source texts…"
           },
           {
+            "title": "New American Standard Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/NASU [B] - StudioOneEditions.graphe",
+            "publisher": "The Lockman Foundation",
+            "summary": "The New American Standard Bible (NASB) is an English translation of the Bible produced by The Lockman Foundation, aiming for a literal, word-for-word rendering of the original Hebrew, Aramaic, and Greek texts. This module contains the complete Bible in 66 books. The 1995 edition represented a…"
+          },
+          {
             "title": "New Century Version - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -13984,6 +14161,14 @@
             "summary": "The New Testament in the English translation of John Nelson Darby, from the Darby Bible of 1890. The module holds the 27 New Testament books and no Old Testament."
           },
           {
+            "title": "The ESV Global Study Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/ESVGSB [B] - StudioOneEditions.graphe",
+            "publisher": "Crossway",
+            "summary": "The ESV Global Study Bible is a study Bible presenting the English Standard Version text with notes and resources designed for a global Christian readership. It was produced by Crossway and draws on contributions from scholars and church leaders from around the world. The study notes are intended…"
+          },
+          {
             "title": "The Eastern/Greek Orthodox Bible New Testament - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -14017,6 +14202,12 @@
             "author": "William Baxter Godbey",
             "publisher": "God's Revivalist Office",
             "summary": "The Godbey New Testament is a translation of the Greek New Testament completed by William Baxter Godbey (1833–1920), a prominent American holiness evangelist and scholar. First published in 1902, it reflects Godbey's deep commitment to Wesleyan-Arminian theology and the holiness movement, with translation choices shaped by his theological convictions, particularly regarding sanctification. The translation is noted for its literal rendering of the Greek text and its idiosyncratic yet earnest attempts to convey the original meaning to a popular audience. It has been studied by historians of the American holiness movement as a window into late nineteenth- and early twentieth-century evangelical biblical interpretation."
+          },
+          {
+            "title": "The Interlinear English-Greek New Testament (ESV and Tyndale House GNT) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/iESVTH+ - StudioOneEditions.graphe"
           },
           {
             "title": "The Kingdom New Testament: A Contemporary Translation - StudioOneEditions",
@@ -14159,6 +14350,15 @@
             "path": "English (United States)/Bibles/TNIV - StudioOneEditions.graphe",
             "publisher": "International Bible Society",
             "summary": "Today's New International Version (TNIV) is an English Bible translation produced by the Committee on Bible Translation and published by the International Bible Society and Zondervan. It was designed as an update to the New International Version, using gender-inclusive language and drawing on more…"
+          },
+          {
+            "title": "Translation for Translators - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "English (United States)/Bibles/t4t [B] - StudioOneEditions.graphe",
+            "author": "Ellis W. Deibler, Jr.",
+            "publisher": "Ellis W. Deibler, Jr.",
+            "summary": "Translation for Translators (T4T) is an English Bible translation prepared by Ellis W. Deibler, Jr. as a tool for Bible translators. It makes implied information explicit within the text so that translators working into other languages can more readily identify the meaning intended by each passage.…"
           },
           {
             "title": "Tree of Life Version - StudioOneEditions",
@@ -14339,6 +14539,40 @@
             "path": "English (United States)/Bibles/unfoldingWord Simplified Text, UST.graphe",
             "publisher": "unfoldingWord",
             "summary": "The unfoldingWord Simplified Text (UST) is an open-licensed English Bible translation produced by unfoldingWord, designed to make the meaning of the biblical text as clear and accessible as possible through natural, simplified language. Unlike formal-equivalence translations, the UST prioritises clarity of meaning over structural correspondence to the original Hebrew and Greek, making implicit information explicit and removing figures of speech that might obscure meaning in translation. It is intended primarily as a translation resource to help Bible translators worldwide understand the meaning of the text before rendering it into their target languages. The UST is part of a suite of open-licensed translation tools developed by unfoldingWord, complementing the unfoldingWord Literal Text (ULT) which adheres more closely to the form of the original languages. All content is released under a Creative Commons licence, making it freely available for use in Bible translation projects globally."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Amplified Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English (United States)/Commentaries/AMP [C] - StudioOneEditions.graphe",
+            "publisher": "Zondervan",
+            "summary": "The Amplified Bible Marginal Notes contain the footnotes, alternative readings, and explanatory notes accompanying the Amplified Bible translation. These notes clarify word meanings, explain textual alternatives, and provide background on Hebrew and Greek terms throughout both the Old and New…"
+          },
+          {
+            "title": "Amplified Bible, Classic Edition Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English (United States)/Commentaries/AMPC [C] - StudioOneEditions.graphe",
+            "publisher": "The Lockman Foundation",
+            "summary": "The Amplified Bible, Classic Edition Marginal Notes contains the footnotes, alternative readings, and cross-references printed in the margins of the Amplified Bible, Classic Edition. These notes include textual variant notices, lexical citations from scholars such as Joseph Thayer, Hermann Cremer…"
+          },
+          {
+            "title": "ESV Global Study Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English (United States)/Commentaries/ESVGSB [C] - StudioOneEditions.graphe",
+            "publisher": "Crossway",
+            "summary": "The ESV Global Study Bible Marginal Notes contains the study notes, introductions, timelines, and annotations from the ESV Global Study Bible, covering all 39 Old Testament books and all 27 New Testament books. The notes were designed to provide globally accessible biblical exposition accompanying…"
+          },
+          {
+            "title": "EasyEnglish Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "English (United States)/Commentaries/Easy [C] - StudioOneEditions.graphe",
+            "publisher": "MissionAssist",
+            "summary": "The EasyEnglish Bible Marginal Notes contain the footnotes, alternative readings, and explanatory marginal notes accompanying the EasyEnglish Bible translation produced by MissionAssist. The notes cover all 27 books of the New Testament. EasyEnglish is designed to be accessible to readers with…"
           }
         ]
       }
@@ -14688,6 +14922,79 @@
       }
     },
     {
+      "language": "Fijian",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "AI VOLA TABU - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fijian/Bibles/FIJB1864 - StudioOneEditions.graphe",
+            "publisher": "British and Foreign Bible Society",
+            "summary": "Ai Vola Tabu is the first complete Bible in the Fijian language (Vosa Vakaviti), containing the Old and New Testaments in all 66 books. It was published by the British and Foreign Bible Society in 1864."
+          },
+          {
+            "title": "Ai Vola Tabu (Vakadewa Makawa Vakavoutaki 2021) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fijian/Bibles/FJRV'21 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Fijian Revised Version 2021, known in Fijian as Ai Vola Tabu (Vakadewa Makawa Vakavoutaki 2021), is a revision of the Fijian Bible in the Vosa Vakaviti language. It contains the complete Christian scriptures, comprising all 66 books of the Old and New Testaments. The revision was produced under…"
+          },
+          {
+            "title": "Ai Vola Tabu Ena Vakavakadewa Vou - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fijian/Bibles/FJNV'12 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Fijian New Version (Ai Vola Tabu Ena Vakavakadewa Vou) is a revised Fijian-language translation of the whole Bible, comprising all 66 books of the Old and New Testaments. It was produced under the auspices of the Bible Society of the South Pacific and represents a contemporary rendering of…"
+          },
+          {
+            "title": "Vakavakadewa Makawa - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fijian/Bibles/FJOV'74 - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Vakavakadewa Makawa is the traditional (old version) Fijian Bible, containing the complete Old and New Testaments in the Fijian language. It was published by the Bible Society of the South Pacific and has served as the standard Fijian-language Scripture text for many years."
+          },
+          {
+            "title": "Vakavakadewa Vou kei na iVola tale eso - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fijian/Bibles/FJNV'12D [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Fijian New Version (Vakavakadewa Vou kei na iVola tale eso) is a complete Fijian-language Bible comprising all 66 canonical books together with 11 deuterocanonical books. It was produced and published by the Bible Society of the South Pacific and released in 2012."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Ai Vola Tabu (Vakadewa Makawa Vakavoutaki 2021) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Fijian/Commentaries/FJRV'21 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Ai Vola Tabu (Vakadewa Makawa Vakavoutaki 2021) Marginal Notes are the footnotes, alternative readings, and cross-references accompanying the Fijian Revised Version 2021, a Fijian-language revision of the Bible published by the Bible Society of the South Pacific. The module contains notes…"
+          },
+          {
+            "title": "Ai Vola Tabu Ena Vakavakadewa Vou Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Fijian/Commentaries/FJNV'12 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Fijian New Version (Ai Vola Tabu Ena Vakavakadewa Vou) is a Fijian-language Bible translation produced by the Bible Society of the South Pacific. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of the 2012 revised edition. It covers…"
+          },
+          {
+            "title": "Vakavakadewa Vou kei na iVola tale eso Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Fijian/Commentaries/FJNV'12D [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of the South Pacific",
+            "summary": "The Fijian New Version (Vakavakadewa Vou kei na iVola tale eso) is a Fijian-language Bible translation including the Deuterocanonical books, published by the Bible Society of the South Pacific. This module contains the marginal notes, alternative readings, and cross-references found in the…"
+          }
+        ]
+      }
+    },
+    {
       "language": "Filipino",
       "categories": {
         "Bibles": [
@@ -14728,6 +15035,14 @@
             "extension": ".graphe",
             "path": "Filipino/Bibles/Ang Dating Biblia, 1905.graphe",
             "summary": "The Ang Dating Biblia of 1905, the classic Protestant Bible in Tagalog, from the Philippine Bible Society. The module holds all 66 books."
+          },
+          {
+            "title": "Ang Salita ng Dios, 2015 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Filipino/Bibles/ASND [B] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "Ang Salita ng Dios is a contemporary Tagalog translation of the whole Bible, comprising all 66 canonical books of the Old and New Testaments. It is published by Biblica, Inc. and aims to render the scriptures in natural, accessible modern Tagalog for Filipino readers."
           },
           {
             "title": "Biblica Open Ang Salita ng Diyos, 2025 - StudioOneEditions",
@@ -14803,6 +15118,14 @@
             "path": "Filipino/Commentaries/AB'2001 - StudioOneEditions.graphe",
             "publisher": "Philippine Bible Society",
             "summary": "Ang Biblia (2001) is a Tagalog translation of the Bible published by the Philippine Bible Society. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering all 39 Old Testament books and all 27 New Testament books."
+          },
+          {
+            "title": "Ang Salita ng Dios, 2015 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Filipino/Commentaries/ASND [C] - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "Ang Salita ng Dios (ASD) is a contemporary Tagalog Bible translation published by Biblica, Inc. This module contains the marginal notes of the 2015 edition, including footnotes, alternative readings, and cross-references covering all 39 Old Testament books and all 27 New Testament books."
           },
           {
             "title": "Biblica Open Ang Salita ng Diyos, 2025 Marginal Notes - StudioOneEditions",
@@ -15131,6 +15454,20 @@
       }
     },
     {
+      "language": "Fore",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Fore New Testament - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Fore/Bibles/FOR - StudioOneEditions.graphe",
+            "summary": "The Fore New Testament is a translation of the complete New Testament into the Fore language (also written Fore), a Kainantu–Goroka language spoken in the Eastern Highlands Province of Papua New Guinea. It contains all 27 books of the New Testament."
+          }
+        ]
+      }
+    },
+    {
       "language": "French Français",
       "categories": {
         "Bibles": [
@@ -15212,6 +15549,14 @@
             "path": "French/Bibles/French Darby, 2006.graphe",
             "author": "John Nelson Darby",
             "summary": "The French Darby Bible is a translation of the Holy Scriptures into French produced by John Nelson Darby, the prominent Plymouth Brethren leader and theologian, originally published in the nineteenth century. Darby undertook translations of the Bible into multiple languages, including English, French, and German, with the aim of rendering the original Hebrew and Greek texts as literally and faithfully as possible. The French version is noted for its precise, word-for-word approach to translation, often preserving Hebraic and Greek idioms even at the cost of natural French style. It is highly valued among Brethren assemblies and serious Bible students in the French-speaking world for its fidelity to the original texts. The 2006 reference in the filename likely indicates a revised or digitised edition prepared for Bible software distribution in that year."
+          },
+          {
+            "title": "French Ostervald revision - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "French/Bibles/OSTr - StudioOneEditions.graphe",
+            "author": "Jean-Frédéric Ostervald",
+            "summary": "La Bible d'Ostervald is a French Protestant Bible translation produced by Jean-Frédéric Ostervald (1663–1747), a Reformed pastor from Neuchâtel, Switzerland, first published in 1744. This module contains a revised edition of that translation, covering all 66 books of the Bible. The translation…"
           },
           {
             "title": "King James Française",
@@ -16302,6 +16647,14 @@
             "summary": "Free Bible 2004 (FB2004) is a German-language Bible containing all 66 books of the Old and New Testaments, produced as a volunteer project to provide a freely usable German text. It appears to be a revision of the unrevised Elberfelder translation of 1905, a rendering known for its close, literal adherence to the Hebrew and Greek. The text is marked as a draft: it inserts the Hebrew divine names (Elohim, Adonaj, El and others) with German glosses such as \"Gott der Mächtige\". Inline notes give alternative renderings, literal meanings and original-language wording, for example \"tohu wabohu\" in Genesis 1:2. For students of Scripture it offers a literal German text with visible attention to the underlying Hebrew names and terms."
           },
           {
+            "title": "Gerlinger Altes Testament von J. Wieck, wortwörtlich, 2026 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/WieckAT'26 - StudioOneEditions.graphe",
+            "author": "J. Wieck",
+            "summary": "The Gerlinger Altes Testament by J. Wieck is a word-for-word (wortwörtlich) German translation of the Old Testament, covering all 39 books. It renders the Hebrew text with extreme literalness, reflecting morpheme-level correspondences in German, including hyphenated compound renderings and unusual…"
+          },
+          {
             "title": "German Textbibel AT, 1906",
             "type": "Bible",
             "extension": ".graphe",
@@ -16309,6 +16662,14 @@
             "author": "Emil Kautzsch",
             "publisher": "J. C. B. Mohr (Paul Siebeck)",
             "summary": "This module contains the Old Testament portion of the German Textbibel, comprising all 39 books of the Old Testament and no New Testament. The translation was produced by a team of German Old Testament scholars under the editorship of Emil Kautzsch and derives from his critical work \"Die Heilige Schrift des Alten Testaments\" (1894), issued in the Textbibel format from 1899. It aims at a philologically precise rendering of the Hebrew text in contemporary German, drawing on the textual criticism of its time rather than on the traditional Luther wording. This appears, for example, in Genesis 1:2, where it reads \"Finsternis lag auf dem Ozean\". For students of Scripture it is a useful witness to German academic Old Testament scholarship at the turn of the twentieth century and a literal comparison text alongside confessional translations."
+          },
+          {
+            "title": "Grünewald Bibel, 1924 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/Grun - StudioOneEditions.graphe",
+            "publisher": "Matthias-Grünewald-Verlag",
+            "summary": "The Grünewald Bibel is a German Bible translation published in 1924 by Matthias-Grünewald-Verlag of Mainz. It renders the biblical text in a literary German style characteristic of early twentieth-century Catholic Bible scholarship. This module contains all 66 books of the Bible. Die…"
           },
           {
             "title": "Jantzen NT",
@@ -16482,6 +16843,24 @@
             "extension": ".graphe",
             "path": "German/Bibles/Textbibel von Kautzsch und Weizsäcker.graphe",
             "summary": "The Textbibel, a German Bible translated by Emil Kautzsch and Carl Weizsäcker, in the edition of 1906. The module holds all 66 books."
+          },
+          {
+            "title": "Volxbibel 3.0 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/VLX3 - StudioOneEditions.graphe",
+            "author": "Martin Dreyer",
+            "publisher": "Martin Dreyer",
+            "summary": "The Volxbibel is a German-language rendering of the New Testament by Martin Dreyer, founder of the Jesus Freaks movement. Inspired by youth work at a youth centre in Cologne, Dreyer began translating biblical texts into the everyday colloquial language of young people. The complete New Testament in…"
+          },
+          {
+            "title": "Volxbibel 4.0 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "German/Bibles/VLX4 - StudioOneEditions.graphe",
+            "author": "Martin Dreyer",
+            "publisher": "Martin Dreyer",
+            "summary": "The Volxbibel is a German colloquial translation of the New Testament by Martin Dreyer, founder of the Jesus Freaks movement. Inspired by youth work at a youth centre in Cologne, Dreyer began rendering biblical texts into the everyday language of young people, completing the full New Testament in…"
           },
           {
             "title": "ZION-Bibel (Stand- 2023-06-21)",
@@ -17239,6 +17618,20 @@
             "extension": ".graphe",
             "path": "Greek/Other/Ancient Greek word forms.graphe",
             "summary": "A table of about 113,000 Ancient Greek word forms, filed under Greek, each matched to its dictionary form. It lets a reader tap a word in a Greek Bible text and find its lexicon entry."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Guambiano",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Tius Namun Waminchip - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Guambiano/Bibles/GUM - StudioOneEditions.graphe",
+            "summary": "Tius Namun Waminchip is a partial Bible translation in Guambiano (Misak), a language spoken by the Misak people of the Cauca department in southwestern Colombia. This module contains the complete New Testament (27 books) and one Old Testament book. The title translates roughly as \"God's Word\" or…"
           }
         ]
       }
@@ -19163,6 +19556,15 @@
       "categories": {
         "Bibles": [
           {
+            "title": "Alkitab Gratis untuk Semua - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Indonesian/Bibles/INDJG [B] - StudioOneEditions.graphe",
+            "author": "Jonathan Gallagher",
+            "publisher": "Free Bible Ministry, Inc.",
+            "summary": "Alkitab Gratis untuk Semua (\"Free Bible for All\") is an Indonesian New Testament translation authored by Dr Jonathan Gallagher and released by Free Bible Ministry, Inc. The module contains the complete New Testament in 27 books in Indonesian (Bahasa Indonesia). It is distributed under a Creative…"
+          },
+          {
             "title": "Alkitab Terjemahan Baru, 1974 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -19207,6 +19609,14 @@
             "path": "Indonesian/Bibles/INDN'04 [B] - StudioOneEditions.graphe",
             "publisher": "Lembaga Alkitab Indonesia",
             "summary": "Kitab Suci Injil dengan Catatan Studi (Indonesian New Testament Study Bible) is an Indonesian-language study edition of the New Testament published by the Indonesian Bible Society (Lembaga Alkitab Indonesia). It contains the complete New Testament in 27 books, presented with study notes. The text…"
+          },
+          {
+            "title": "Kitab Kehidupan - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Indonesian/Bibles/INDCB'25 - StudioOneEditions.graphe",
+            "publisher": "Biblica, Inc.",
+            "summary": "The Alkitab Kehidupan (Indonesian Contemporary Bible, Kitab Kehidupan) is an Indonesian-language New Testament translation published by Biblica, Inc. This module contains the complete New Testament in 27 books, rendered in contemporary Bahasa Indonesia for clarity and accessibility to modern…"
           },
           {
             "title": "Kitab Perjanjian Baru",
@@ -19254,9 +19664,26 @@
             "path": "Indonesian/Bibles/TSI'23 [B] - StudioOneEditions.graphe",
             "publisher": "Yayasan Alkitab Bahasa Kita dan Pioneer Bible Translators International",
             "summary": "The Terjemahan Sederhana Indonesia (TSI) is a plain-language Indonesian Bible translation produced by Yayasan Alkitab Bahasa Kita and Pioneer Bible Translators International. It aims to render the scriptures in clear, natural Indonesian accessible to contemporary readers. This module contains the…"
+          },
+          {
+            "title": "Terjemahan Sederhana Indonesia, 2017 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Indonesian/Bibles/TSI [B] - StudioOneEditions.graphe",
+            "publisher": "Yayasan Alkitab BahasaKita",
+            "summary": "Terjemahan Sederhana Indonesia (TSI) is an Indonesian-language New Testament translation produced by Yayasan Alkitab BahasaKita (The OurLanguage Bible Organization). It aims to render the biblical text in clear, natural, and accessible contemporary Indonesian. This module contains the complete New…"
           }
         ],
         "Commentaries": [
+          {
+            "title": "Alkitab Gratis untuk Semua Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Indonesian/Commentaries/INDJG [C] - StudioOneEditions.graphe",
+            "author": "Jonathan Gallagher",
+            "publisher": "Free Bible Ministry, Inc.",
+            "summary": "Alkitab Gratis untuk Semua (\"Free Bible for All\") is an Indonesian New Testament translation produced by Dr Jonathan Gallagher and published by Free Bible Ministry, Inc. This module contains the marginal notes, alternative readings, and explanatory footnotes accompanying that translation, covering…"
+          },
           {
             "title": "Alkitab Terjemahan Baru, 1974 Marginal Notes - StudioOneEditions",
             "type": "Commentary",
@@ -19325,6 +19752,14 @@
             "path": "Indonesian/Commentaries/TSI'23 [C] - StudioOneEditions.graphe",
             "publisher": "Yayasan Alkitab Bahasa Kita dan Pioneer Bible Translators International",
             "summary": "The Terjemahan Sederhana Indonesia (TSI), or Plain Indonesian Translation, is an Indonesian-language Bible translation produced by Yayasan Alkitab Bahasa Kita and Pioneer Bible Translators International. This module contains the marginal notes, alternative readings, and explanatory footnotes…"
+          },
+          {
+            "title": "Terjemahan Sederhana Indonesia, 2017 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Indonesian/Commentaries/TSI [C] - StudioOneEditions.graphe",
+            "publisher": "Yayasan Alkitab BahasaKita",
+            "summary": "Terjemahan Sederhana Indonesia (TSI) Marginal Notes contains the footnotes, alternative readings, and marginal notes accompanying the Terjemahan Sederhana Indonesia, a plain-language Indonesian Bible translation. This module covers the notes for all 27 books of the New Testament. The notes are in…"
           }
         ],
         "Dictionaries": [
@@ -21234,6 +21669,13 @@
             "extension": ".graphe",
             "path": "Kazakh/Bibles/Киелі кітап [B].graphe",
             "summary": "The Bible in Kazakh, from New Life Publications, 2010. The language is called Қазақша, Qazaqşa or قازاق ٴتىلى by its speakers. The module holds all 66 books."
+          },
+          {
+            "title": "Қазақ тіліндегі Библия, 2019 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Kazakh/Bibles/KTB - StudioOneEditions.graphe",
+            "summary": "Қазақ тіліндегі Библия (Kazakh Bible) is a translation of the complete Christian Bible — both Old and New Testaments, 66 books — into the Kazakh language. The 2019 edition was prepared by an editorial board that adopted the internationally recognised title «Библия» for the collection of books of…"
           },
           {
             "title": "Қазақ тіліндегі Библия, 2023 - StudioOneEditions",
@@ -23289,6 +23731,14 @@
             "summary": "The Glück Bible in Latvian, the translation made by Ernst Glück in the seventeenth century, in its eighth edition. The module holds all 66 books."
           },
           {
+            "title": "Glika Bībele 1. izdevums - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Latvian/Bibles/LG1 [B] - StudioOneEditions.graphe",
+            "author": "Ernst Glück",
+            "summary": "Glika Bībele (Glück Bible) is the first complete Bible translated into Latvian, made by the Lutheran pastor Ernst Glück (1654–1705) and published in 1694. This module contains the whole Bible in 66 books, presented in the archaic Latvian orthography of the original edition. The digital text is…"
+          },
+          {
             "title": "Jauna Pārstrādāta latviešu Bībele 2024 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -23352,6 +23802,15 @@
             "extension": ".graphe",
             "path": "Latvian/Commentaries/Glika Bībele 8. izdevums [C].graphe",
             "summary": "The notes that go with the Glück Bible in Latvian, the translation made by Ernst Glück in the seventeenth century, in its eighth edition. The module holds about 18,100 entries covering all 66 books, not the Bible text itself."
+          },
+          {
+            "title": "Glika Bībele 1. izdevums Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Latvian/Commentaries/LG1 [C] - StudioOneEditions.graphe",
+            "author": "Ernst Glück",
+            "publisher": "Latvijas Bībeles Savienība",
+            "summary": "Glika Bībele (Glück's Bible) is the first complete Bible translation into Latvian, made by the German Lutheran pastor Ernst Glück (1654–1705). This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of the first edition of that translation. The…"
           },
           {
             "title": "Ikdienas Bībeles studijas, Viljams Barklijs",
@@ -24831,6 +25290,14 @@
             "summary": "This module contains the New Testament (27 books) of the Malayalam Easy-to-Read Version (ERV-ML), a modern-language translation produced by the World Bible Translation Center, now part of Bible League International. The translation follows a meaning-based (dynamic equivalence) approach, using short sentences and simple everyday vocabulary to render the Greek text. It was designed for readers with limited literacy, new readers, children, and those for whom traditional Malayalam versions are difficult. For students of Scripture it serves as a clear, accessible companion to more formal Malayalam translations. This module does not include the Old Testament."
           },
           {
+            "title": "പി.ഒ. സി ബൈബിള്‍-മലയാളം - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Malayalam/Bibles/POC-ml [B] - StudioOneEditions.graphe",
+            "publisher": "Kerala Catholic Bishops' Council (KCBC)",
+            "summary": "The POC Bible (പി.ഒ.സി. ബൈബിൾ) is a Malayalam Catholic translation of the complete Bible prepared by the Bible Commission of the Kerala Catholic Bishops' Council (കെ.സി.ബി.സി. ബൈബിൾ കമ്മിഷൻ). The New Testament was first published in 1977 and the complete Bible, including the deuterocanonical books…"
+          },
+          {
             "title": "മലയാളം ബൈബിള്‍",
             "type": "Bible",
             "extension": ".graphe",
@@ -24869,6 +25336,14 @@
           }
         ],
         "Commentaries": [
+          {
+            "title": "പി.ഒ. സി ബൈബിള്‍-മലയാളം Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Malayalam/Commentaries/POC-ml [C] - StudioOneEditions.graphe",
+            "publisher": "Kerala Catholic Bishops' Conference Bible Commission",
+            "summary": "The P.O.C. Bible (പി.ഒ.സി. ബൈബിള്‍) is a Malayalam Catholic Bible translation prepared by the Kerala Catholic Bishops' Conference (K.C.B.C.) Bible Commission. This module contains the marginal notes, alternative readings, and explanatory footnotes of that translation. The notes discuss Hebrew and…"
+          },
           {
             "title": "മലയാളം ബൈബിള്‍",
             "type": "Commentary",
@@ -24991,6 +25466,31 @@
             "extension": ".graphe",
             "path": "Mamasa/Commentaries/Buku Masero Pa'dandi Bakaru [C].graphe",
             "summary": "The notes that go with the New Testament in Mamasa, a language of West Sulawesi, Indonesia, from the Indonesian Bible Society, 2011. The module holds 476 entries on 26 books, not the Bible text itself."
+          }
+        ]
+      }
+    },
+    {
+      "language": "Mambwe-Lungu",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Amazwi Yakwe Leza 2013 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Mambwe-Lungu/Bibles/MGRB'13 [B] - StudioOneEditions.graphe",
+            "publisher": "The Bible Society of Zambia",
+            "summary": "Amazwi Yakwe Leza is a complete translation of the Bible into Mambwe-Lungu, a Bantu language spoken in northeastern Zambia and neighbouring Tanzania. It contains all 66 books of the Old and New Testaments. The translation was published by The Bible Society of Zambia in 2013."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Amazwi Yakwe Leza 2013 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Mambwe-Lungu/Commentaries/MGRB'13 [C] - StudioOneEditions.graphe",
+            "publisher": "The Bible Society of Zambia",
+            "summary": "The Amazwi Yakwe Leza (\"Words of God\") is a Mambwe-Lungu Bible translation published by the Bible Society of Zambia in 2013. This module contains the marginal notes of that translation — including alternative readings, cross-references, and footnotes — covering all 39 books of the Old Testament and…"
           }
         ]
       }
@@ -25283,6 +25783,31 @@
       }
     },
     {
+      "language": "Maring Naga",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "KHYINGEI PU'TLOU (BSI) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Maring Naga/Bibles/NNGB'13 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of India",
+            "summary": "Khyingei Pu'tlou is the Maring Naga translation of the whole Bible, comprising all 66 books of the Old and New Testaments. It was produced and published by the Bible Society of India. The Maring Naga language is spoken primarily in Manipur, India."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "KHYINGEI PU'TLOU (BSI) Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Maring Naga/Commentaries/NNGB'13 [C] - StudioOneEditions.graphe",
+            "publisher": "The Bible Society of India",
+            "summary": "The Khyingei Pu'tlou (NNGB'13) is the Maring Naga Bible published by the Bible Society of India in 2013. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering all 39 Old Testament books and all 27 New Testament books."
+          }
+        ]
+      }
+    },
+    {
       "language": "Marshallese",
       "categories": {
         "Dictionaries": [
@@ -25293,6 +25818,31 @@
             "path": "Marshallese/Dictionaries/LDS-mh - StudioOneEditions.graphe",
             "publisher": "Intellectual Reserve, Inc.",
             "summary": "Mab Ko jān Baibōļ (\"Maps from the Bible\") is a dictionary module in Marshallese containing the Bible maps index that accompanies the LDS Marshallese scriptures. Its 372 entries identify and describe biblical places and regions keyed to the scripture maps, helping readers locate and understand…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Maru",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Lhaovo Common Language Bible - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Maru/Bibles/MHXB'09 [B] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Lhaovo Common Language Bible (also known as the Maru Common Language Bible) is a translation of the whole Bible into Lhaovo (Lhao Vo), a Tibeto-Burman language spoken primarily in Myanmar. It was produced under the auspices of the Bible Society of Myanmar and published in 2009."
+          }
+        ],
+        "Commentaries": [
+          {
+            "title": "Lhaovo Common Language Bible Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Maru/Commentaries/MHXB'09 [C] - StudioOneEditions.graphe",
+            "publisher": "Bible Society of Myanmar",
+            "summary": "The Lhaovo Common Language Bible (Maru — Lhao Vo) is a translation of the Bible into Lhaovo, a Tibeto-Burman language spoken in Myanmar. This module contains the marginal notes, alternative readings, and cross-references found in the footnotes of that translation, covering notes on 3 Old Testament…"
           }
         ]
       }
@@ -27317,6 +27867,21 @@
             "path": "Nigerian Fulfulde/Commentaries/FUVN'10 [C] - StudioOneEditions.graphe",
             "publisher": "Bible League",
             "summary": "This module contains the marginal notes, alternative readings, and cross-references of the Fulfulde Nigeria New Testament (Latin script), covering all 27 books of the New Testament. The translation was produced under the auspices of Wycliffe Bible Translators and published by Bible League. It is…"
+          }
+        ]
+      }
+    },
+    {
+      "language": "Nigerian Pidgin",
+      "categories": {
+        "Bibles": [
+          {
+            "title": "Holy Bible Nigerian Pidgin English - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Nigerian Pidgin/Bibles/PCMB'19 - StudioOneEditions.graphe",
+            "publisher": "Wycliffe Bible Translators, Inc.",
+            "summary": "The Holy Bible in Nigerian Pidgin English is a full translation of the Bible comprising all 66 canonical books. It was produced by the Nigerian Pidgin Translation Committee in cooperation with Wycliffe Bible Translators, Inc. Nigerian Pidgin is a widely spoken English-based creole across Nigeria…"
           }
         ]
       }
@@ -29542,6 +30107,14 @@
             "summary": "The Bible in Polish, the Catholic Millennium Bible (Biblia Tysiąclecia), fourth edition, from Pallottinum. The module holds all 66 books and the deuterocanonical books."
           },
           {
+            "title": "Biblia Tysiąclecia II, 1971 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Polish/Bibles/BT'71 - StudioOneEditions.graphe",
+            "publisher": "Pallottinum",
+            "summary": "Biblia Tysiąclecia (\"Millennium Bible\") is a Polish Catholic translation of the whole Bible, comprising all 66 canonical books, produced under the auspices of the Benedictines of Tyniec and published by Pallottinum. The second edition, issued in 1971, revised the text of the first edition to bring…"
+          },
+          {
             "title": "Biblia Tysiąclecia III, 1976 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -29757,6 +30330,14 @@
             "path": "Polish/Bibles/Przekład Józefa Kruszyńskiego ST, 1939.graphe",
             "author": "Józef Kruszyński",
             "summary": "A Polish translation of the Old Testament by Father Józef Kruszyński (1877–1953), Catholic biblical scholar and rector of the Catholic University of Lublin. It was published in Lublin in 1937–1939 and was made directly from the Hebrew text rather than from the Latin Vulgate, one of the first modern Polish Catholic versions to do so. This module contains the Old Testament only, in 39 books, with no New Testament. Its fairly literal rendering, as in \"utwierdzenie\" for the firmament in Genesis 1, makes it useful for comparison with the Wujek Bible and later Polish translations such as the Millennium Bible."
+          },
+          {
+            "title": "Przekład Nowego Świata, 1997 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Polish/Bibles/PNS1997 - StudioOneEditions.graphe",
+            "publisher": "Towarzystwo Strażnica — Biblia i Traktaty",
+            "summary": "The New World Translation in Polish (Przekład Nowego Świata) is a Polish-language Bible translation produced by the Watch Tower Bible and Tract Society for use by Jehovah's Witnesses. This module contains the complete Bible in all 66 books, comprising the 1997 edition, which includes a translation…"
           },
           {
             "title": "Przekład toruński Nowego Przymierza oraz Księgi Mądrościowe Księgi Pięciu Megilot i Proroków Mniejszych - StudioOneEditions",
@@ -30130,6 +30711,14 @@
             "summary": "The Bíblia King James Atualizada (KJA) is a Portuguese translation of the Bible produced under the auspices of the Iberian-American Bible Society of Brazil and published by Abba Press. It renders the text of the classic King James tradition into contemporary Brazilian Portuguese. This module…"
           },
           {
+            "title": "Bíblia Literal do Texto Tradicional Anotada, 2009 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Portuguese/Bibles/LTT - StudioOneEditions.graphe",
+            "author": "Paulo Sérgio Lopes Gonçalves",
+            "summary": "The Bíblia Literal do Texto Tradicional Anotada (LTT) is a Brazilian Portuguese annotated literal Bible translation based on the traditional Received Text (Textus Receptus) and following the translation approach of the King James Bible. It contains the whole Protestant Bible in 66 books…"
+          },
+          {
             "title": "Bíblia Literal do Texto Tradicional, 2015 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -30241,6 +30830,15 @@
             "extension": ".graphe",
             "path": "Portuguese/Bibles/O Livro [B].graphe",
             "summary": "The Bible in plain modern Portuguese known as O Livro, from Biblica. The module holds all 66 books."
+          },
+          {
+            "title": "O Novo Testamento: Vida do Pai - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Portuguese/Bibles/NTVP [B] - StudioOneEditions.graphe",
+            "author": "David W. Dyer",
+            "publisher": "David W. Dyer",
+            "summary": "The Novo Testamento Vida do Pai (NTVP), or New Testament: The Father's Life Version, is a Portuguese translation of the New Testament prepared by David W. Dyer. It contains all 27 books of the New Testament together with verse notes and supplementary materials. The translation is made available…"
           },
           {
             "title": "Portuguese Corrigida Fiel (1753-1995)",
@@ -30673,6 +31271,15 @@
             "extension": ".graphe",
             "path": "Portuguese/Commentaries/O Livro [C].graphe",
             "summary": "The notes that go with the Bible in plain modern Portuguese known as O Livro, from Biblica. The module holds 587 entries on 47 books, not the Bible text itself."
+          },
+          {
+            "title": "O Novo Testamento: Vida do Pai Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Portuguese/Commentaries/NTVP [C] - StudioOneEditions.graphe",
+            "author": "David W. Dyer",
+            "publisher": "David W. Dyer",
+            "summary": "The Novo Testamento Vida do Pai (NTVP) is a Portuguese New Testament translation by David W. Dyer. This module contains the marginal notes, footnotes, and explanatory comments accompanying that translation, covering all 27 books of the New Testament. The notes offer theological and contextual…"
           },
           {
             "title": "Perjanjian Novo Testamento: Versão Fácil de Ler, 1999 Marginal Notes - StudioOneEditions",
@@ -31781,6 +32388,14 @@
             "summary": "The Noua Traducere Românească (New Romanian Translation) is a modern Romanian Bible translation published by Biblica, Inc., covering the complete Old and New Testaments across all 66 canonical books. It aims to render the biblical text in contemporary Romanian using an optimal equivalence…"
           },
           {
+            "title": "Noua Traducere în limba Română - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Romanian/Bibles/NTR'06 - StudioOneEditions.graphe",
+            "publisher": "Biblica",
+            "summary": "The Noua Traducere în limba Română (NTR) is a contemporary Romanian translation of the whole Bible published by Biblica. It aims to render the biblical text in clear, natural modern Romanian while remaining faithful to the original languages. The first edition appeared in 2006. Noua Traducere în…"
+          },
+          {
             "title": "Noul Testament CLV, 1993",
             "type": "Bible",
             "extension": ".graphe",
@@ -32851,6 +33466,15 @@
             "summary": "Этот модуль содержит комментарии раввина Александра Бленда к избранным книгам Нового Завета, написанные с позиций раввинистического иудаизма. Работа акцентирует внимание на экзегетическом и раввинистическом толковании текста, а не на его новом переводе, что делает её уникальным ресурсом для…"
           },
           {
+            "title": "Литературный перевод Ветхого Завета с греческого (Винокуров) с номерами Стронга - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Russian/Bibles/VinLXX+ [B] - StudioOneEditions.graphe",
+            "author": "Евгений Винокуров",
+            "publisher": "Евгений Винокуров",
+            "summary": "This module contains a Russian literary translation of the Old Testament from the Greek Septuagint (LXX), prepared by Evgeny Vinokurov. The translation is derived from an interlinear also produced by the same author, with each Russian word linked to its corresponding Greek source word by Strong's…"
+          },
+          {
             "title": "Научные переводы Ветхого Завета",
             "type": "Bible",
             "extension": ".graphe",
@@ -33013,6 +33637,14 @@
             "summary": "Перевод текстов Торы взят из книги: Пятикнижие Моисеево, или Тора с русским переводом, комментарием, основанным на классических толкованиях РАШИ, Ибн-Эзры, РАМБАНа, Сфорно и других, и гафтарой / Пер. и отбор комм. П. Гиля; под общей ред. проф. Г. Брановера. – Иерусалим: Шамир, 1992"
           },
           {
+            "title": "Русская Открытая Библия, 2018 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Russian/Bibles/РОБ'18 - StudioOneEditions.graphe",
+            "publisher": "Wycliffe Associates",
+            "summary": "Русская Открытая Библия (Russian Open Bible) is a Russian literal translation of the canonical books of the Old and New Testaments. The module is based on the text of the 1990 Synodal Bible edition and was produced with the support of Wycliffe Associates. It contains all 66 canonical books of the…"
+          },
+          {
             "title": "Русская Открытая Библия, 2020",
             "type": "Bible",
             "extension": ".graphe",
@@ -33033,6 +33665,14 @@
             "path": "Russian/Bibles/РСП [B] - StudioOneEditions.graphe",
             "publisher": "Международная библейская лига",
             "summary": "Святая Библия: Современный перевод (Holy Bible: Modern Translation) is a Russian-language translation of the complete Bible, comprising all 66 books of the Old and New Testaments, produced by the International Bible League. The translation aims to render the biblical text in contemporary Russian…"
+          },
+          {
+            "title": "Священное Писание — Перевод нового мира, 2008 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Russian/Bibles/ПНМ [B] - StudioOneEditions.graphe",
+            "publisher": "Watch Tower Bible and Tract Society of Pennsylvania",
+            "summary": "Священное Писание — Перевод нового мира (Sacred Scriptures — New World Translation) is a Russian-language translation of the Christian Bible in 66 books, produced by the Watch Tower Bible and Tract Society of Pennsylvania. It was translated from the English New World Translation revised in 1984 and…"
           },
           {
             "title": "Священное Писание, Восточный перевод, 2009",
@@ -33063,6 +33703,14 @@
             "summary": "The Gospels, Job and Psalms in Russian translated by the scholar Sergei Averintsev from the Greek and Hebrew."
           },
           {
+            "title": "Слово Жизни, 1991 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Russian/Bibles/СЖ - StudioOneEditions.graphe",
+            "publisher": "Международное библейское общество (International Bible Society)",
+            "summary": "Слово Жизни (Word of Life) is a Russian-language New Testament in contemporary translation, containing all 27 books of the New Testament. It was published by the International Bible Society in Stockholm in 1991. The module presents formatted text with the words of Jesus highlighted. Слово Жизни…"
+          },
+          {
             "title": "Стихотворное переложение Псалтыря и Евангелий, Пробатов",
             "type": "Bible",
             "extension": ".graphe",
@@ -33091,6 +33739,15 @@
             "extension": ".graphe",
             "path": "Russian/Bibles/Танах Сборник лучших переводов (5 авторов).graphe",
             "summary": "A Russian-language Tanakh (Hebrew Bible) assembled from Jewish translations by five different translators, as the module's title states. It contains the whole Old Testament in 39 books and no New Testament. The text follows Jewish conventions, such as the reverential spelling \"Б-г\" for God, and renders Genesis 1:1 in line with Rashi's reading (\"In the beginning of God's creating of heaven and earth\"). The opening of Genesis appears to match Frima Gurfinkel's Russian translation of the Torah, though the module itself does not name the five translators. For Scripture students it offers a Russian reading of the Hebrew Bible rooted in the Masoretic text and traditional Jewish exegesis, a useful contrast to the Synodal and other Christian translations."
+          },
+          {
+            "title": "Танах в буквальном переводе на русский язык (Бытие - Малахия) - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Russian/Bibles/ITBYL2+ - StudioOneEditions.graphe",
+            "author": "Белинский А.В., Суханицкий С.С., Щерба А.В., Кривенко Е.В.",
+            "publisher": "Белинский Александр Владимирович",
+            "summary": "Танах в буквальном переводе на русский язык (Tanakh in Literal Translation into Russian) is a Russian-language interlinear edition of the Hebrew Old Testament, covering all 39 books from Genesis to Malachi. Each Hebrew word is presented with its Strong's number, morphological parsing code, and a…"
           },
           {
             "title": "Танах в дословном переводе на русский язык (Бытие - Малахия) - StudioOneEditions",
@@ -33536,6 +34193,15 @@
             "summary": "This work contains commentaries by Rabbi Alexander Blend on selected books of the New Testament, written in Russian. The author approaches the New Testament texts from an explicitly Jewish rabbinical perspective, offering interpretations grounded in traditional Jewish teaching and hermeneutics. The…"
           },
           {
+            "title": "Литературный перевод Ветхого Завета с греческого (Винокуров) с номерами Стронга Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Russian/Commentaries/VinLXX+ [C] - StudioOneEditions.graphe",
+            "author": "Михаил Винокуров",
+            "publisher": "Михаил Винокуров",
+            "summary": "This module contains the marginal notes of the Russian literary translation of the Old Testament from the Greek Septuagint (LXX) by Mikhail Vinokurov (Литературный перевод Ветхого Завета с греческого, Винокуров). The notes provide alternative renderings and variant readings for the translated text…"
+          },
+          {
             "title": "Мень. Читая Апокалипсис",
             "type": "Commentary",
             "extension": ".graphe",
@@ -33737,6 +34403,14 @@
             "author": "Various Church Fathers and Teachers of the Church; compiled by Ekzeget.ru",
             "publisher": "Экзегет.ру (Ekzeget.ru)",
             "summary": "A Russian-language compilation of patristic commentary drawn from the Orthodox exegetical website Ekzeget.ru, containing 14,166 commentary entries keyed to Scripture passages. Each entry is headed by the name of a Father or Teacher of the Church, such as the hieromartyr Irenaeus of Lyons or Saint Theophilus of Antioch, followed by an excerpt from his writings bearing on the passage. The sampled entries treat the creation account in Genesis, citing Moses and the opening verses on the earth, the darkness and the Spirit of God over the water. The collection works as a catena, setting several ancient voices side by side on the same text rather than offering a single author's exposition. It is useful to students who want to see how the early Church and the Eastern Orthodox tradition read Scripture."
+          },
+          {
+            "title": "Священное Писание — Перевод нового мира, 2008 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Russian/Commentaries/ПНМ [C] - StudioOneEditions.graphe",
+            "publisher": "Watch Tower Bible and Tract Society of Pennsylvania",
+            "summary": "This module contains the marginal notes, alternative readings, and cross-references (footnotes) of Священное Писание — Перевод нового мира (Holy Scriptures — New World Translation), the Russian-language edition published in 2008. The notes include explanations of Hebrew and Greek terms, textual…"
           },
           {
             "title": "Священное Писание, Восточный перевод, 2009",
@@ -37002,6 +37676,14 @@
             "summary": "The Nueva Reina Valera 1990, Versión Adventista (NRV 1990) is a Spanish-language Bible translation produced under Adventist auspices and published by Sociedad Bíblica Emanuel, INC. It holds the whole Bible in 66 books. The translation follows the Reina-Valera tradition while incorporating revisions…"
           },
           {
+            "title": "Nueva Traducción BibliaTodo, 2026 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Spanish/Bibles/NTBT [B] - StudioOneEditions.graphe",
+            "publisher": "BibliaTodo Bible Society",
+            "summary": "The Nueva Traducción BibliaTodo (NTBT) is a Spanish-language translation of the whole Bible, comprising all 66 canonical books, produced and published by BibliaTodo Bible Society, an imprint of BibliaTodo LLC. La Nueva Traducción BibliaTodo (NTBT) es una traducción al español de la Biblia completa…"
+          },
+          {
             "title": "Nueva Traducción Viviente - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -37326,6 +38008,14 @@
             "extension": ".graphe",
             "path": "Spanish/Bibles/Traducción en Lenguaje Actual.graphe",
             "summary": "The Traducción en Lenguaje Actual (TLA), a Bible in plain modern Spanish, 2003. The module holds all 66 books."
+          },
+          {
+            "title": "Traducción del Nuevo Testamento de David Bentley Hart, hecha por Nicolás Bertoa - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Spanish/Bibles/Hart-es [B] - StudioOneEditions.graphe",
+            "author": "Nicolás Bertoa",
+            "summary": "This module contains a complete Spanish-language New Testament (27 books), translated personally by Nicolás Bertoa on the basis of David Bentley Hart's English translation of the New Testament. The rendering follows Hart's approach of close, philosophically attentive translation, rendered into…"
           },
           {
             "title": "Traducciόn En Lenguaje Actual con Deuterocanónicos, 2004 - StudioOneEditions",
@@ -37774,6 +38464,15 @@
             "summary": "This module contains the explanatory notes that accompany the Spanish Catholic Bible translation of Félix Torres Amat, Bishop of Astorga, which was made from the Latin Vulgate and first published in Madrid in 1823–1825. It holds 1026 commentary entries, and the sample begins with the creation account in Genesis. The notes are short and numbered, clarifying the sense of the text, sometimes pointing out what the Hebrew would literally say, and drawing out doctrinal and moral points from a traditional Catholic standpoint. They also give many cross-references to parallel passages, cited here with modern Spanish book abbreviations, which suggests the text follows a later printing of the notes. For students of Scripture the notes offer a compact view of classic Spanish-language Catholic exegesis linked to one of the most widely used Spanish Bibles of the nineteenth and twentieth centuries."
           },
           {
+            "title": "Notas de traduccion - Hart Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Spanish/Commentaries/Hart-es [C] - StudioOneEditions.graphe",
+            "author": "David Bentley Hart",
+            "publisher": "Yale University Press",
+            "summary": "This module contains the marginal notes and translator's footnotes from the Spanish edition of David Bentley Hart's New Testament translation. The notes provide philological commentary on Greek vocabulary and syntax, offering alternative renderings and explanations of key terms to illuminate the…"
+          },
+          {
             "title": "Nueva Biblia Viva Marginal Notes - StudioOneEditions",
             "type": "Commentary",
             "extension": ".graphe",
@@ -37787,6 +38486,14 @@
             "extension": ".graphe",
             "path": "Spanish/Commentaries/Nueva Biblia de las Américas [C].graphe",
             "summary": "The notes that go with the Nueva Biblia de las Américas, a close translation in Latin American Spanish, from The Lockman Foundation, 2005. The module holds about 12,600 entries covering all 66 books, not the Bible text itself."
+          },
+          {
+            "title": "Nueva Traducción BibliaTodo, 2026 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Spanish/Commentaries/NTBT [C] - StudioOneEditions.graphe",
+            "publisher": "BibliaTodo Bible Society",
+            "summary": "The Nueva Traducción BibliaTodo (NTBT) Marginal Notes is the set of footnotes, alternative readings, and explanatory notes accompanying the Nueva Traducción BibliaTodo, a Spanish Bible translation published by BibliaTodo Bible Society, a press of BibliaTodo LLC. The notes cover all 39 books of the…"
           },
           {
             "title": "Nueva Traducción Viviente Marginal Notes - StudioOneEditions",
@@ -39228,6 +39935,14 @@
             "summary": "Инҷил – Аҳди Нав is a Tajik-language New Testament, containing all 27 books of the New Testament in the Tajik language using Cyrillic script. It was published by Missionswerk Friedensstimme, a German Christian mission organisation based in Marienheide, Germany."
           },
           {
+            "title": "Китоби Мукаддас Ахди Чадид, 1993 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tajik/Bibles/TJNT - StudioOneEditions.graphe",
+            "publisher": "Institute for Bible Translation",
+            "summary": "Китоби Мукаддас Ахди Чадид (Holy Scripture: New Testament) is a Tajik-language translation of the New Testament in Cyrillic script, published in 1993. It contains all 27 books of the New Testament in the Tajik language as spoken in Tajikistan and neighbouring regions."
+          },
+          {
             "title": "Китоби Муқаддас 1992, 2016 - StudioOneEditions",
             "type": "Bible",
             "extension": ".graphe",
@@ -39394,6 +40109,14 @@
             "extension": ".graphe",
             "path": "Tamil/Bibles/பரிசுத்த வேதாகமம் 2017 - Tamil Holy Bible 2017 - Old Version - O.V.graphe",
             "summary": "The Old Version of the Bible in Tamil (O.V.), in the edition of 2017. The module holds all 66 books."
+          },
+          {
+            "title": "புதிய ஏற்பாடு 1836 இரேனியஸ் ஐயர் - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Tamil/Bibles/TRHE1836 - StudioOneEditions.graphe",
+            "author": "C. T. E. Rhenius",
+            "summary": "This module contains the Tamil New Testament translated by Carl Theophilus Ewald Rhenius (C. T. E. Rhenius), published in 1836. Rhenius was a German-born missionary of the London Missionary Society and later the Church Missionary Society who worked extensively in South India. His Tamil New…"
           }
         ],
         "Commentaries": [
@@ -39660,6 +40383,14 @@
             "extension": ".graphe",
             "path": "Telugu/Bibles/తెలుగు బైబిల్ [B].graphe",
             "summary": "The New Testament in Telugu, the Indian Revised Version, from Bridge Connectivity Solutions, 2017. The module holds all 27 New Testament books."
+          },
+          {
+            "title": "పరిశుద్ధ గ్రంథము - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Telugu/Bibles/TBO - StudioOneEditions.graphe",
+            "publisher": "Bible Society of India",
+            "summary": "The Telugu Holy Bible (పరిశుద్ధ గ్రంథము) is the standard Telugu-language translation of the complete Protestant Bible, comprising all 66 books of the Old and New Testaments. It is the widely used Scripture in Telugu-speaking Christian communities and is produced under the auspices of the Bible…"
           },
           {
             "title": "పరిశుద్ధ గ్రంథము OV Bible (BSI) - StudioOneEditions",
@@ -41433,11 +42164,27 @@
             "summary": "The Bible in Ukrainian, a new translation by Raphael Turkoniak, 1997 to 2007, from the Ukrainian Bible Society. The module holds all 66 books and the deuterocanonical books."
           },
           {
+            "title": "Біблія. Переклад нового світу, 2014 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ukrainian/Bibles/ПНС [B] - StudioOneEditions.graphe",
+            "publisher": "Watch Tower Bible and Tract Society of Pennsylvania",
+            "summary": "Біблія. Переклад нового світу (New World Translation) is a Ukrainian-language translation of the Bible comprising all 66 books of the Old and New Testaments. It was produced by the Watch Tower Bible and Tract Society of Pennsylvania, based on the 2013 English New World Translation revision, with…"
+          },
+          {
             "title": "Велике Відкриття",
             "type": "Bible",
             "extension": ".graphe",
             "path": "Ukrainian/Bibles/Велике Відкриття.graphe",
             "summary": "The New Testament with Psalms and Proverbs in plain modern Ukrainian (Velyke Vidkryttia), 1992. The module holds two books of the Old Testament and all 27 of the New."
+          },
+          {
+            "title": "Канонічний переклад Біблії сучасною українською мовою - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ukrainian/Bibles/GYZ - StudioOneEditions.graphe",
+            "publisher": "ukrbible.com",
+            "summary": "The Канонічний переклад Біблії сучасною українською мовою (Canonical Translation of the Bible in Modern Ukrainian) is a complete Ukrainian-language Bible comprising all 66 books of the Protestant canon. It is associated with ukrbible.com and renders the scriptures in contemporary Ukrainian prose.…"
           },
           {
             "title": "МСЦ, Новий переклад, 2022 - StudioOneEditions",
@@ -41460,6 +42207,15 @@
             "extension": ".graphe",
             "path": "Ukrainian/Bibles/Новий Заповіт, Easy-To-Read.graphe",
             "summary": "The New Testament in Ukrainian, the Easy-to-Read Version, from the World Bible Translation Center, 1996. The module holds all 27 New Testament books."
+          },
+          {
+            "title": "Новий Завіт. Переклад Ю. Попченка, 2021 - StudioOneEditions",
+            "type": "Bible",
+            "extension": ".graphe",
+            "path": "Ukrainian/Bibles/Попч'21 - StudioOneEditions.graphe",
+            "author": "Ю. Л. Попченко",
+            "publisher": "Global Bible Society",
+            "summary": "This module contains the New Testament (Новий Завіт) in Ukrainian, translated by Yu. L. Popchenko (Ю. Л. Попченко) and published by the Global Bible Society. It comprises all 27 books of the New Testament in a contemporary Ukrainian rendering. Цей модуль містить Новий Заповіт (Новий Завіт)…"
           },
           {
             "title": "Новий Переклад Українською - StudioOneEditions",
@@ -41525,6 +42281,14 @@
             "extension": ".graphe",
             "path": "Ukrainian/Commentaries/Біблія в пер. Івана Огієнка, 1988.graphe",
             "summary": "The notes to the Ukrainian Bible translated by Ivan Ohienko (Ohiyenko), in the edition of 1988. The module holds about 1,200 entries on 58 books."
+          },
+          {
+            "title": "Біблія. Переклад нового світу, 2014 Marginal Notes - StudioOneEditions",
+            "type": "Commentary",
+            "extension": ".graphe",
+            "path": "Ukrainian/Commentaries/ПНС [C] - StudioOneEditions.graphe",
+            "publisher": "Watch Tower Bible and Tract Society of Pennsylvania",
+            "summary": "Переклад нового світу Маргінальні примітки (New World Translation Marginal Notes) contains the footnotes, alternative renderings, and cross-references accompanying the Ukrainian edition of the New World Translation of the Holy Scriptures. The Ukrainian text is based on the 2013 English New World…"
           },
           {
             "title": "Новий Завіт Господа нашого Ісуса Христа. Об’єднавчий Український Переклад, 2024 Marginal Notes - StudioOneEditions",
